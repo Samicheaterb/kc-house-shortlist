@@ -1,0 +1,195 @@
+{
+  "pdfs": [
+    {
+      "mls": "2647667",
+      "address": "9904 W 121st Ter, Overland Park, KS 66213",
+      "title": "9904 W 121st Ter \u2014 Full Photo & Satellite Dossier",
+      "grade": "B+ / A- (8.34)",
+      "pages": 16,
+      "size": "9.0 MB",
+      "date": "Dec 29, 2026",
+      "url": "docs/9904_W_121st_Ter_Comprehensive_Report.pdf",
+      "summary": "All 46 MLS photos + Esri Zoom 19/17 satellite audit exposing the backyard Evergy transmission pole, dual corridor intersection, hidden primary shower curtain, T1-11 wood siding, freestanding kitchen island, 7 closed 2026 Kensington comps & 5-yr wealth math (+$91.6K)."
+    },
+    {
+      "mls": "2654710",
+      "address": "18995 Lowell Ave, Stilwell, KS 66085",
+      "title": "18995 Lowell Ave \u2014 Full Flip & Visual Dossier",
+      "grade": "B+ (7.9)",
+      "pages": 17,
+      "size": "7.5 MB",
+      "date": "Dec 28, 2026",
+      "url": "docs/18995_Lowell_Ave_Comprehensive_Report.pdf",
+      "summary": "All 37 photos + 90-day flip forensics (Sep 18 $300K \u2192 Dec 17 $439K), ANSI Z765 1,195 sf AG appraisal-gap analysis, Bath #3 permit & septic bedroom checks, 2027 tax jump, 9 comps & realtor script."
+    },
+    {
+      "mls": "2625269",
+      "address": "16015 Meadow Ln, Stilwell, KS 66085",
+      "title": "16015 Meadow Ln \u2014 Full Photo & Forced-Equity Dossier",
+      "grade": "B+ (7.8)",
+      "pages": 17,
+      "size": "6.2 MB",
+      "date": "Dec 28, 2026",
+      "url": "docs/16015_Meadow_Ln_Comprehensive_Report.pdf",
+      "summary": "26 unique MLS photos covering the sloped rear swale/drainage risk, 1977 breaker panel, missing fridge, -$159K / 198+ DOM history, $5,000 Holiday Bonus 2-1 buydown math, and 4th-bed forced-equity model (+$45K\u2013$60K)."
+    },
+    {
+      "mls": "2655857",
+      "address": "14065 W 202nd Ter, Spring Hill, KS 66083",
+      "title": "14065 W 202nd Ter \u2014 Aerial, Tax & 38-Yr History Dossier",
+      "grade": "B- (7.3)",
+      "pages": 10,
+      "size": "7.5 MB",
+      "date": "Dec 29, 2026",
+      "url": "docs/14065_W_202nd_Ter_Comprehensive_Report.pdf",
+      "summary": "Zillow photo-mismatch & +$110K Zestimate trap debunked, 2024 JoCo ortho & 38-year aerials revealing the hidden ~30'\u00d750' shop + 18-yr outdoor storage, 117.659 mill tax audit ($7,359/yr), 1972 septic risk & 8/9/8 USD 230 schools. (Listed Dec 28 at $575K!)"
+    },
+    {
+      "mls": "2647719",
+      "address": "9730 State Line Rd, Leawood, KS 66206",
+      "title": "9730 State Line Rd \u2014 Flip, Arterial & Land-Floor Dossier",
+      "grade": "C+ (6.5)",
+      "pages": 16,
+      "size": "6.4 MB",
+      "date": "Dec 29, 2026",
+      "url": "docs/9730_State_Line_Rd_Comprehensive_Report.pdf",
+      "summary": "All 31 photos + State Line Rd traffic penalty (-25%), 17-mo failed flip & MTR rental slide (-$90K), unvented 6-burner gas range, excluded fireplace & $3.5K fridge, 7 blind spots, 1956 slab risks & 9 Old Leawood comps."
+    },
+    {
+      "mls": "2653007",
+      "address": "2675 W 215th St, Bucyrus, KS 66013",
+      "title": "2675 W 215th St \u2014 Ed. 2.0 Forensic Dossier (Realtor Intel)",
+      "grade": "D+ (4.8) | C+ (BV)",
+      "pages": 16,
+      "size": "5.9 MB",
+      "date": "Dec 28, 2026",
+      "url": "docs/2675_W_215th_St_Comprehensive_Report.pdf",
+      "summary": "Updated Edition 2.0 incorporating realtor MLS intel: confirmed $445K Mar 2024 sale ($0 new upgrades), Louisburg USD 416 vs. Blue Valley USD 229 dual-track valuation, Miami County 1-residence zoning rule, Photo 13 moisture catch & 12-pt checklist."
+    }
+  ],
+  "reports": [
+    {
+      "title": "KC Metro All-In-One Master House Shortlist (26-Deal Snapshot)",
+      "date": "Dec 30, 2026",
+      "html_url": "docs/kc_all_in_one_master_shortlist.html",
+      "md_url": "docs/kc_all_in_one_master_shortlist.md",
+      "summary": "Clean printable markdown & web table of the 26 land-agnostic KC metro deals ($299K\u2013$590K) with nicknames, 5%-down monthly payments, fenced yard tags, Value Scores & quick strategy buckets."
+    },
+    {
+      "title": "KC Metro Expanded Value & 5-Year Resale Master Report",
+      "date": "Dec 29, 2026",
+      "html_url": "docs/kc_metro_value_and_resale_master_report.html",
+      "md_url": "docs/kc_metro_value_and_resale_master_report.md",
+      "summary": "Dual-engine 100-pt scoring rubric, submarket DOM/tax benchmarks (Johnson Co vs. Prairie Village vs. Lee's Summit vs. South KCMO), 5-yr equity projections, detailed underwriting cards & disqualified listings log."
+    },
+    {
+      "title": "Stilwell & Bucyrus 2025\u20132026 Historical Closed Sales Catalog",
+      "date": "Dec 28, 2026",
+      "html_url": "docs/historical_closed_comps_catalog.html",
+      "md_url": "docs/historical_closed_comps_catalog.md",
+      "summary": "22 verified closed sales (with exterior photos & links!) across 66085 & 66013 showing seasonal closing cadence, 4-tier price ladder, 1\u20139 day selling speed, and winter vs. spring 2027 strategy."
+    },
+    {
+      "title": "Three-Property Head-to-Head Appraisal Report",
+      "date": "Dec 26, 2026",
+      "html_url": "docs/three_property_appraisal_report.html",
+      "md_url": "docs/three_property_appraisal_report.md",
+      "summary": "Original deep-dive comparison of 16015 Meadow Ln, 18995 Lowell Ave & 2675 W 215th St including owner-occupant pro formas, 7.71% rental/DSCR stress tests, and negotiation targets."
+    }
+  ],
+  "guides": [
+    {
+      "id": "usda",
+      "tag": "Financing Q&A",
+      "title": "USDA $0-Down Rules & the $165K Solo Income Cap",
+      "bullets": [
+        "Why 18995 Lowell Ave, 2675 W 215th St, and 19455 Metcalf Ave show USDA eligibility: they sit outside USDA's mapped 'urbanized' Overland Park boundary \u2014 suburban Stilwell (Meadow Ln) and OP are excluded.",
+        "Why you likely CANNOT use USDA Guaranteed $0-down at $165,000 solo income: the Kansas City metro (Johnson & Miami County) 1\u20134 person household income cap is ~$119,850 (moderate income limit).",
+        "Takeaway: Budget off Conventional 5%-down @ 6.85% + ~0.55% PMI (or 10%\u201320% down). You can ask a lender to run allowable deductions, though $165K solo is well past standard limits."
+      ]
+    },
+    {
+      "id": "agent",
+      "tag": "Agent / Touring Q&A",
+      "title": "Do You Need a Realtor? Touring Agreements & Portal Requests",
+      "bullets": [
+        "Post-NAR rules require a written touring/buyer agreement before touring a home inside with a licensed agent \u2014 it does NOT have to be a 6-month exclusive contract!",
+        "Requesting a tour or asking a question on Zillow/Redfin does NOT automatically lock an agent in as your exclusive representative. Always read any e-signature before clicking.",
+        "Smart move: Request a 1-day / single-property touring-only agreement ($0 cost if you walk away) until you find the agent you trust. Going unrepresented rarely lowers your purchase price automatically because the seller's agent often pockets or negotiates the savings back."
+      ]
+    },
+    {
+      "id": "resale",
+      "tag": "5-Yr Resale Strategy",
+      "title": "Empirical KC Metro Value & Resale Rules Applied",
+      "bullets": [
+        "School moat predicts KC resale speed: Tier 1 = Blue Valley USD 229 & SM East (PV ~2-day median DOM); Tier 2 = Olathe East/South, Trailwood/SM South, Lee's Summit R-7; Tier 4 = Grandview C-4 (resale trap!).",
+        "HOA drag rule: Every $100/month in HOA dues destroys ~$15,000 of mortgage purchasing power (e.g., $390/mo HOA at 15433 Floyd = ~$60K hidden debt!).",
+        "Kansas non-disclosure note: Public sites show last list price rather than verified deed price \u2014 always have your agent pull Heartland MLS closed prices before offering. Watch Jackson County MO reassessment litigation through 2028."
+      ]
+    },
+    {
+      "id": "showdown",
+      "tag": "7-Property Audit Matrix",
+      "title": "All 7 Deeply Audited Properties Head-to-Head",
+      "table": [
+        [
+          "9904 W 121st Ter",
+          "B+/A- (8.34)",
+          "$499.9K",
+          "$480K\u2013$488K",
+          "BV NW",
+          "0.46 ac \u2022 Evergy pole! (+$91.6K 5-yr)"
+        ],
+        [
+          "18995 Lowell Ave",
+          "B+ (7.9)",
+          "$439K",
+          "$412K\u2013$418K",
+          "BV 229",
+          "1.00 ac flat \u2022 Cleanest no-caveat exit"
+        ],
+        [
+          "16015 Meadow Ln",
+          "B+ (7.8)",
+          "$425K net",
+          "$400K\u2013$408K",
+          "BV 229",
+          "0.57 ac steep \u2022 Water/drainage discount"
+        ],
+        [
+          "14065 W 202nd Ter",
+          "B- (7.3)",
+          "$575K CS",
+          "$485K\u2013$535K",
+          "USD 230",
+          "4.74 ac + 30\u00d750 shop \u2022 $7,359 tax"
+        ],
+        [
+          "19455 Metcalf Ave",
+          "C (6.6)",
+          "$429K",
+          "$365K\u2013$380K",
+          "BV 229",
+          "0.78 ac \u2022 Busy Metcalf AS-IS fixer"
+        ],
+        [
+          "9730 State Line Rd",
+          "C+ (6.5)",
+          "$469.9K",
+          "$395K\u2013$420K",
+          "SM South",
+          "1.01 ac \u2022 Slab + 4-lane traffic"
+        ],
+        [
+          "2675 W 215th St",
+          "D+ (4.8)",
+          "$475K",
+          "$350K\u2013$365K",
+          "USD 416*",
+          "4.00 ac \u2022 1989 modular (HARD PASS)"
+        ]
+      ]
+    }
+  ]
+}

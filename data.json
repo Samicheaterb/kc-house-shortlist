@@ -54,7 +54,61 @@
       "hoa": 60,
       "cash_5pct": 27750
     },
-    "psf": 139
+    "psf": 139,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 91 / Resale 94",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Sitting 73+ DOM with -$30.4K already cut from $619.9K, this is the #1 upper-end raw-space steal in the entire KC metro: 3,400+ sf above grade (4,240 total!) in Blue Valley West HS for ~$129\u2013$133/sf if closed in the $550s. Tour it back-to-back with 8212 W 153rd St across the street to maximize leverage.",
+      "valuation": {
+        "fmv_range": "$575K\u2013$615K",
+        "anchor_offer": "$535K\u2013$545K",
+        "target_close": "$545K\u2013$565K",
+        "walk_away": "$575K",
+        "est_capex": "$10K\u2013$20K",
+        "yr5_exit": "$735,000",
+        "yr5_profit": "+$114,900"
+      },
+      "forensic_catches": [
+        "73+ DOM facing January carrying costs creates strong seller motivation to accept $545K\u2013$565K.",
+        "Double-header advantage: 8212 W 153rd St sits directly across the street ($545K) for immediate cross-shopping.",
+        "Verify roof age, dual zoned HVAC units, and any 1992 wood/stucco siding repairs during inspection."
+      ],
+      "comps": [
+        {
+          "address": "8212 W 153rd St (Across Street!)",
+          "price": "$545,000 (Active)",
+          "specs": "4 bd / 3.5 ba \u2022 3,800 sf \u2022 backs nature",
+          "takeaway": "440 fewer sf, newer listing; play them against each other."
+        },
+        {
+          "address": "Kingston Lakes Subdiv. Median",
+          "price": "~$575,000",
+          "specs": "2026 closed median",
+          "takeaway": "Target $555K buys 4,240 sf below median!"
+        }
+      ],
+      "realtor_questions": [
+        "What are the exact ages of the roof, both zoned HVAC systems, and water heater (1992 build)?",
+        "Are there any stucco/wood siding rot disclosures or HOA restrictions on the privacy fence?",
+        "Will the seller provide a closing credit for a 2-1 rate buydown on a clean January close?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "TRAILWOOD $0-HOA COMMUTE MONSTER",
@@ -110,7 +164,61 @@
       "hoa": 0,
       "cash_5pct": 22175
     },
-    "psf": 136
+    "psf": 136,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 91 / Resale 88",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Unbeatable sub-$475K value-to-commute winner: 6 minutes from Corporate Woods, $0 HOA, $4,276/yr taxes, 0.26-ac fenced cul-de-sac, and the 10/10 Trailwood Elementary \u2192 Indian Woods \u2192 SM South pipeline. Active comps two blocks away ask $599K\u2013$699K \u2014 use the 74+ DOM winter window to push toward the low-to-mid $440s.",
+      "valuation": {
+        "fmv_range": "$485K\u2013$515K",
+        "anchor_offer": "$428K\u2013$438K",
+        "target_close": "$435K\u2013$452K",
+        "walk_away": "$460K",
+        "est_capex": "$20K\u2013$25K",
+        "yr5_exit": "$608,500",
+        "yr5_profit": "+$94,400"
+      },
+      "forensic_catches": [
+        "Listing notes 'Roof: Other' & wood siding \u2014 verify whether it is wood shake, metal, or composition and get roof-life quote!",
+        "1973 Side/Side Split layout narrows appeal slightly vs. classic 2-story, which is why you should capture a $17K\u2013$34K discount.",
+        "Scope the 1973 cast-iron main sewer lateral and inspect electrical panel brand (pre-1975 FPE/Zinsco check)."
+      ],
+      "comps": [
+        {
+          "address": "5406 W 100th St (Trailwood South)",
+          "price": "$599,000 (FSBO Active)",
+          "specs": "3 bd / 2 ba \u2022 1,698 sf",
+          "takeaway": "1,753 fewer sf asking $130K MORE two blocks away!"
+        },
+        {
+          "address": "5419 W 100th Ter (Trailwood South)",
+          "price": "$699,000 (Active)",
+          "specs": "2,668 sf \u2022 Trailwood",
+          "takeaway": "Confirms high surrounding ARV ceiling."
+        }
+      ],
+      "realtor_questions": [
+        "What exact material is the 'Roof: Other' field, and how old is it?",
+        "Have the 1973 sewer lateral, electrical panel, or wood siding ever been replaced or inspected?",
+        "Given 74+ DOM since Oct 16, is the seller open to a ~$440K\u2013$445K offer or closing credit for a 2-1 buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "BLUE VALLEY WEST BACKS-TO-NATURE PLAY",
@@ -166,7 +274,54 @@
       "hoa": 60,
       "cash_5pct": 26125
     },
-    "psf": 143
+    "psf": 143,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 81 / Resale 95",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Arguably the safest pure Blue Valley West resale fortress on the list: classic 2-story layout, updated kitchen, fresh hardwoods, newer windows throughout, and backing to open greenspace with zero rear neighbors. Only catch: backyard is NOT currently fenced (budget $5K\u2013$8K + HOA approval) and curb appeal needs ~$15K polish.",
+      "valuation": {
+        "fmv_range": "$560K\u2013$585K",
+        "anchor_offer": "$508K\u2013$518K",
+        "target_close": "$515K\u2013$530K",
+        "walk_away": "$538K",
+        "est_capex": "$15K\u2013$25K (incl. fence)",
+        "yr5_exit": "$692,900",
+        "yr5_profit": "+$98,400"
+      },
+      "forensic_catches": [
+        "Confirm Kingston Lakes HOA fencing guidelines (typically black iron/aluminum or cedar shadowbox) before closing.",
+        "Newer listing (~12 DOM) = firmer seller than 8205 across the street; leverage 8205 for $15K\u2013$30K off.",
+        "Verify roof/HVAC ages and inspect exterior wood trim/paint."
+      ],
+      "comps": [
+        {
+          "address": "8205 W 153rd St (Across Street!)",
+          "price": "$589,500 (73 DOM)",
+          "specs": "4 bd / 4.5+ ba \u2022 4,240 sf \u2022 fenced",
+          "takeaway": "Direct cross-street alternative with more space & longer DOM."
+        }
+      ],
+      "realtor_questions": [
+        "What are the Kingston Lakes HOA rules on installing a rear fence along the open greenspace line?",
+        "What are the ages of the roof, HVAC, and exterior paint, and are window warranties transferable?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "CORPORATE WOODS CUL-DE-SAC SLEEPER",
@@ -222,7 +377,50 @@
       "hoa": 35,
       "cash_5pct": 20325
     },
-    "psf": 159
+    "psf": 159,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 88 / Resale 88",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Corporate Woods Cul-De-Sac Sleeper (Value 88 / Resale 88): Ranked #4 across all 30 KC metro properties with a 6-minute commute to 7500 W 110th St. Confirm exact fence line and rear enclosure during your tour (lot appears fenceable). Strong candidate for a winter offer inside $398K\u2013$415K.",
+      "valuation": {
+        "fmv_range": "$425K\u2013$455K",
+        "anchor_offer": "$392K\u2013$402K",
+        "target_close": "$398K\u2013$415K",
+        "walk_away": "$422K",
+        "est_capex": "$10K\u2013$20K",
+        "yr5_exit": "$535,000*",
+        "yr5_profit": "+$75K est.*"
+      },
+      "forensic_catches": [
+        "Confirm exact fence line and rear enclosure during your tour (lot appears fenceable).",
+        "Low/modest $35/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1986).",
+        "Annual property taxes verified around $5,243/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Confirm exact fence line and rear enclosure during your tour (lot appears fenceable).",
+        "Given current winter market conditions, is the seller open to an offer around $398K\u2013$415K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "4-MIN COMMUTE POOL & MAIN-FLOOR SUITE",
@@ -278,7 +476,47 @@
       "hoa": 60,
       "cash_5pct": 24325
     },
-    "psf": 139
+    "psf": 139,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 87 / Resale 89",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Unbeatable 4-minute commute in Blue Valley North with a main-floor primary suite, walkout basement, and -$34K price cuts PLUS a $5,000 advertised buyer bonus ($510K net / $137/sf). Two clear resale nuances keep it below #1\u2013#3: the private inground Gunite pool (maintenance + ~30% buyer rejection) and only 2 full baths (+ 2 half baths).",
+      "valuation": {
+        "fmv_range": "$510K\u2013$540K",
+        "anchor_offer": "$470K\u2013$482K",
+        "target_close": "$478K\u2013$495K net",
+        "walk_away": "$505K net",
+        "est_capex": "$15K\u2013$28K (pool watch)",
+        "yr5_exit": "$635,400",
+        "yr5_profit": "+$86,200"
+      },
+      "forensic_catches": [
+        "MUST order a specialized Gunite pool inspection (plaster, tile, coping, heater, pump, underground lines) \u2014 repairs run $15K\u2013$28K!",
+        "All 3 upstairs bedrooms share 1 hall full bath (2F + 2H total).",
+        "Advertised $5,000 buyer bonus signals real motivation to negotiate toward $478K\u2013$495K net."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "When was the Gunite pool last replastered, and what are the ages of the pump, filter, and heater?",
+        "Can the $5,000 buyer bonus be applied toward closing costs / a 2-1 rate buydown on top of a price reduction?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "5-MIN WALKOUT 5-BED FAMILY PLAY",
@@ -334,7 +572,50 @@
       "hoa": 40,
       "cash_5pct": 24125
     },
-    "psf": 154
+    "psf": 154,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 86 / Resale 89",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "5-Min Walkout 5-Bed Family Play (Value 86 / Resale 89): Ranked #6 across all 30 KC metro properties with a 5-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $475K\u2013$490K.",
+      "valuation": {
+        "fmv_range": "$495K\u2013$525K",
+        "anchor_offer": "$468K\u2013$476K",
+        "target_close": "$475K\u2013$490K",
+        "walk_away": "$498K",
+        "est_capex": "$10K\u2013$15K",
+        "yr5_exit": "$623,500",
+        "yr5_profit": "+$84,200"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "Low/modest $40/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1987).",
+        "Annual property taxes verified around $5,296/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $475K\u2013$490K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "TURNKEY BLUE VALLEY OLATHE SAFE BET",
@@ -390,7 +671,50 @@
       "hoa": 35,
       "cash_5pct": 22075
     },
-    "psf": 205
+    "psf": 205,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 84 / Resale 90",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Turnkey Blue Valley Olathe Safe Bet (Value 84 / Resale 90): Ranked #7 across all 30 KC metro properties with a 13-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $435K\u2013$448K.",
+      "valuation": {
+        "fmv_range": "$450K\u2013$475K",
+        "anchor_offer": "$430K\u2013$438K",
+        "target_close": "$435K\u2013$448K",
+        "walk_away": "$455K",
+        "est_capex": "$5K\u2013$10K",
+        "yr5_exit": "$560,000*",
+        "yr5_profit": "+$68K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "Low/modest $35/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 2001).",
+        "Annual property taxes verified around $5,203/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $435K\u2013$448K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "SUB-$400K OAK PARK ESTATE GOLDMINE",
@@ -446,7 +770,50 @@
       "hoa": 0,
       "cash_5pct": 18675
     },
-    "psf": 158
+    "psf": 158,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 87 / Resale 86",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Sub-$400K Oak Park Estate Goldmine (Value 87 / Resale 86): Ranked #8 across all 30 KC metro properties with a 9-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $365K\u2013$382K.",
+      "valuation": {
+        "fmv_range": "$415K\u2013$440K",
+        "anchor_offer": "$358K\u2013$368K",
+        "target_close": "$365K\u2013$382K",
+        "walk_away": "$390K",
+        "est_capex": "$30K\u2013$40K (as-is)",
+        "yr5_exit": "$510,700",
+        "yr5_profit": "+$63,900 (+$25K bsmt)"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "$0 HOA maximizes future buyer-pool purchasing power and avoids annual dues hikes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1977).",
+        "Annual property taxes verified around $4,400/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $365K\u2013$382K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "JOCO LOWEST $/SQFT VALUE BEAST",
@@ -502,7 +869,50 @@
       "hoa": 30,
       "cash_5pct": 18875
     },
-    "psf": 123
+    "psf": 123,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 86 / Resale 84",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Joco Lowest $/Sqft Value Beast (Value 86 / Resale 84): Ranked #9 across all 30 KC metro properties with a 12-minute commute to 7500 W 110th St. Backyard is NOT currently fenced \u2014 confirm HOA rules & budget ~$5K\u2013$8K for fencing. Strong candidate for a winter offer inside $370K\u2013$385K.",
+      "valuation": {
+        "fmv_range": "$415K\u2013$445K",
+        "anchor_offer": "$362K\u2013$372K",
+        "target_close": "$370K\u2013$385K",
+        "walk_away": "$392K",
+        "est_capex": "$20K\u2013$28K (incl. fence)",
+        "yr5_exit": "$511,700",
+        "yr5_profit": "+$70,800"
+      },
+      "forensic_catches": [
+        "Backyard is NOT currently fenced \u2014 confirm HOA rules & budget ~$5K\u2013$8K for fencing.",
+        "Low/modest $30/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1977).",
+        "Annual property taxes verified around $5,225/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is NOT currently fenced \u2014 confirm HOA rules & budget ~$5K\u2013$8K for fencing.",
+        "Given current winter market conditions, is the seller open to an offer around $370K\u2013$385K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "MISSOURI SIDE R-7 LOW-TAX STEAL",
@@ -558,7 +968,50 @@
       "hoa": 35,
       "cash_5pct": 18825
     },
-    "psf": 125
+    "psf": 125,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 89 / Resale 81",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Missouri Side R-7 Low-Tax Steal (Value 89 / Resale 81): Ranked #10 across all 30 KC metro properties with a 22-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $368K\u2013$385K.",
+      "valuation": {
+        "fmv_range": "$405K\u2013$435K",
+        "anchor_offer": "$360K\u2013$370K",
+        "target_close": "$368K\u2013$385K",
+        "walk_away": "$392K",
+        "est_capex": "$15K\u2013$25K",
+        "yr5_exit": "$497,500",
+        "yr5_profit": "+$63,700"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "Low/modest $35/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1986).",
+        "Annual property taxes verified around $3,331/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $368K\u2013$385K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "SHAWNEE 3-CAR $0-HOA SPACE PLAY",
@@ -614,7 +1067,50 @@
       "hoa": 0,
       "cash_5pct": 22950
     },
-    "psf": 134
+    "psf": 134,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 86 / Resale 83",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Shawnee 3-Car $0-Hoa Space Play (Value 86 / Resale 83): Ranked #11 across all 30 KC metro properties with a 16-minute commute to 7500 W 110th St. Confirm exact fence line and rear enclosure during your tour (lot appears fenceable). Strong candidate for a winter offer inside $450K\u2013$468K.",
+      "valuation": {
+        "fmv_range": "$480K\u2013$510K",
+        "anchor_offer": "$442K\u2013$452K",
+        "target_close": "$450K\u2013$468K",
+        "walk_away": "$475K",
+        "est_capex": "$12K\u2013$20K",
+        "yr5_exit": "$575,000*",
+        "yr5_profit": "+$65K est.*"
+      },
+      "forensic_catches": [
+        "Confirm exact fence line and rear enclosure during your tour (lot appears fenceable).",
+        "$0 HOA maximizes future buyer-pool purchasing power and avoids annual dues hikes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1999).",
+        "Annual property taxes verified around $5,226/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Confirm exact fence line and rear enclosure during your tour (lot appears fenceable).",
+        "Given current winter market conditions, is the seller open to an offer around $450K\u2013$468K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "SHAWNEE MISSION PARK 5-BED MOTIVATED PLAY",
@@ -670,7 +1166,50 @@
       "hoa": 23,
       "cash_5pct": 23625
     },
-    "psf": 163
+    "psf": 163,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 84 / Resale 84",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Shawnee Mission Park 5-Bed Motivated Play (Value 84 / Resale 84): Ranked #12 across all 30 KC metro properties with a 15-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $465K\u2013$480K.",
+      "valuation": {
+        "fmv_range": "$485K\u2013$515K",
+        "anchor_offer": "$458K\u2013$468K",
+        "target_close": "$465K\u2013$480K",
+        "walk_away": "$488K",
+        "est_capex": "$10K\u2013$15K",
+        "yr5_exit": "$585,000*",
+        "yr5_profit": "+$60K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "Low/modest $23/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1999).",
+        "Annual property taxes verified around $6,100/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $465K\u2013$480K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "BLUE VALLEY NW DOUBLE-LOT POWER-LINE ARBITRAGE",
@@ -689,7 +1228,7 @@
     "ask": 499900,
     "target_low": 475000,
     "target_high": 488000,
-    "annual_tax": 5454,
+    "annual_tax": 5340,
     "monthly_hoa": 50,
     "fenced": "Yes (2024 Fence \u2014 0.46 Ac!)",
     "value_score": 83.4,
@@ -710,24 +1249,100 @@
     ],
     "rank": 13,
     "pay_5pct_ask": {
-      "total": 4034,
+      "total": 4024,
       "pi": 3112,
       "pmi": 218,
-      "tax": 454,
+      "tax": 445,
       "ins": 200,
       "hoa": 50,
       "cash_5pct": 24995
     },
     "pay_5pct_tgt": {
-      "total": 3904,
+      "total": 3895,
       "pi": 2997,
       "pmi": 210,
-      "tax": 454,
+      "tax": 445,
       "ins": 193,
       "hoa": 50,
       "cash_5pct": 24075
     },
-    "psf": 138
+    "psf": 138,
+    "details": {
+      "audit_level": "Full Visual PDF Audit",
+      "forensic_grade": "B+ / A- (8.34 / 10)",
+      "pdf_file": "docs/9904_W_121st_Ter_Comprehensive_Report.pdf",
+      "pdf_pages": 16,
+      "pdf_size": "9.0 MB",
+      "pdf_title": "9904 W 121st Ter \u2014 16-Page Forensic Photo & Satellite Appraisal Dossier",
+      "executive_verdict": "Auditing all 46 MLS listing photos and Esri Zoom-19/17 satellite imagery solved why this 3,624 sf Blue Valley Northwest home is priced $40K\u2013$60K below neighborhood comps: a massive Evergy galvanized steel transmission pole + guy wire sit INSIDE the fenced backyard at a dual N\u2013S / E\u2013W corridor junction. Even after pricing in a permanent -$25K to -$35K power-line penalty and 1984 bath/siding updates, negotiating $480K\u2013$488K still produces the #1 projected 5-year net wealth gain (+$91.6K) in your entire search.",
+      "valuation": {
+        "fmv_range": "$515,000 \u2013 $525,000 (adj. for pole)",
+        "anchor_offer": "$472,000 \u2013 $475,000",
+        "target_close": "$480,000 \u2013 $488,000",
+        "walk_away": "$495,000 (unless roof & HVAC newer)",
+        "est_capex": "$18K \u2013 $35K (primary bath + siding/trees)",
+        "yr5_exit": "$617,600 (base 3.5%/yr)",
+        "yr5_profit": "+$68.3K price / +$91.6K total w/ paydown"
+      },
+      "forensic_catches": [
+        "SMOKING GUN (Photos 42, 44 & Satellite Zoom 19/17): Galvanized steel transmission monopole + yellow guy wire stand INSIDE the fenced yard, with a two-pole H-frame tower along the east fence at a 90\u00b0 dual Evergy right-of-way junction. Next-door 9900 W 121st (on same corridor) Zestimates $492.8K vs. off-pole 9908 at $545.5K.",
+        "Hidden Primary Shower (Photo 30): Mirror reflection reveals a green cloth shower curtain concealing an unphotographed shower stall behind the door; both baths retain 1984 cultured marble/acrylic ($18K\u2013$28K remodel).",
+        "1984 Rear/Side Wood Siding & Valley Moss (Photos 00 & 41): Front is stucco/stone (with green moss in front-right roof valley), while rear/sides are original vertical grooved T1-11 wood siding\u2014explaining the Nov 27 'siding repairs happening now!' note. Two giant trees sit 2\u20136 ft off the deck/foundation.",
+        "Freestanding Kitchen Island Trap (Photos 11\u201312): Real 2023 quartz counters & LG gas range, BUT the 'custom island' is unattached wood furniture (must write into contract!), painted 1984 cabinet boxes have raw unpainted undersides, and the budget 'akdy' chimney hood needs exterior-venting verification.",
+        "Camera Blind Spots & Radon: Zero of 46 photos show the garage interior, furnace, A/C condenser, water heater, electrical panel, or unfinished basement walls (active exterior radon fan pipe IS visible in Photo 41).",
+        "MLS vs. County Sq Ft & Warranty: MLS claims 2,695 AG + 929 daylight LL = 3,624 sf (1984) vs. JoCo record 2,474 sf (1986) = +221 sf GLA variance. Homes.com MLS confirms seller still carries a $660 Choice Home Ultimate Warranty ($100 deductible)."
+      ],
+      "comps": [
+        {
+          "address": "12131 Farley St (Kensington Manor)",
+          "price": "$525,000 (Dec 10, 2026)",
+          "specs": "4 bd / 3.5 ba \u2022 3,650 sf \u2022 0.28 ac \u2022 1985",
+          "takeaway": "Same era, size & $600 HOA\u2014sold $25K ABOVE subject's ask on a 40% smaller lot."
+        },
+        {
+          "address": "10004 W 123rd St (Kensington Manor)",
+          "price": "$540,000 (Nov 13, 2026)",
+          "specs": "4 bd / 2.5 ba \u2022 3,632 sf \u2022 0.21 ac \u2022 1985",
+          "takeaway": "Closed $40K over subject's ask on HALF the lot size with updated baths."
+        },
+        {
+          "address": "12432 Perry St (Kensington Manor)",
+          "price": "$540,000 (Nov 16, 2026)",
+          "specs": "4 bd / 2.5 ba \u2022 3,549 sf \u2022 0.28 ac \u2022 New Roof",
+          "takeaway": "Brand-new Oct 2026 roof; proves winter clearing floor for clean off-pole lots."
+        },
+        {
+          "address": "12516 Connell St & 9613 W 125th St",
+          "price": "$599,995\u2013$600,000 (Aug/Nov 2026)",
+          "specs": "4 bd / 3.5\u20134.5 ba \u2022 3,692\u20133,944 sf",
+          "takeaway": "Ceiling benchmarks ($152\u2013$163/sf)\u2014pending in 2 days when updated."
+        }
+      ],
+      "realtor_questions": [
+        "Can you pull the recorded Evergy utility easement plat for 9904 W 121st Ter and confirm FHA/VA tower fall-zone clearance so 2031 resale buyers won't be blocked?",
+        "What are the exact ages & permits for the roof, furnace, A/C condenser, water heater, and electrical panel (none are photographed in the 46 MLS images)?",
+        "Will the seller confirm in writing that the freestanding kitchen island, stainless refrigerator, and $660 Choice Home Ultimate Warranty convey at closing?",
+        "What specific siding repairs were completed on Nov 27 on the 1984 rear/side T1-11 wood siding, and are receipts + Seller's Disclosure available?",
+        "Can we inspect the hidden primary shower behind the green curtain (Photo 30) and review JoCo records on the +221 sf GLA difference (2,695 MLS vs 2,474 county)?"
+      ],
+      "related_docs": [
+        {
+          "title": "9904 W 121st Ter Full 16-Page Photo PDF (9.0 MB)",
+          "href": "docs/9904_W_121st_Ter_Comprehensive_Report.pdf",
+          "type": "pdf"
+        },
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "2016 MODERN 3-CAR GREENSPACE PLAY",
@@ -783,7 +1398,50 @@
       "hoa": 44,
       "cash_5pct": 25625
     },
-    "psf": 195
+    "psf": 195,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 80 / Resale 86",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "2016 Modern 3-Car Greenspace Play (Value 80 / Resale 86): Ranked #14 across all 30 KC metro properties with a 18-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $505K\u2013$520K.",
+      "valuation": {
+        "fmv_range": "$520K\u2013$545K",
+        "anchor_offer": "$498K\u2013$508K",
+        "target_close": "$505K\u2013$520K",
+        "walk_away": "$528K",
+        "est_capex": "$5K\u2013$10K",
+        "yr5_exit": "$630,000*",
+        "yr5_profit": "+$65K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "Low/modest $44/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 2016).",
+        "Annual property taxes verified around $6,400/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $505K\u2013$520K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "2026-UPDATED 5-BED FLIP NEGOTIATION PLAY",
@@ -839,7 +1497,47 @@
       "hoa": 0,
       "cash_5pct": 23250
     },
-    "psf": 158
+    "psf": 158,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 81 / Resale 84",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Sharp 5-minute commute and freshly updated 5-bed / 3.5-bath interior with $0 HOA \u2014 ALREADY cut -$20K in 3 weeks! CRITICAL AUDIT FLAG: Investor flip history shows prior $405K listing/sale in Aug 2026 before relisting $110K higher, so inspect permits, HVAC, roof & craftsmanship ruthlessly.",
+      "valuation": {
+        "fmv_range": "$470K\u2013$495K",
+        "anchor_offer": "$448K\u2013$458K",
+        "target_close": "$455K\u2013$475K",
+        "walk_away": "$485K",
+        "est_capex": "$8K\u2013$18K (flip audit)",
+        "yr5_exit": "$580,000*",
+        "yr5_profit": "+$62K est.*"
+      },
+      "forensic_catches": [
+        "INVESTOR FLIP CHECK: Purchased around $405K in Aug 2026 (MLS #2629716) and relisted at $515K \u2192 $495K \u2014 audit every permit!",
+        "Verify backyard fence status on tour (easily fenceable 0.22-ac city lot).",
+        "1980 bones underneath cosmetic flip: scope sewer lateral & verify HVAC/roof ages."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What permits were pulled for the 2026 renovation (especially electrical, plumbing, and added 5th bed / 3.5th bath)?",
+        "Were the roof, HVAC, water heater, and windows replaced during the flip, or are they older?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "HEATHERSTONE ZERO-STRESS TURNKEY SAFE BET",
@@ -895,7 +1593,50 @@
       "hoa": 31,
       "cash_5pct": 21800
     },
-    "psf": 181
+    "psf": 181,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 74 / Resale 88",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Heatherstone Zero-Stress Turnkey Safe Bet (Value 74 / Resale 88): Ranked #16 across all 30 KC metro properties with a 11-minute commute to 7500 W 110th St. Confirm exact fence line and rear enclosure during your tour (lot appears fenceable). Strong candidate for a winter offer inside $430K\u2013$442K.",
+      "valuation": {
+        "fmv_range": "$445K\u2013$465K",
+        "anchor_offer": "$425K\u2013$432K",
+        "target_close": "$430K\u2013$442K",
+        "walk_away": "$448K",
+        "est_capex": "$5K (2026 roof/HVAC!)",
+        "yr5_exit": "$535,000*",
+        "yr5_profit": "+$55K est.*"
+      },
+      "forensic_catches": [
+        "Confirm exact fence line and rear enclosure during your tour (lot appears fenceable).",
+        "Low/modest $31/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1990).",
+        "Annual property taxes verified around $5,304/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Confirm exact fence line and rear enclosure during your tour (lot appears fenceable).",
+        "Given current winter market conditions, is the seller open to an offer around $430K\u2013$442K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "BLUE VALLEY 1-ACRE REMODELED RANCH",
@@ -951,7 +1692,77 @@
       "hoa": 0,
       "cash_5pct": 20750
     },
-    "psf": 200
+    "psf": 200,
+    "details": {
+      "audit_level": "Full Visual PDF Audit",
+      "forensic_grade": "B+ (7.9 / 10)",
+      "pdf_file": "docs/18995_Lowell_Ave_Comprehensive_Report.pdf",
+      "pdf_pages": 17,
+      "pdf_size": "7.5 MB",
+      "pdf_title": "18995 Lowell Ave \u2014 17-Page Forensic Flip & Visual Appraisal Dossier",
+      "executive_verdict": "The cleanest, zero-drama Blue Valley 1-acre exit of all 7 deeply audited properties: brand-new roof, windows, septic, HVAC & water heater eliminate the biggest 1977 CapEx bombs, zero HOA, and flat creek-backed 1.00-acre lot. Watch four 90-day flip traps (Sept 18 ~$300K purchase \u2192 Dec 17 $439K relist = +46% markup): ANSI Z765 1,195 sf above-grade GLA ($367/sf AG!), Bath #3 permits, 3-bed vs 4-bed septic sizing, and the missing fridge.",
+      "valuation": {
+        "fmv_range": "$415,000 \u2013 $429,000 (ANSI point $422K)",
+        "anchor_offer": "$408,000 \u2013 $412,000 + Fridge",
+        "target_close": "$412,000 \u2013 $420,000",
+        "walk_away": "$428,000 net",
+        "est_capex": "$6K \u2013 $12K (optional fence + fridge)",
+        "yr5_exit": "$510,700 (3.8%/yr)",
+        "yr5_profit": "+$47.4K price (excl. principal paydown)"
+      },
+      "forensic_catches": [
+        "90-Day Investor Flip Math (MLS #2595169 \u2192 #2654710): Listed at $300K with new septic, HVAC & water tank ALREADY installed, closed Sep 18, 2026, and relisted Dec 17 at $439K (+$139K!) after cosmetic finishes + Bath #3.",
+        "ANSI Z765 Appraisal-Gap Trap: Appraisers separate 1,195 sf ABOVE-GRADE GLA from ~1,000 sf below-grade finished area. Asking $439K = $367/sf above grade \u2014 NEVER waive your appraisal contingency!",
+        "Lower-Level '4th Bedroom' & Bath #3 Permits: Lower-level windows appear non-egress (cannot legally count as a conforming 4th bedroom without egress well), and Johnson County permit sign-off for Bath #3 must be pulled.",
+        "Septic Sizing & Missing Fridge: Verify the new septic tank/field was rated for 4 bedrooms (not original 3 beds), and verify refrigerator inclusion (MLS remarks mismatch photo).",
+        "2027 Post-Flip Property Tax Jump (+18%): Pre-flip taxes jumped +32.5% (2023 $3,239 \u2192 2025 $4,292 on $369K appraisal); expect ~$4,950\u2013$5,150/yr after reassessment near sale price.",
+        "USDA Map-Eligible (But Income-Capped): Even though Lowell Ave sits inside the USDA eligibility zone, $165K solo income exceeds the ~$119.8K JoCo 1\u20134 person household cap \u2014 plan Conventional 5% down."
+      ],
+      "comps": [
+        {
+          "address": "19005 Lowell Ave (Next Door!)",
+          "price": "$415,000 (Jun 18, 2026)",
+          "specs": "3 bd / 2 ba \u2022 1,802 sf \u2022 1.16 ac \u2022 1977",
+          "takeaway": "Same year, next door, slightly larger lot\u2014pending in 5 DAYS! Strongest anchor."
+        },
+        {
+          "address": "7001 W 202nd Ter (Bucyrus JoCo)",
+          "price": "$424,950 (Nov 24, 2026)",
+          "specs": "3 bd / 2.5 ba \u2022 1,772 sf \u2022 1.01 ac \u2022 1986",
+          "takeaway": "Stick-built 1-acre Blue Valley comp\u2014pending in 9 days."
+        },
+        {
+          "address": "5625 W 201st St (Stilwell)",
+          "price": "$499,000 (Sep 25, 2026)",
+          "specs": "3 bd / 2 ba \u2022 2,195 sf true ranch \u2022 ~1 ac",
+          "takeaway": "Same total sf but single-level vaulted ranch; explains ~$60K\u2013$80K Raised Ranch discount."
+        }
+      ],
+      "realtor_questions": [
+        "What exact price did the flipper close at on Sept 18, 2026 (MLS #2595169) when the new septic and HVAC were already installed?",
+        "Did they pull Johnson County building permits and final inspections for the new lower-level 3rd full bathroom and finished basement?",
+        "Is the brand-new septic system permitted for 3 bedrooms or 4 bedrooms, and are there inspection/pumping documents?",
+        "Are the lower-level windows legal egress size, or is the '4th bedroom' strictly non-conforming?",
+        "Does the refrigerator convey (MLS discrepancy), and can we pull the FEMA flood panel for the rear creek line?"
+      ],
+      "related_docs": [
+        {
+          "title": "18995 Lowell Ave Full 17-Page Photo PDF (7.5 MB)",
+          "href": "docs/18995_Lowell_Ave_Comprehensive_Report.pdf",
+          "type": "pdf"
+        },
+        {
+          "title": "3-Property Head-to-Head Appraisal",
+          "href": "docs/three_property_appraisal_report.html",
+          "type": "report"
+        },
+        {
+          "title": "Stilwell & Bucyrus 2025\u201326 Closed Comps",
+          "href": "docs/historical_closed_comps_catalog.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "2010 MODERN 3-CAR BUYDOWN PLAY",
@@ -1007,7 +1818,50 @@
       "hoa": 50,
       "cash_5pct": 27750
     },
-    "psf": 227
+    "psf": 227,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 78 / Resale 85",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "2010 Modern 3-Car Buydown Play (Value 78 / Resale 85): Ranked #18 across all 30 KC metro properties with a 18-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $545K\u2013$565K.",
+      "valuation": {
+        "fmv_range": "$565K\u2013$595K",
+        "anchor_offer": "$538K\u2013$548K",
+        "target_close": "$545K\u2013$565K",
+        "walk_away": "$575K",
+        "est_capex": "$5K\u2013$10K (modern)",
+        "yr5_exit": "$675,000*",
+        "yr5_profit": "+$65K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "Low/modest $50/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 2010).",
+        "Annual property taxes verified around $6,400/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $545K\u2013$565K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "COUNTRY HILL -$30K FENCED BUDGET GEM",
@@ -1063,7 +1917,50 @@
       "hoa": 27,
       "cash_5pct": 18375
     },
-    "psf": 196
+    "psf": 196,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 81 / Resale 81",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Country Hill -$30K Fenced Budget Gem (Value 81 / Resale 81): Ranked #19 across all 30 KC metro properties with a 11-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $360K\u2013$375K.",
+      "valuation": {
+        "fmv_range": "$380K\u2013$400K",
+        "anchor_offer": "$352K\u2013$362K",
+        "target_close": "$360K\u2013$375K",
+        "walk_away": "$382K",
+        "est_capex": "$10K\u2013$15K",
+        "yr5_exit": "$460,000*",
+        "yr5_profit": "+$45K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "Low/modest $27/mo HOA \u2014 request CC&Rs, budget, and any upcoming dues changes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1976).",
+        "Annual property taxes verified around $4,400/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $360K\u2013$375K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "PRAIRIE VILLAGE SM-EAST LIQUIDITY FORTRESS",
@@ -1119,7 +2016,50 @@
       "hoa": 0,
       "cash_5pct": 25375
     },
-    "psf": 249
+    "psf": 249,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 69 / Resale 91",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Prairie Village Sm-East Liquidity Fortress (Value 69 / Resale 91): Ranked #20 across all 30 KC metro properties with a 10-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $500K\u2013$515K.",
+      "valuation": {
+        "fmv_range": "$505K\u2013$530K",
+        "anchor_offer": "$498K\u2013$505K",
+        "target_close": "$500K\u2013$515K",
+        "walk_away": "$525K",
+        "est_capex": "$5K\u2013$12K",
+        "yr5_exit": "$625,000*",
+        "yr5_profit": "+$62K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "$0 HOA maximizes future buyer-pool purchasing power and avoids annual dues hikes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1956).",
+        "Annual property taxes verified around $4,970/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $500K\u2013$515K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "OLD OVERLAND PARK $299K SWEAT-EQUITY FLOOR",
@@ -1175,7 +2115,50 @@
       "hoa": 0,
       "cash_5pct": 14300
     },
-    "psf": 140
+    "psf": 140,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 80 / Resale 79",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Old Overland Park $299K Sweat-Equity Floor (Value 80 / Resale 79): Ranked #21 across all 30 KC metro properties with a 12-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $280K\u2013$292K.",
+      "valuation": {
+        "fmv_range": "$315K\u2013$345K",
+        "anchor_offer": "$272K\u2013$282K",
+        "target_close": "$280K\u2013$292K",
+        "walk_away": "$298K",
+        "est_capex": "$25K\u2013$45K (as-is)",
+        "yr5_exit": "$385,000*",
+        "yr5_profit": "+$42K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "$0 HOA maximizes future buyer-pool purchasing power and avoids annual dues hikes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1954).",
+        "Annual property taxes verified around $4,668/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $280K\u2013$292K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "SHOPS OF PV WALKABLE CHARMER",
@@ -1231,7 +2214,50 @@
       "hoa": 0,
       "cash_5pct": 27250
     },
-    "psf": 286
+    "psf": 286,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 72 / Resale 87",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Shops Of Pv Walkable Charmer (Value 72 / Resale 87): Ranked #22 across all 30 KC metro properties with a 13-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $535K\u2013$555K.",
+      "valuation": {
+        "fmv_range": "$540K\u2013$580K",
+        "anchor_offer": "$525K\u2013$538K",
+        "target_close": "$535K\u2013$555K",
+        "walk_away": "$565K",
+        "est_capex": "$15K\u2013$25K",
+        "yr5_exit": "$660,000*",
+        "yr5_profit": "+$50K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "$0 HOA maximizes future buyer-pool purchasing power and avoids annual dues hikes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1951).",
+        "Annual property taxes verified around $7,093/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $535K\u2013$555K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "STILWELL BLUE VALLEY DRAINAGE DISCOUNT",
@@ -1250,7 +2276,7 @@
     "ask": 430000,
     "target_low": 395000,
     "target_high": 408000,
-    "annual_tax": 4650,
+    "annual_tax": 4864,
     "monthly_hoa": 0,
     "fenced": "No (0.57-Ac Sloped; Fenceable)",
     "value_score": 79.0,
@@ -1269,24 +2295,94 @@
     ],
     "rank": 23,
     "pay_5pct_ask": {
-      "total": 3423,
+      "total": 3441,
       "pi": 2677,
       "pmi": 187,
-      "tax": 388,
+      "tax": 405,
       "ins": 172,
       "hoa": 0,
       "cash_5pct": 21500
     },
     "pay_5pct_tgt": {
-      "total": 3222,
+      "total": 3240,
       "pi": 2499,
       "pmi": 175,
-      "tax": 388,
+      "tax": 405,
       "ins": 161,
       "hoa": 0,
       "cash_5pct": 20075
     },
-    "psf": 170
+    "psf": 170,
+    "details": {
+      "audit_level": "Full Visual PDF Audit",
+      "forensic_grade": "B+ (7.8 / 10)",
+      "pdf_file": "docs/16015_Meadow_Ln_Comprehensive_Report.pdf",
+      "pdf_pages": 17,
+      "pdf_size": "6.2 MB",
+      "pdf_title": "16015 Meadow Ln \u2014 17-Page Forensic Photo & Forced-Equity Appraisal Dossier",
+      "executive_verdict": "Huge real above-grade space (2,526 sf + finished LL), public water/sewer, quiet cul-de-sac, and verified Blue Valley USD 229 schools \u2014 slashed -$159K off last year's $589K ask (198+ DOM, plus advertised $5,000 Holiday Buyer Bonus = $425K net!). Its discount reflects a steep sloped rocky yard, water/drainage & foundation questions, 1977 panel/wood siding risk, and the 3-bedroom filter penalty (converting the bonus room/LL into a legal 4th bed unlocks +$45K\u2013$60K equity).",
+      "valuation": {
+        "fmv_range": "$405,000 \u2013 $435,000 (point $420K)",
+        "anchor_offer": "$398K\u2013$402K + $10K credit",
+        "target_close": "$400,000 \u2013 $408,000 net",
+        "walk_away": "$420,000 net",
+        "est_capex": "$30K \u2013 $45K (drainage + panel + 4th bed)",
+        "yr5_exit": "$499,900 (base; $545K+ w/ 4th bed)",
+        "yr5_profit": "+$23.4K base / +$49K+ forced equity"
+      },
+      "forensic_catches": [
+        "18-Month / -$159K Stigma & Holiday Bonus: Prior MLS #2601782 started at $589K; current MLS #2625269 cut from $495K \u2192 $430K (198+ DOM) + verbatim '$5,000 Holiday Buyer Bonus before Dec 31' = $425K effective ask!",
+        "Steep Rear Swale, Foundation & Drainage Risk (Photos 25\u201327): Sloped rocky hillside backyard funnels runoff toward the structure\u2014must order structural engineer / drainage & sump-pump evaluation!",
+        "Square Footage & Ownership Mystery: Confirm exact JoCo finished AG vs. BG square footage (2,526 AG vs. county record). MLS 'Ownership: Other' signals Trust/Estate/LLC/Relo (vacant staging, excluded central vac, missing fridge).",
+        "1977 Electrical Panel, Wood Siding & Hazard Tree (Photos 24\u201327): Check whether the 1977 breaker panel is FPE/Zinsco (instant $2.5K\u2013$4.5K replacement), check glass-less shower enclosures, wood-siding rot & large tree leaning near lot.",
+        "Tax Escalation: Taxes spiked +52% from $3,193 (2022) to $4,864 (2025) on top of $700/yr River Ridge Farms HOA.",
+        "Forced-Equity Unlock: Adding a conforming doorway/closet upstairs or legal egress window in the lower level converts 3 bd \u2192 4 bd ($8K\u2013$25K cost \u2192 +$45K\u2013$60K ARV lift toward $480K\u2013$525K!)."
+      ],
+      "comps": [
+        {
+          "address": "16042 Meadow Ln (Same Street!)",
+          "price": "$399,000 (Sep 28, 2026)",
+          "specs": "4 bd / 2.5 ba \u2022 2,433 sf \u2022 0.62 ac \u2022 1977",
+          "takeaway": "Pending in 2 DAYS at $399K (later relisted/pending at $440K w/ 2,872 sf)."
+        },
+        {
+          "address": "16206 Riggs Rd (North Stilwell)",
+          "price": "$500,000 (Jul 2, 2026)",
+          "specs": "4 bd / 2.5 ba \u2022 2,317 sf \u2022 1.00 ac \u2022 1978",
+          "takeaway": "Shows ~$70K\u2013$85K jump for a 1.0-ac lot + 4th bed in same 1970s era."
+        },
+        {
+          "address": "6901 W 202nd Ter (Bucyrus JoCo)",
+          "price": "$515,000 (Aug 26, 2026)",
+          "specs": "4 bd / 2.5 ba \u2022 2,546 sf \u2022 1.01 ac \u2022 1977",
+          "takeaway": "Identical size & year on a level 1-acre lot in Coventry Estates."
+        }
+      ],
+      "realtor_questions": [
+        "Who owns 16015 Meadow Ln ('Ownership: Other' in MLS), what was their purchase basis, and can we see prior MLS #2601782 disclosures/inspections?",
+        "Has there ever been water intrusion, sump-pump failure, or foundation repair along the sloped rear swale/basement walls?",
+        "Confirm exact Johnson County above-grade vs. below-grade square footage (MLS claims 2,526 AG) and whether the 1977 electrical panel is FPE/Zinsco.",
+        "Will the seller confirm Blue River vs. Sunrise Point Elementary feeder and share River Ridge Farms HOA bylaws/budget?",
+        "Is the seller open to structuring $7,700\u2013$10,000 as a closing credit for a 2-1 rate buydown (using the Dec 31 bonus leverage)?"
+      ],
+      "related_docs": [
+        {
+          "title": "16015 Meadow Ln Full 17-Page Photo PDF (6.2 MB)",
+          "href": "docs/16015_Meadow_Ln_Comprehensive_Report.pdf",
+          "type": "pdf"
+        },
+        {
+          "title": "3-Property Head-to-Head Appraisal",
+          "href": "docs/three_property_appraisal_report.html",
+          "type": "report"
+        },
+        {
+          "title": "Stilwell & Bucyrus 2025\u201326 Closed Comps",
+          "href": "docs/historical_closed_comps_catalog.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "ENTRY-LEVEL PRAIRIE VILLAGE 1-CAR PLAY",
@@ -1341,7 +2437,50 @@
       "hoa": 0,
       "cash_5pct": 20925
     },
-    "psf": 274
+    "psf": 274,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 70 / Resale 86",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Entry-Level Prairie Village 1-Car Play (Value 70 / Resale 86): Ranked #24 across all 30 KC metro properties with a 12-minute commute to 7500 W 110th St. Backyard is verified fenced. Strong candidate for a winter offer inside $412K\u2013$425K.",
+      "valuation": {
+        "fmv_range": "$425K\u2013$450K",
+        "anchor_offer": "$408K\u2013$415K",
+        "target_close": "$412K\u2013$425K",
+        "walk_away": "$432K",
+        "est_capex": "$10K\u2013$15K",
+        "yr5_exit": "$505,000*",
+        "yr5_profit": "+$42K est.*"
+      },
+      "forensic_catches": [
+        "Backyard is verified fenced.",
+        "$0 HOA maximizes future buyer-pool purchasing power and avoids annual dues hikes.",
+        "Verify roof, HVAC, water heater, electrical panel, and sewer lateral ages (built 1951).",
+        "Annual property taxes verified around $4,800/yr \u2014 verify exact 2026 bill & special assessments before closing."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What are the exact ages of the roof, HVAC, water heater, windows, and electrical panel?",
+        "Can we review the Seller's Disclosure, HOA CC&Rs (if applicable), and any recent inspection or repair receipts?",
+        "Backyard is verified fenced.",
+        "Given current winter market conditions, is the seller open to an offer around $412K\u2013$425K or a closing credit toward a 2-1 rate buydown?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "BLUE VALLEY REMODELED PATIO (HIGH-HOA WATCH)",
@@ -1396,7 +2535,47 @@
       "hoa": 390,
       "cash_5pct": 18575
     },
-    "psf": 188
+    "psf": 188,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 66 / Resale 85",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "WATCH OUT FOR THE HOA TRAP: At $385K with a full 2026 remodel, fenced yard, 3 full baths & Blue Valley schools, this looks like a bargain \u2014 until you factor in the $390/month ($4,680/year!) Treesmill maintenance-provided HOA. That single fee equals ~$60,000 of hidden mortgage debt, pushing the 5%-down payment ($3,475/mo) right beside much larger $0-HOA Overland Park homes!",
+      "valuation": {
+        "fmv_range": "$375K\u2013$395K",
+        "anchor_offer": "$358K\u2013$365K",
+        "target_close": "$365K\u2013$378K",
+        "walk_away": "$382K",
+        "est_capex": "$5K (2026 remodel)",
+        "yr5_exit": "$455,000*",
+        "yr5_profit": "+$35K est.* (HOA drag)"
+      },
+      "forensic_catches": [
+        "Every $100/mo in HOA dues kills ~$15,000 of mortgage buying power (so $390/mo acts like ~$60K hidden debt).",
+        "Tiny 0.14-acre patio lot shrinks the traditional family resale buyer pool in Year 5.",
+        "Pull HOA reserve study & recent fee-increase history (maintenance-provided HOAs escalate steadily!)."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "What exact items does the $390/mo Treesmill HOA cover (roof, siding, paint, lawn, snow, trash, insurance)?",
+        "Have there been any special assessments or planned dues increases in the last 3 years?"
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
   },
   {
     "nickname": "SOUTH KCMO MANSION (SCHOOL/TAX TRAP)",
@@ -1450,6 +2629,521 @@
       "hoa": 45,
       "cash_5pct": 24500
     },
-    "psf": 126
+    "psf": 126,
+    "details": {
+      "audit_level": "KC Metro Underwriting",
+      "forensic_grade": "Value 88 / Resale 60",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Classic 'Looks Cheap, Resells Hard' Trap: 4,166 sf ($126/sf), 4.5 baths, 3-car garage & steam shower 11 minutes away screams deal \u2014 until you see Grandview C-4 schools, $7,949/yr Jackson County MO property taxes (with unsettled county reassessment litigation through 2028), and stucco exterior maintenance risk. Great lifestyle mansion only for 15+ yr non-school buyers.",
+      "valuation": {
+        "fmv_range": "$495K\u2013$535K",
+        "anchor_offer": "$472K\u2013$485K",
+        "target_close": "$480K\u2013$500K",
+        "walk_away": "$508K",
+        "est_capex": "$10K\u2013$20K (stucco)",
+        "yr5_exit": "$574,200",
+        "yr5_profit": "+$31,100 (school/tax drag)"
+      },
+      "forensic_catches": [
+        "Grandview C-4 school zoning eliminates most $550K+ KC family move-up buyers on resale.",
+        "Jackson County MO property taxes ($7,949/yr!) carry ongoing reassessment litigation risk through 2028.",
+        "Stucco exterior requires moisture-probe inspection to rule out hidden sheathing rot."
+      ],
+      "comps": [],
+      "realtor_questions": [
+        "Has a stucco moisture intrusion inspection been performed recently?",
+        "Confirm current Jackson County tax appeal status and whether rear yard is fully fenced."
+      ],
+      "related_docs": [
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        },
+        {
+          "title": "All-In-One 26-Home Master Shortlist",
+          "href": "docs/kc_all_in_one_master_shortlist.html",
+          "type": "report"
+        }
+      ]
+    }
+  },
+  {
+    "nickname": "4.74-ACRE CUL-DE-SAC & HIDDEN 30\u00d750 SHOP",
+    "address": "14065 W 202nd Ter, Spring Hill, KS 66083",
+    "mls": "2655857",
+    "url": "https://www.zillow.com/homedetails/14065-W-202nd-Ter-Spring-Hill-KS-66083/75531332_zpid/",
+    "status": "Coming Soon (Dec 28)",
+    "area": "Spring Hill (Aubry Twp) \u2022 USD 230 (8/9/8)",
+    "drive_min": 23,
+    "lot": "4.74 ac",
+    "sqft": 2049,
+    "sqft_detail": "2,049 AG + Full Unfin Bsmt + 30\u00d750 Shop",
+    "beds": 4,
+    "baths": "2F",
+    "year": 1972,
+    "ask": 575000,
+    "target_low": 485000,
+    "target_high": 535000,
+    "annual_tax": 7359,
+    "monthly_hoa": 0,
+    "fenced": "No (4.74-Ac Pasture; Fenceable)",
+    "value_score": 73.0,
+    "category": "Full PDF Audit \u2014 Acreage & Shop Play",
+    "pros": [
+      "Elite 4.74-acre level prime-farmland tract (2.2% grade, ~2.8 usable pasture ac) w/ $0 HOA",
+      "Dead-end 12-estate paved cul-de-sac surrounded by open farmland \u2014 highest privacy of all audited homes",
+      "Hidden ~30'\u00d750' detached metal shop w/ tall ceilings, concrete floor, separate electric & own driveway",
+      "Verified 8/9/8 Spring Hill USD 230 schools (Forest Spring MS rated 9/10!) + WaterOne city water",
+      "Full 10-page aerial & tax forensic PDF already completed (listed Dec 28 at $575K after being off-market!)"
+    ],
+    "cons": [
+      "High $7,359/yr property tax (117.659 mills!) pushes 5%-down payment near ~$4,672/mo at ask",
+      "54-year-old private septic (zero public sewer; failed lateral costs $30K\u2013$45K) + visible 500-gal propane tank",
+      "NOT fenced & 18-year outdoor storage (boats/trailers/vehicles/lumber) behind the shop needs broom-clean removal",
+      "Zillow's $660.7K Zestimate & mismatched thumbnail are inflated by +$95K\u2013$125K vs. JoCo Tax ($548.3K) & Redfin ($566.5K)",
+      "Only 2 full baths on a 1972 ranch ($281/sf); full unfinished basement awaits buildout"
+    ],
+    "rank": 27,
+    "psf": 281,
+    "pay_5pct_ask": {
+      "total": 4673,
+      "pi": 3579,
+      "pmi": 250,
+      "tax": 613,
+      "ins": 230,
+      "hoa": 0,
+      "cash_5pct": 28750
+    },
+    "pay_5pct_tgt": {
+      "total": 4214,
+      "pi": 3175,
+      "pmi": 222,
+      "tax": 613,
+      "ins": 204,
+      "hoa": 0,
+      "cash_5pct": 25500
+    },
+    "details": {
+      "audit_level": "Full Visual PDF Audit",
+      "forensic_grade": "B- (7.3 / 10)",
+      "pdf_file": "docs/14065_W_202nd_Ter_Comprehensive_Report.pdf",
+      "pdf_pages": 10,
+      "pdf_size": "7.5 MB",
+      "pdf_title": "14065 W 202nd Ter \u2014 10-Page Aerial, Tax & 38-Year History Forensic Dossier",
+      "executive_verdict": "UPDATED STATUS: Was off-market during our Dec 28 PDF audit and just hit MLS #2655857 as Coming Soon on Dec 28, 2026 at $575,000! As pure land, privacy & shop utility it scores an A- (8.8/10) \u2014 beating 2675 W 215th St on every physical metric with 4.74 level acres, a hidden ~30'\u00d750' concrete-floor metal shop, WaterOne city water, paved dead-end cul-de-sac, and 8/9/8 USD 230 schools. Overall B- reflects steep $7,359/yr taxes, 54-yr septic risk, 1972 2-bath interior unknowns, and Zillow's +$110K inflated Zestimate.",
+      "valuation": {
+        "fmv_range": "$480K\u2013$510K (dated) | $530K\u2013$565K (updated)",
+        "anchor_offer": "$455K\u2013$475K (dated) | $505K\u2013$525K (updated)",
+        "target_close": "$485,000 \u2013 $535,000",
+        "walk_away": "$535K (dated) / $585K (updated)",
+        "est_capex": "$15K\u2013$75K (septic/cleanup/interior)",
+        "yr5_exit": "Land-driven (~3.5%/yr)",
+        "yr5_profit": "Best if bought \u2264$525K w/ clean septic"
+      },
+      "forensic_catches": [
+        "Fresh MLS Alert (Dec 28): Listed Coming Soon #2655857 at $575,000 ($281/sf) \u2014 right above Redfin's $566.5K and JoCo Tax Appraisal ($548,290), but well below Zillow's glitched $660,700 Zestimate!",
+        "Zillow Wrong-Thumbnail & Scraper Warning: Off-market Zillow page (zpid 75531332) pulled a mismatched house photo & garbled tax data; always rely on 2024 JoCo ortho aerials and county records.",
+        "Hidden ~30'\u00d750' Metal Shop + 18-Yr Junk Storage: Separate driveway, tall ceilings, concrete floor & electric (~$35K\u2013$50K value), BUT boats/trailers/vehicles/lumber sat south of the barn since 2006 \u2014 mandate 'broom-clean' removal!",
+        "54-Year-Old Private Septic & Propane Tank: Zero public sewer ('No Service Provider'); a failed 1972 lateral field costs $30K\u2013$45K in JoCo! East-yard 500-gal tank confirms propane heating.",
+        "Brutal 117.659 Mill Levy ($7,359/yr Taxes!): Escalated from $5,137 \u2192 $7,359/yr in 5 years (56.7% goes to Spring Hill USD 230 bonds), and could hit $8K\u2013$8.6K/yr post-sale.",
+        "School Upgrade & Growth Tailwind: Official JoCo AIMS assigns Wolf Creek Elem (8/10), Forest Spring MS (9/10!) & Spring Hill HS (8/10); note USD 230 closed 2026\u201327 K\u20138 non-resident transfer slots due to rapid growth."
+      ],
+      "comps": [
+        {
+          "address": "13000 W 199th St (Golden Twin)",
+          "price": "$474,999 (Pending)",
+          "specs": "2.36 ac \u2022 Similar Aubry Twp corridor",
+          "takeaway": "Supports ~$530K\u2013$565K updated w/ +2.38 extra acres & 30'\u00d750' shop."
+        },
+        {
+          "address": "14145 W 202nd Ter (Next Door!)",
+          "price": "$550K\u2013$593K est.",
+          "specs": "2,587 sf \u2022 3 full baths",
+          "takeaway": "Larger 3-bath neighbor anchors ceiling; 14065 has only 2 baths."
+        }
+      ],
+      "realtor_questions": [
+        "Now that 14065 W 202nd Ter is Coming Soon (MLS #2655857, $575K), what are the interior ages of the roof, HVAC, windows, electrical panel, and kitchen/baths?",
+        "When was the 1972 private septic tank last pumped, inspected, or lateral-field replaced? (Budget $30K\u2013$45K if failed.)",
+        "Does the ~30'\u00d750' metal shop have a 220V subpanel, insulated walls, and permits, and will the seller remove all boats/trailers/lumber south of the barn broom-clean before closing?",
+        "What is the exact propane tank lease vs. ownership status and annual heating bill?",
+        "Verify live tax-reassessment projections at $550K\u2013$575K under Aubry Township's 117.659 mill levy."
+      ],
+      "related_docs": [
+        {
+          "title": "14065 W 202nd Ter Full 10-Page Aerial PDF (7.5 MB)",
+          "href": "docs/14065_W_202nd_Ter_Comprehensive_Report.pdf",
+          "type": "pdf"
+        },
+        {
+          "title": "Stilwell & Bucyrus 2025\u201326 Closed Comps",
+          "href": "docs/historical_closed_comps_catalog.html",
+          "type": "report"
+        }
+      ]
+    }
+  },
+  {
+    "nickname": "STILWELL METCALF FRONTAGE AS-IS FIXER",
+    "address": "19455 Metcalf Ave, Stilwell, KS 66085",
+    "mls": "2646089",
+    "url": "https://www.zillow.com/homedetails/19455-Metcalf-Ave-Stilwell-KS-66085/75531786_zpid/",
+    "status": "Active",
+    "area": "Stilwell \u2022 Blue Valley 229",
+    "drive_min": 20,
+    "lot": "0.78 ac",
+    "sqft": 2125,
+    "sqft_detail": "1,725 AG + 400 LL + Outbuilding",
+    "beds": 3,
+    "baths": "2F",
+    "year": 1978,
+    "ask": 429000,
+    "target_low": 365000,
+    "target_high": 380000,
+    "annual_tax": 3630,
+    "monthly_hoa": 0,
+    "fenced": "Verify (0.78-Ac Corner Lot; Fenceable)",
+    "value_score": 66.0,
+    "category": "Prior Audit \u2014 Arterial AS-IS Fixer",
+    "pros": [
+      "Blue Valley USD 229 schools on 0.78-acre corner lot w/ $0 HOA & low $3,630/yr taxes",
+      "Single-floor living (3 beds on main) + detached outbuilding workshop + separate dog-grooming entrance",
+      "Seller advertised roof replacement with full-price offer & dropped -$20K ($449K \u2192 $429K) on Dec 1",
+      "USDA map-eligible corridor (note: $165K solo income exceeds USDA ~119.8K cap)"
+    ],
+    "cons": [
+      "Direct busy Metcalf Ave arterial highway frontage severely limits 5-yr family resale liquidity",
+      "Sold strictly AS-IS (dated 1978 finishes, walk-in tub/shower, LVP & partially finished basement)",
+      "Only 2 full baths; verify 0.78 ac (Zillow) vs. 1 ac (MLS marketing) & fencing on corner lot",
+      "Bought at $289,950 list in 2021 (+55% markup) \u2014 16015 Meadow Ln & 18995 Lowell are far quieter streets"
+    ],
+    "rank": 28,
+    "psf": 202,
+    "pay_5pct_ask": {
+      "total": 3331,
+      "pi": 2671,
+      "pmi": 187,
+      "tax": 302,
+      "ins": 172,
+      "hoa": 0,
+      "cash_5pct": 21450
+    },
+    "pay_5pct_tgt": {
+      "total": 2933,
+      "pi": 2319,
+      "pmi": 162,
+      "tax": 302,
+      "ins": 150,
+      "hoa": 0,
+      "cash_5pct": 18625
+    },
+    "details": {
+      "audit_level": "Photo & MLS Audit (38 Photos)",
+      "forensic_grade": "C (6.6 / 10)",
+      "pdf_file": null,
+      "pdf_pages": null,
+      "pdf_size": null,
+      "pdf_title": null,
+      "executive_verdict": "Affordable Blue Valley USD 229 entry ($429K, -$20K cut Dec 1) with low $3,630/yr taxes and an outbuilding workshop, BUT compromised heavily by busy Metcalf Ave arterial frontage, AS-IS dated condition, and only 2 full baths. You get far superior quiet-street resale upside from 16015 Meadow Ln (~$405K) or 18995 Lowell Ave (~$415K) unless you specifically run a home pet-grooming/workshop business.",
+      "valuation": {
+        "fmv_range": "$365,000 \u2013 $390,000 (AS-IS)",
+        "anchor_offer": "$355,000 \u2013 $365,000",
+        "target_close": "$365,000 \u2013 $380,000",
+        "walk_away": "$395,000",
+        "est_capex": "$30K \u2013 $55K (cosmetic + roof/mechanicals)",
+        "yr5_exit": "Sluggish arterial resale",
+        "yr5_profit": "Weak vs. quiet-street Blue Valley peers"
+      },
+      "forensic_catches": [
+        "Direct Metcalf Ave Arterial Penalty: High commuter speed & noise crushes future family-buyer resale demand compared to cul-de-sac Blue Valley streets.",
+        "Seller 'New Roof' Fine Print: Trulia/MLS historical note stated seller replaces roof 'with asking price offer' \u2014 confirm whether roof credit applies after the Dec 1 cut to $429K!",
+        "Acreage Discrepancy: Zillow public lot records list 0.78 acres (33,977 sf) while listing remarks advertise 'close to an acre / 1 acre'.",
+        "Unique Dog-Grooming Room & Outbuilding: Separate entrance dog-wash room + convertible outbuilding add niche hobby/business utility (neutral-to-negative for standard family resale).",
+        "Sold AS-IS (2021 purchase listed $289,950) + USDA income-capped ($165K solo exceeds ~$119.8K cap)."
+      ],
+      "comps": [
+        {
+          "address": "16042 Meadow Ln (Quiet Cul-de-Sac)",
+          "price": "$399,000 (Sep 2026)",
+          "specs": "4 bd / 2.5 ba \u2022 2,433 sf \u2022 0.62 ac",
+          "takeaway": "Quiet street, more beds/sf & sold $30K below Metcalf's current ask!"
+        },
+        {
+          "address": "19005 Lowell Ave (Quiet Street)",
+          "price": "$415,000 (Jun 2026)",
+          "specs": "3 bd / 2 ba \u2022 1,802 sf \u2022 1.16 ac",
+          "takeaway": "Proves non-arterial acreage is dramatically more liquid."
+        }
+      ],
+      "realtor_questions": [
+        "Does the 'seller will replace roof at closing' offer still apply at a discounted offer below $429K, or strictly at full ask?",
+        "Why is the property sold AS-IS \u2014 are there known foundation, septic/lateral, HVAC, or electrical defects in the Seller's Disclosure?",
+        "Can you confirm the exact surveyed acreage (0.78 ac Zillow vs. 1.0 ac listing) and permitted status of the outbuilding and dog-grooming plumbing?"
+      ],
+      "related_docs": [
+        {
+          "title": "3-Property Head-to-Head Appraisal",
+          "href": "docs/three_property_appraisal_report.html",
+          "type": "report"
+        },
+        {
+          "title": "Stilwell & Bucyrus 2025\u201326 Closed Comps",
+          "href": "docs/historical_closed_comps_catalog.html",
+          "type": "report"
+        }
+      ]
+    }
+  },
+  {
+    "nickname": "OLD LEAWOOD 1-ACRE SLAB FLIP (TRAFFIC TRAP)",
+    "address": "9730 State Line Rd, Leawood, KS 66206",
+    "mls": "2647719",
+    "url": "https://www.zillow.com/homedetails/9730-State-Line-Rd-Leawood-KS-66206/75572697_zpid/",
+    "status": "Active",
+    "area": "Old Leawood (66206) \u2022 SM South",
+    "drive_min": 11,
+    "lot": "1.01 ac",
+    "sqft": 1466,
+    "sqft_detail": "1,466 Slab Ranch (0 Bsmt)",
+    "beds": 3,
+    "baths": "2F + 1H",
+    "year": 1956,
+    "ask": 469900,
+    "target_low": 395000,
+    "target_high": 420000,
+    "annual_tax": 5350,
+    "monthly_hoa": 0,
+    "fenced": "Verify (1.01-Ac Deep Yard; Fenceable)",
+    "value_score": 65.0,
+    "category": "Full PDF Audit \u2014 Land Floor / Arterial Flip",
+    "pros": [
+      "Rare 1.01-acre Old Leawood (66206) dirt floor surrounded by $650K\u2013$2.6M estates (~$330K\u2013$380K land value!)",
+      "Deep ~120-ft front setback w/ circle drive (nose-first exit avoids backing into traffic) & $0 HOA",
+      "Public water & sewer + FEMA Zone X + positive rear drainage away from slab + attic-routed HVAC ducts",
+      "Showstopper designer kitchen (waterfall quartz island, ZLINE 6-burner) & primary bath remodel",
+      "Investor dropped -$90K from $559.9K Jul '25 peak & failed at furnished MTR rental = big leverage! (16-pp PDF done)"
+    ],
+    "cons": [
+      "Direct 4-lane State Line Rd arterial traffic (-25% permanent resale penalty) facing KCMO 64114",
+      "1956 concrete slab = ZERO basement / Kansas tornado storm shelter & 70-yr under-slab cast-iron drain risk",
+      "Still overpriced by $40K\u2013$55K ($321/sf vs. 9826 State Line 2,472 sf sold at $425K!)",
+      "Unvented 6-burner island gas range (no hood/downdraft!) + MLS excludes fireplace & $3.5K fridge",
+      "Original 1956 front diamond-grid windows face traffic noise ($12K\u2013$18K); $40K+ driveway/window/vent CapEx"
+    ],
+    "rank": 29,
+    "psf": 321,
+    "pay_5pct_ask": {
+      "total": 3764,
+      "pi": 2925,
+      "pmi": 205,
+      "tax": 446,
+      "ins": 188,
+      "hoa": 0,
+      "cash_5pct": 23495
+    },
+    "pay_5pct_tgt": {
+      "total": 3323,
+      "pi": 2537,
+      "pmi": 177,
+      "tax": 446,
+      "ins": 163,
+      "hoa": 0,
+      "cash_5pct": 20375
+    },
+    "details": {
+      "audit_level": "Full Visual PDF Audit",
+      "forensic_grade": "C+ (6.5 / 10)",
+      "pdf_file": "docs/9730_State_Line_Rd_Comprehensive_Report.pdf",
+      "pdf_pages": 16,
+      "pdf_size": "6.4 MB",
+      "pdf_title": "9730 State Line Rd \u2014 16-Page Forensic Flip, Arterial & Land-Floor Dossier",
+      "executive_verdict": "Classic 'best ZIP code (Old Leawood 66206), compromised micro-location & slab bones' paradox: 1.01 acres gives you a rock-solid ~$330K\u2013$380K dirt floor surrounded by $650K\u2013$2.6M estates, and the kitchen/bath remodel is magazine-worthy. However, busy 4-lane State Line Rd traffic (-25% penalty), a tiny 1,466 sf 1956 slab with ZERO basement/storm shelter, unvented 6-burner gas range, excluded fireplace & $3.5K fridge, and $40K+ hidden CapEx make it a strict \u2264$415K play only.",
+      "valuation": {
+        "fmv_range": "$405,000 \u2013 $433,000 (point $422K)",
+        "anchor_offer": "$398,000 \u2013 $405,000",
+        "target_close": "$395,000 \u2013 $420,000",
+        "walk_away": "$425K\u2013$435K ceiling",
+        "est_capex": "$40K \u2013 $60K (windows/driveway/vent/chimney)",
+        "yr5_exit": "Capped by State Line traffic",
+        "yr5_profit": "Slim unless bought \u2264$415K"
+      },
+      "forensic_catches": [
+        "17-Month Failed Flip & MTR Bleeding: Listed Jul 2025 at $559.9K ($382/sf) \u2192 cut -$90K to $469.9K! Also failed as a furnished medical-traveler rental 1 mi from St. Joseph Medical ($4,500 \u2192 $3,500/mo, zero takers).",
+        "Direct 4-Lane State Line Rd Arterial (-25%): Heavy KS/MO commuter/hospital traffic, double-yellow left turns & denser KCMO 64114 across street crush resale multiples (circle drive helps nose-first exit).",
+        "Unvented 6-Burner ZLINE Island Gas Range (Photos 03\u201304): ZERO overhead hood or pop-up downdraft \u2014 air-quality, grease & City of Leawood permit red flag!",
+        "Excluded Fireplace & $3.5K Fridge (Photos 03, 12, 29): Virtual flame hides uncapped 1956 double-flue chimney; seller is literally taking the matte-white matching fridge unless written in!",
+        "7 Camera Blind Spots: Zero photos of garage interior, furnace, water heater, A/C condenser, electrical panel, or attic \u2014 plus 1956 cast-iron under-slab drain-line risk ($15K\u2013$35K tunneling!).",
+        "MLS Tax Illusion: $3,162 listed tax contradicts 2023\u20132024 bills ($4,481\u2013$4,624); post-sale taxes will hit ~$5,050\u2013$5,650/yr (note: SM South USD 512, NOT Blue Valley!)."
+      ],
+      "comps": [
+        {
+          "address": "9826 State Line Rd (Direct Block!)",
+          "price": "$425,000 (failed flip @ $499K)",
+          "specs": "4 bd / 3 ba \u2022 2,472 sf updated ($172/sf)",
+          "takeaway": "1,006 MORE sq ft on the same street sold $45K BELOW 9730's ask!"
+        },
+        {
+          "address": "9820 State Line Rd (Direct Block!)",
+          "price": "$330,000",
+          "specs": "State Line arterial floor comp",
+          "takeaway": "Anchors lower arterial dirt/slab floor."
+        },
+        {
+          "address": "Old Leawood Interior Streets (66206)",
+          "price": "$650K\u2013$2.6M",
+          "specs": "Interior estates",
+          "takeaway": "Proves ~$330K\u2013$380K raw 1-acre dirt floor beneath basis."
+        }
+      ],
+      "realtor_questions": [
+        "Can you request City of Leawood permit numbers (913-339-6700) for the open-concept kitchen wall removal, island gas range, shower plumbing, and electrical work?",
+        "Why does MLS list 'Exclusions: Fireplace And Fridge' \u2014 is the fireplace inoperable/uncapped (Photo 29), and can the matte-white fridge, wet-bar cooler, and W/D convey in writing?",
+        "Does the 6-burner ZLINE island gas range have ANY exterior exhaust venting?",
+        "What are the ages & warranties of the roof, furnace, A/C condenser, water heater, and electrical panel (all 7 mechanical/garage areas are unphotographed)?",
+        "Were any 1956 under-slab cast-iron drain lines ever replaced or hydrostatically tested?"
+      ],
+      "related_docs": [
+        {
+          "title": "9730 State Line Rd Full 16-Page Photo PDF (6.4 MB)",
+          "href": "docs/9730_State_Line_Rd_Comprehensive_Report.pdf",
+          "type": "pdf"
+        },
+        {
+          "title": "KC Metro Value & 5-Yr Resale Report",
+          "href": "docs/kc_metro_value_and_resale_master_report.html",
+          "type": "report"
+        }
+      ]
+    }
+  },
+  {
+    "nickname": "4-ACRE BUCYRUS MODULAR (SCHOOL & ZONING RISK)",
+    "address": "2675 W 215th St, Bucyrus, KS 66013",
+    "mls": "2653007",
+    "url": "https://www.zillow.com/homedetails/2675-W-215th-St-Bucyrus-KS-66013/127042170_zpid/",
+    "status": "Active",
+    "area": "Bucyrus (Miami Co) \u2022 Likely Louisburg USD 416",
+    "drive_min": 25,
+    "lot": "4.00 ac",
+    "sqft": 1904,
+    "sqft_detail": "1,904 Modular (0 Bsmt, No Garage)",
+    "beds": 3,
+    "baths": "2F",
+    "year": 1989,
+    "ask": 475000,
+    "target_low": 350000,
+    "target_high": 365000,
+    "annual_tax": 4841,
+    "monthly_hoa": 0,
+    "fenced": "Partial (4.00-Ac Horse Property)",
+    "value_score": 48.0,
+    "category": "Full PDF Audit \u2014 Hard Pass / Niche Land Play",
+    "pros": [
+      "4.00 level horse-capable acres in northern Miami County w/ $0 HOA & newer roof (<2 yrs)",
+      "Massive -$175K price slide from Aug 2026 $650K peak \u2192 $519K \u2192 $475K (seller motivated at break-even)",
+      "Existing rural water tap, electric, septic & horse facilities already on site",
+      "Full 16-page Edition 2.0 forensic PDF done (updated w/ realtor's 2024 sale & school intel!)"
+    ],
+    "cons": [
+      "SCHOOL TRAP: Realtor & tax checks point to Louisburg USD 416 (NOT advertised Blue Valley!), cutting value ~$75K\u2013$110K!",
+      "1989 MODULAR on crawlspace with ZERO basement/storm shelter AND ZERO garage/barn on a gravel road",
+      "Confirmed $445K March 2024 sale with nearly $0 new upgrades \u2014 $475K is just seller's break-even",
+      "Miami County zoning restricts tracts to ONE residence (cannot assume 'live in modular while you build'!)",
+      "Photo 13 moisture staining, blocked fireplace (Photo 9), & shared west driveway boundary risk"
+    ],
+    "rank": 30,
+    "psf": 249,
+    "pay_5pct_ask": {
+      "total": 3757,
+      "pi": 2957,
+      "pmi": 207,
+      "tax": 403,
+      "ins": 190,
+      "hoa": 0,
+      "cash_5pct": 23750
+    },
+    "pay_5pct_tgt": {
+      "total": 2935,
+      "pi": 2225,
+      "pmi": 156,
+      "tax": 403,
+      "ins": 150,
+      "hoa": 0,
+      "cash_5pct": 17875
+    },
+    "details": {
+      "audit_level": "Full Visual PDF Audit (Ed. 2.0)",
+      "forensic_grade": "D+ (4.8/10 USD 416) | C+ (USD 229)",
+      "pdf_file": "docs/2675_W_215th_St_Comprehensive_Report.pdf",
+      "pdf_pages": 16,
+      "pdf_size": "5.9 MB",
+      "pdf_title": "2675 W 215th St \u2014 16-Page Edition 2.0 Forensic Dossier (Updated w/ Realtor Intel)",
+      "executive_verdict": "HARD PASS at $475K \u2014 worst 5-year resale of all 7 audited properties. Your realtor's follow-up completely flipped the thesis: (1) it sold for $445K in March 2024 with nearly ALL advertised upgrades already present ($475K is just seller break-even!), (2) school records lean toward Louisburg USD 416 (NOT advertised Blue Valley USD 229 \u2014 a -$75K to -$110K valuation drop!), (3) it is a 1989 modular on crawlspace with NO garage/barn & NO basement, and (4) Miami County limits parcels to ONE dwelling.",
+      "valuation": {
+        "fmv_range": "$345K\u2013$380K (USD 416) | $415K\u2013$440K (BV 229)",
+        "anchor_offer": "$345K (USD 416) / $405K (BV 229)",
+        "target_close": "$350K\u2013$365K (USD 416) | $415K\u2013$430K (BV)",
+        "walk_away": "$375K (USD 416) / $440K (BV 229)",
+        "est_capex": "$75K+ (shop/garage + storm shelter + fixes)",
+        "yr5_exit": "Weakest resale (modular + USD 416)",
+        "yr5_profit": "Negative / trapped at $475K ask!"
+      },
+      "forensic_catches": [
+        "REALTOR INTEL BOMBSHELL \u2014 2024 Sale & Break-Even: Went pending at $450K and sold for $445K in Mar 2024; nearly ALL 'upgrades' advertised today were ALREADY in the 2024 listing! Dropped $650K \u2192 $519K (8 days) \u2192 relisted $475K.",
+        "School District Trap (Louisburg USD 416 vs. Blue Valley 229): Despite listing advertising Blue Valley, Miami County tax/realtor checks lean Louisburg USD 416 \u2014 immediately erasing $75K\u2013$110K of land value!",
+        "Miami County 'Live While You Build' Zoning Rule: Official regulations restrict Rural Residential tracts to ONE single-family dwelling (and 3-ac minimum prevents splitting 4 ac). Never assume you can keep/live in the modular during a rebuild without written county sign-off!",
+        "Modular vs. HUD Manufactured + 0 Garage / 0 Basement: 1989 modular on crawlspace with zero tornado shelter, zero garage/shop, and gravel road \u2014 adding a 30'\u00d740' shop + shelter adds $75K+ all-in!",
+        "Photo Catches & Shared Driveway: Photo 13 moisture staining, Photo 9 blocked fireplace, gravel driveway continuing past west lot line toward neighbor's barn (title/survey required!), and nearby 53-ac commercial corridor.",
+        "USDA Eligibility Nuance: USDA map-eligible, BUT $165K solo income disqualifies you under ~$119.8K cap (plus strict HUD/modular foundation certs)."
+      ],
+      "comps": [
+        {
+          "address": "21877 Nall Rd (Miami Co Bucyrus)",
+          "price": "$480,000 (Jun 14, 2026)",
+          "specs": "3 bd / 2 ba \u2022 2,062 sf \u2022 1.96 ac \u2022 4-Car Shop",
+          "takeaway": "Stick-built w/ granite + 24'\u00d740' shop went pending in 1 DAY at $480K!"
+        },
+        {
+          "address": "22284 Rosewood St (Bucyrus)",
+          "price": "$475,000 (Aug 3, 2026)",
+          "specs": "3 bd / 2 ba \u2022 1,472 sf \u2022 1.81 ac",
+          "takeaway": "Stick-built sold at 215th's exact ask despite smaller house & lot."
+        },
+        {
+          "address": "3955 W 214th St (1 St North!)",
+          "price": "$640,000 (Nov 24, 2026)",
+          "specs": "4 bd / 2.5 ba \u2022 2,380 sf \u2022 3.53 ac \u2022 Paved",
+          "takeaway": "JoCo Blue Valley paved stick-built flew off market in 2 days \u2014 explains seller's failed $650K dream."
+        }
+      ],
+      "realtor_questions": [
+        "FIRST: Pull the official Miami County Treasurer tax bill for APN 015-22-0-00-00-002.04-0 to confirm 100% whether the school code is USD 416 (Louisburg) or USD 229 (Blue Valley)!",
+        "Inspect crawlspace/data plate to confirm true state-code IRC/UBC Modular vs. HUD Manufactured Double-Wide (steel chassis vs. wood joists on concrete stem wall).",
+        "Call Miami County Planning & Development (913-294-9553) for written confirmation on whether the existing modular may remain occupied during construction of a new home.",
+        "Order a boundary survey/title check on the west gravel driveway extension heading toward the neighbor's metal barn (shared easement?).",
+        "Inspect Photo 13 moisture staining, Photo 9 blocked fireplace, polybutylene plumbing risk, and septic tank capacity."
+      ],
+      "related_docs": [
+        {
+          "title": "2675 W 215th St Full 16-Page Ed. 2.0 PDF (5.9 MB)",
+          "href": "docs/2675_W_215th_St_Comprehensive_Report.pdf",
+          "type": "pdf"
+        },
+        {
+          "title": "3-Property Head-to-Head Appraisal",
+          "href": "docs/three_property_appraisal_report.html",
+          "type": "report"
+        },
+        {
+          "title": "Stilwell & Bucyrus 2025\u201326 Closed Comps",
+          "href": "docs/historical_closed_comps_catalog.html",
+          "type": "report"
+        }
+      ]
+    }
   }
 ]

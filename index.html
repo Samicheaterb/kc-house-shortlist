@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KC Metro All-In-One House Shortlist — 26 Verified Deals</title>
-  <meta name="description" content="Interactive ranked shortlist of 26 verified Kansas City metro single-family homes ($299K–$590K within 25 minutes of 7500 W 110th St) with nicknames, clickable links, 5%-down monthly payment calculator, fenced backyard status, value scores, and full pros & cons." />
+  <title>KC Metro All-In-One House Shortlist — 30 Verified Deals &amp; Forensic PDF Library</title>
+  <meta name="description" content="Interactive ranked shortlist of 30 Kansas City metro single-family homes ($299K–$590K within 25 minutes of 7500 W 110th St) with clickable deep-dive fact sheets, 6 downloadable forensic appraisal PDFs, 4 market reports, live 5%-down payment calculator, and pros & cons." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -14,34 +14,45 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="header-title-block">
-        <p class="eyebrow">Kansas City Metro • Audit Date: Dec 30, 2026 • Anchor: 7500 W 110th St, OP</p>
+        <p class="eyebrow">Kansas City Metro &bull; Updated Dec 30, 2026 &bull; Anchor: 7500 W 110th St, OP</p>
         <h1>KC Metro All-In-One House Shortlist</h1>
         <p class="subtitle">
-          26 verified active &amp; coming-soon detached single-family homes ($299K–$590K, &le;25-min commute, 2+ beds, 2+ full baths, backyard/fenceable) ranked by Value Score with live 5%-down monthly payments, clickable listing links, and full pros &amp; cons.
+          All 30 researched KC metro detached single-family homes ($299K–$590K, &le;25-min commute, 2+ beds, 2+ full baths, backyard/fenceable). Click <strong>any house</strong> for deep-dive catches, comps, realtor questions &amp; forensic PDF downloads.
         </p>
       </div>
       <div class="header-stats" aria-label="Shortlist summary metrics">
         <div class="stat-chip">
-          <span class="stat-chip-label">Verified Deals</span>
-          <span class="stat-chip-value num" id="stat-total">26</span>
+          <span class="stat-chip-label">Total Homes</span>
+          <span class="stat-chip-value num" id="stat-total">30</span>
         </div>
         <div class="stat-chip">
           <span class="stat-chip-label">Fenced Confirmed</span>
-          <span class="stat-chip-value num" id="stat-fenced">—</span>
+          <span class="stat-chip-value num" id="stat-fenced">&mdash;</span>
         </div>
         <div class="stat-chip">
           <span class="stat-chip-label">Lowest 5%-Down</span>
-          <span class="stat-chip-value num" id="stat-lowest">—</span>
+          <span class="stat-chip-value num" id="stat-lowest">&mdash;</span>
         </div>
-        <div class="stat-chip">
-          <span class="stat-chip-label">Median Ask</span>
-          <span class="stat-chip-value num" id="stat-median">—</span>
+        <div class="stat-chip stat-chip-link" id="stat-docs-jump" role="button" tabindex="0" title="Open Forensic PDFs & Research Library">
+          <span class="stat-chip-label">Research Library</span>
+          <span class="stat-chip-value num">6 PDFs + 4</span>
         </div>
       </div>
     </div>
   </header>
 
-  <section class="controls-panel" aria-label="Search, payment assumptions, and filters">
+  <nav class="section-tabs" aria-label="Main site sections">
+    <div class="section-tabs-inner">
+      <button type="button" class="section-tab active" data-tab="shortlist" id="tab-shortlist">
+        Shortlist Explorer <span class="tab-count num">30</span>
+      </button>
+      <button type="button" class="section-tab" data-tab="docs" id="tab-docs">
+        PDFs, Reports &amp; Buyer Guides <span class="tab-count num">10 Docs</span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="controls-panel" id="controls-panel" aria-label="Search, payment assumptions, and filters">
     <div class="controls-inner">
       <div class="controls-row-top">
         <div class="search-wrap">
@@ -53,7 +64,7 @@
             type="search"
             id="search-input"
             class="search-input"
-            placeholder="Search address, nickname, school, pool, cul-de-sac, HOA..."
+            placeholder="Search address, nickname, school, pool, Evergy, shop, HOA..."
             aria-label="Search listings"
           />
         </div>
@@ -96,7 +107,8 @@
 
       <div class="controls-row-filters">
         <div class="filter-pills" id="filter-pills" role="group" aria-label="Quick filters">
-          <button type="button" class="filter-pill active" data-filter="all">All 26</button>
+          <button type="button" class="filter-pill active" data-filter="all">All 30</button>
+          <button type="button" class="filter-pill" data-filter="pdf">Has Full PDF (6)</button>
           <button type="button" class="filter-pill" data-filter="safe">Safest Bets</button>
           <button type="button" class="filter-pill" data-filter="fenced">Fenced Yard</button>
           <button type="button" class="filter-pill" data-filter="bv">Blue Valley 229</button>
@@ -108,7 +120,7 @@
         </div>
 
         <div class="results-meta">
-          <span id="results-count" class="num">Showing 26 of 26 homes</span>
+          <span id="results-count" class="num">Showing 30 of 30 homes</span>
           <button type="button" id="export-csv-btn" class="btn-outline">Export CSV</button>
         </div>
       </div>
@@ -116,24 +128,65 @@
   </section>
 
   <main class="page-wrap">
-    <div class="assumptions-bar" id="assumptions-bar">
-      <div>
-        <strong>Payment Formula:</strong> <span id="formula-text">5% down (95% LTV), 6.85% 30-yr fixed + 0.55% PMI + verified property tax + est. KC insurance (0.48%/yr) + HOA.</span>
+    <!-- Shortlist Section -->
+    <section id="shortlist-section">
+      <div class="assumptions-bar" id="assumptions-bar">
+        <div>
+          <strong>Payment Formula:</strong> <span id="formula-text">5% down (95% LTV), 6.85% 30-yr fixed + 0.55% PMI + verified property tax + est. KC insurance (0.48%/yr) + HOA.</span>
+        </div>
+        <div class="assumptions-cta">
+          <button type="button" class="link-btn" id="jump-to-docs-btn">Download all 6 Forensic PDFs &amp; 4 Market Reports &rarr;</button>
+        </div>
       </div>
-      <div>
-        <strong>Tip:</strong> Star up to 4 homes to compare side-by-side. Click any address to open the live listing.
-      </div>
-    </div>
 
-    <div id="listings-container" aria-live="polite"></div>
+      <div id="listings-container" aria-live="polite"></div>
+    </section>
+
+    <!-- Research Library & Docs Section -->
+    <section id="docs-library" class="hidden" aria-label="Forensic PDFs, Research Reports, and Buyer Guides">
+      <div class="library-hero">
+        <div>
+          <p class="eyebrow" style="color:var(--accent-forest);">Complete Session Archive &bull; Dec 26–30, 2026</p>
+          <h2>Forensic PDFs, Market Reports &amp; Buyer Playbook</h2>
+          <p>Every property appraisal PDF (92 combined pages of annotated MLS photos, satellite imagery, comps &amp; offer playbooks), all 4 market research reports, and key Q&amp;A takeaways from this entire house-hunting session.</p>
+        </div>
+        <button type="button" class="btn-outline" id="back-to-shortlist-btn">&larr; Back to All 30 Homes</button>
+      </div>
+
+      <div class="library-block">
+        <div class="library-block-header">
+          <h3>1. Full-Photo Forensic Appraisal PDFs (6 Properties &bull; 92 Pages)</h3>
+          <span>Open in browser or download directly</span>
+        </div>
+        <div class="docs-grid" id="pdf-cards-grid"></div>
+      </div>
+
+      <div class="library-block">
+        <div class="library-block-header">
+          <h3>2. Market Research &amp; Closed-Comps Master Reports (4 Docs)</h3>
+          <span>Formatted web reader + raw Markdown download</span>
+        </div>
+        <div class="docs-grid docs-grid-2" id="report-cards-grid"></div>
+      </div>
+
+      <div class="library-block">
+        <div class="library-block-header">
+          <h3>3. Buyer Strategy Q&amp;A Reference (Cross-Session Takeaways)</h3>
+          <span>USDA cap, touring agreements, resale rules &amp; 7-home showdown</span>
+        </div>
+        <div class="guides-grid" id="guides-grid"></div>
+      </div>
+    </section>
   </main>
 
+  <!-- Floating Compare Tray -->
   <div class="compare-tray hidden" id="compare-tray" role="region" aria-label="Compare shortlisted homes">
     <span id="compare-tray-label" class="num">0 homes starred</span>
     <button type="button" id="open-compare-btn" class="btn-primary">Compare Side-by-Side</button>
     <button type="button" id="clear-stars-btn" class="clear-btn">Clear</button>
   </div>
 
+  <!-- Side-by-Side Compare Modal -->
   <div class="modal-backdrop hidden" id="compare-modal" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
     <div class="modal-dialog">
       <div class="modal-header">
@@ -144,9 +197,20 @@
     </div>
   </div>
 
+  <!-- House Deep-Dive Fact Modal -->
+  <div class="modal-backdrop hidden" id="house-modal" role="dialog" aria-modal="true" aria-labelledby="house-modal-title">
+    <div class="modal-dialog modal-dialog-wide">
+      <div class="modal-header house-modal-header">
+        <div class="house-modal-head-left" id="house-modal-head"></div>
+        <button type="button" id="close-house-btn" class="btn-outline">Close</button>
+      </div>
+      <div class="modal-body" id="house-modal-body"></div>
+    </div>
+  </div>
+
   <footer class="site-footer">
-    <div>Data verified Dec 29–30, 2026 via Heartland MLS public feeds, Zillow, Redfin &amp; Johnson County / Jackson County records. Verify live status &amp; taxes with your agent before offering.</div>
-    <div>Note: 9904 W 121st Ter reflects its recalibrated 83.4 forensic score after confirming the backyard Evergy transmission pole.</div>
+    <div>Data verified Dec 26–30, 2026 via Heartland MLS feeds, Zillow, Redfin, Esri aerials &amp; Johnson / Miami / Jackson County records. Always confirm live status, permits &amp; tax bills with your agent before offering.</div>
+    <div>Includes all 6 forensic PDFs (42.5 MB), 4 master reports &amp; 30 evaluated KC metro properties.</div>
   </footer>
 
   <script src="app.js"></script>
