@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KC Metro All-In-One House Shortlist — 26 Verified Deals</title>
+  <meta name="description" content="Interactive ranked shortlist of 26 verified Kansas City metro single-family homes ($299K–$590K within 25 minutes of 7500 W 110th St) with nicknames, clickable links, 5%-down monthly payment calculator, fenced backyard status, value scores, and full pros & cons." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-title-block">
+        <p class="eyebrow">Kansas City Metro • Audit Date: Dec 30, 2026 • Anchor: 7500 W 110th St, OP</p>
+        <h1>KC Metro All-In-One House Shortlist</h1>
+        <p class="subtitle">
+          26 verified active &amp; coming-soon detached single-family homes ($299K–$590K, &le;25-min commute, 2+ beds, 2+ full baths, backyard/fenceable) ranked by Value Score with live 5%-down monthly payments, clickable listing links, and full pros &amp; cons.
+        </p>
+      </div>
+      <div class="header-stats" aria-label="Shortlist summary metrics">
+        <div class="stat-chip">
+          <span class="stat-chip-label">Verified Deals</span>
+          <span class="stat-chip-value num" id="stat-total">26</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-chip-label">Fenced Confirmed</span>
+          <span class="stat-chip-value num" id="stat-fenced">—</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-chip-label">Lowest 5%-Down</span>
+          <span class="stat-chip-value num" id="stat-lowest">—</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-chip-label">Median Ask</span>
+          <span class="stat-chip-value num" id="stat-median">—</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="controls-panel" aria-label="Search, payment assumptions, and filters">
+    <div class="controls-inner">
+      <div class="controls-row-top">
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search address, nickname, school, pool, cul-de-sac, HOA..."
+            aria-label="Search listings"
+          />
+        </div>
+
+        <div class="control-group">
+          <label for="down-select">Down Pmt</label>
+          <select id="down-select" class="control-select" aria-label="Down payment percentage">
+            <option value="0.05" selected>5% Down (+PMI)</option>
+            <option value="0.10">10% Down (+PMI)</option>
+            <option value="0.20">20% Down (No PMI)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="basis-select">Price Basis</label>
+          <select id="basis-select" class="control-select" aria-label="Price basis">
+            <option value="ask" selected>Ask Price</option>
+            <option value="target">Target Offer Mid</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="sort-select">Sort</label>
+          <select id="sort-select" class="control-select" aria-label="Sort listings">
+            <option value="score_desc" selected>Value Score (High &rarr; Low)</option>
+            <option value="pmt_asc">Monthly Payment (Low &rarr; High)</option>
+            <option value="ask_asc">Ask Price (Low &rarr; High)</option>
+            <option value="psf_asc">$/Sq Ft (Lowest First)</option>
+            <option value="drive_asc">Commute (Shortest First)</option>
+            <option value="sqft_desc">Sq Ft (Largest First)</option>
+            <option value="lot_desc">Lot Size (Largest First)</option>
+          </select>
+        </div>
+
+        <div class="segmented" role="group" aria-label="View mode">
+          <button type="button" id="view-table-btn" class="active">Table View</button>
+          <button type="button" id="view-cards-btn">Card View</button>
+        </div>
+      </div>
+
+      <div class="controls-row-filters">
+        <div class="filter-pills" id="filter-pills" role="group" aria-label="Quick filters">
+          <button type="button" class="filter-pill active" data-filter="all">All 26</button>
+          <button type="button" class="filter-pill" data-filter="safe">Safest Bets</button>
+          <button type="button" class="filter-pill" data-filter="fenced">Fenced Yard</button>
+          <button type="button" class="filter-pill" data-filter="bv">Blue Valley 229</button>
+          <button type="button" class="filter-pill" data-filter="under3600">Under $3,600/mo</button>
+          <button type="button" class="filter-pill" data-filter="commute10">&le; 10 Min Drive</button>
+          <button type="button" class="filter-pill" data-filter="pool">Has Pool</button>
+          <button type="button" class="filter-pill" data-filter="nohoa">$0 HOA</button>
+          <button type="button" class="filter-pill" data-filter="starred">Shortlisted (<span id="fav-count">0</span>)</button>
+        </div>
+
+        <div class="results-meta">
+          <span id="results-count" class="num">Showing 26 of 26 homes</span>
+          <button type="button" id="export-csv-btn" class="btn-outline">Export CSV</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="page-wrap">
+    <div class="assumptions-bar" id="assumptions-bar">
+      <div>
+        <strong>Payment Formula:</strong> <span id="formula-text">5% down (95% LTV), 6.85% 30-yr fixed + 0.55% PMI + verified property tax + est. KC insurance (0.48%/yr) + HOA.</span>
+      </div>
+      <div>
+        <strong>Tip:</strong> Star up to 4 homes to compare side-by-side. Click any address to open the live listing.
+      </div>
+    </div>
+
+    <div id="listings-container" aria-live="polite"></div>
+  </main>
+
+  <div class="compare-tray hidden" id="compare-tray" role="region" aria-label="Compare shortlisted homes">
+    <span id="compare-tray-label" class="num">0 homes starred</span>
+    <button type="button" id="open-compare-btn" class="btn-primary">Compare Side-by-Side</button>
+    <button type="button" id="clear-stars-btn" class="clear-btn">Clear</button>
+  </div>
+
+  <div class="modal-backdrop hidden" id="compare-modal" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="compare-modal-title">Side-by-Side Comparison</h2>
+        <button type="button" id="close-compare-btn" class="btn-outline">Close</button>
+      </div>
+      <div class="modal-body" id="compare-modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div>Data verified Dec 29–30, 2026 via Heartland MLS public feeds, Zillow, Redfin &amp; Johnson County / Jackson County records. Verify live status &amp; taxes with your agent before offering.</div>
+    <div>Note: 9904 W 121st Ter reflects its recalibrated 83.4 forensic score after confirming the backyard Evergy transmission pole.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
