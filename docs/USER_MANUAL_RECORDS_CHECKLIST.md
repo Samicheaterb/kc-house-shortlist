@@ -6,7 +6,7 @@
 - **30 / 30** Geocoded parcels, FEMA NFHL floodplain proximity, elevation/slope (27 JoCo 5-pt LiDAR `DEM_Current2` + 3 Open-Meteo DEM), and multi-year historical aerial roof-age contact sheets (2010–2024/2026)
 - **27 / 27** Johnson County Appraiser parcel profiles (SFLA, 2026 appraised values, owners, components, schools)
 - **27 / 27** **Official 2026 Johnson County Real Estate Tax Statement PDFs downloaded & parsed to the exact penny** (mill levies, escrow servicers, special assessments, and 2-yr certified delinquent JCW wastewater arrears!)
-- **11 / 11** Overland Park EnerGov 6-spelling permit, code enforcement & rental license sweeps (via open API)
+- **13 / 30** Municipal permit & code sweeps complete via open APIs/portals (**11 Overland Park EnerGov + Lee's Summit CityView `#10` + KCMO Open Data `#26`**); plus official US Census/NCES **USD 416** proof on `#30` and verified **0 CID/TDD/TIF** on both MO homes
 - **30 / 30** HOA/CC&R, local CIP/traffic, hail swath, radon zone, and comp research syntheses integrated into the live shortlist site
 
 > **Interactive version:** Open [`USER_MANUAL_RECORDS_CHECKLIST.html`](USER_MANUAL_RECORDS_CHECKLIST.html) for one-click Copy buttons, checkboxes saved in your browser, search/filtering, and Priority 1 badges.
@@ -54,8 +54,8 @@
 
 ---
 
-## Group C — Municipal Permit & Code Portals (19 Non-OP Homes)
-*All 11 Overland Park homes are ALREADY swept via open EnerGov API. Search EVERY spelling permutation below so hyphenation/suffix/zero-padding quirks never hide an open permit or code case!*
+## Group C — Municipal Permit & Code Portals (17 Remaining Gated Homes)
+*13 homes are ALREADY swept (all 11 Overland Park homes + #10 Lee's Summit CityView + #26 KCMO Open Data). Search EVERY spelling permutation below so hyphenation/suffix/zero-padding quirks never hide an open permit or code case!*
 
 ### Access Leawood Permitting Portal (1 home)
 - **URL:** https://www.leawood.org/362/Licenses-Permits
@@ -65,31 +65,16 @@
 | ---: | --- | --- | --- | --- |
 | #29 | `2647719` | 9730 State Line Rd, Leawood, KS 66206 | `9730 State Line Rd`; `9730 State Line`; `9730 State Line Road`; `009730`; `HP32000000 0378`; `HP320000000378` | 2026 Appraisal Exploded +41.8% to $467,900 — Tax Hit $5,524.96 (+$2,363 vs MLS Lie!) |
 
-### Johnson County Building Codes Online Portal (3 homes)
-- **URL:** https://www.jocogov.org/department/building-codes/online-permitting
-- **Access Gate:** `LOGIN_OR_REQUEST_REQUIRED` — Unincorporated JoCo permits (verify whether annexed by OP; request septic/wastewater permit & percolation history via JoCo Wastewater / Health).
+### Johnson County Building Codes (MyGovernmentOnline) (4 homes)
+- **URL:** https://www.mygovernmentonline.org/
+- **Access Gate:** `LOGIN_REQUIRED` — Confirmed UNINCORPORATED Johnson County (0 municipal annexations). Create free MyGovernmentOnline account for rural building permits; request septic history from JoCo Environmental.
 
 | Rank | MLS | Address | Search Spellings (Try ALL) | Key Flag to Check |
 | ---: | --- | --- | --- | --- |
 | #17 | `2654710` | 18995 Lowell Ave, Stilwell, KS 66085 | `18995 Lowell Ave`; `18995 Lowell`; `18995 Lowell Avenue`; `018995`; `1P15000000 0008A`; `1P150000000008A` | 90-day +$139K (+46%) LLC flip: $439K ask = $367/sf above-grade (vs $415K next door!) |
 | #23 | `2625269` | 16015 Meadow Ln, Stilwell, KS 66085 | `16015 Meadow Ln`; `16015 Meadow`; `16015 Meadow Lane`; `016015`; `7P06200000 0T03`; `7P062000000T03` | 5-Pt LiDAR Confirms Dec 28 Rear Swale: +10.7 ft East / -7.2 ft West (~18% Grade!) |
+| #27 | `2655857` | 14065 W 202nd Ter, Spring Hill, KS 66083 | `14065 W 202nd Ter`; `14065 W 202nd`; `14065 West 202nd Terrace`; `14065 202nd`; `014065`; `1F241509-3015` | Official 2026 Tax Hits $7,696.89 (+$338 vs Est.) at 117.659 Mills |
 | #28 | `2646089` | 19455 Metcalf Ave, Stilwell, KS 66085 | `19455 Metcalf Ave`; `19455 Metcalf`; `19455 Metcalf Avenue`; `019455`; `1F251505-1053` | JoCo 2026 Appraisal DROPPED -7.74% to $372,100 — Ask Is +$56.9K (+15.3%) Over! |
-
-### KCMO CompassKC Portal (1 home)
-- **URL:** https://compasskc.kcmo.org/EnerGov_Prod/SelfService#/home
-- **Access Gate:** `CAPTCHA_GATED` — CompassKC EnerGov portal is CAPTCHA-gated. Search Building Permits, Code Enforcement (311/Healthy Homes) & Rental Registration.
-
-| Rank | MLS | Address | Search Spellings (Try ALL) | Key Flag to Check |
-| ---: | --- | --- | --- | --- |
-| #26 | `2650446` | 12023 McGee Ct, Kansas City, MO 64145 | `12023 McGee Ct`; `12023 McGee`; `12023 McGee Court`; `012023`; `65-530-09-10-00-0-00-000` | KCMO 1% Earnings Tax Adds $1,650/yr on Top of $8,007 Property Tax |
-
-### Lee's Summit CityView Portal (1 home)
-- **URL:** https://cityofls.net/development-services/construction/permits/building-permits/building-permits-residential
-- **Access Gate:** `MANUAL_PORTAL_OR_EMAIL` — CityView public portal search or email devtech@cityofls.net / call 816-969-1200 for permits, roof & code cases.
-
-| Rank | MLS | Address | Search Spellings (Try ALL) | Key Flag to Check |
-| ---: | --- | --- | --- | --- |
-| #10 | `2602711` | 3812 SW Lido Dr, Lee's Summit, MO 64082 | `3812 SW Lido Dr`; `3812 SW Lido`; `3812 Southwest Lido Drive`; `3812 Lido`; `003812`; `70-910-04-16-00-0-00-000` | 2010–2012 Roof (~15–16 Yrs Old) + Dec 22, 2026 Lee's Summit Hail Storm (11 Days Ago!) |
 
 ### Lenexa Accela Citizen Access Portal (3 homes)
 - **URL:** https://aca-prod.accela.com/LENEXA/Default.aspx
@@ -107,7 +92,7 @@
 
 | Rank | MLS | Address | Search Spellings (Try ALL) | Key Flag to Check |
 | ---: | --- | --- | --- | --- |
-| #30 | `2653007` | 2675 W 215th St, Bucyrus, KS 66013 | `2675 W 215th St`; `2675 W 215th`; `2675 West 215th Street`; `2675 215th`; `002675` | Live MLS STILL Advertises Blue Valley — Realtor Points to Louisburg USD 416 (-$66K to -$110K!) |
+| #30 | `2653007` | 2675 W 215th St, Bucyrus, KS 66013 | `2675 W 215th St`; `2675 W 215th`; `2675 West 215th Street`; `2675 215th`; `002675` | US Census & NCES EDGE Confirm Louisburg USD #416 (GEOID 2008970) — MLS 'Blue Valley' Claim Is False! |
 
 ### Olathe EnerGov CSS Portal (4 homes)
 - **URL:** https://energov.olatheks.org/energov_prod/selfservice#/home
@@ -137,14 +122,6 @@
 | Rank | MLS | Address | Search Spellings (Try ALL) | Key Flag to Check |
 | ---: | --- | --- | --- | --- |
 | #11 | `2645074` | 5904 Albervan St, Shawnee, KS 66216 | `5904 Albervan St`; `5904 Albervan`; `5904 Albervan Street`; `005904`; `QP77300000 0009`; `QP773000000009` | Unfenced Corner Lot Backs Directly to 4-Lane Johnson Dr (Tree Buffer Removed 2016–2018) |
-
-### Spring Hill Building Codes & Inspections (1 home)
-- **URL:** https://www.springhillks.gov/178/Building-Codes-Inspections
-- **Access Gate:** `LOGIN_OR_REQUEST_REQUIRED` — Verify unincorporated JoCo vs. City of Spring Hill building permits, ~30x50 shop permit, and 1972 septic tank/lateral records.
-
-| Rank | MLS | Address | Search Spellings (Try ALL) | Key Flag to Check |
-| ---: | --- | --- | --- | --- |
-| #27 | `2655857` | 14065 W 202nd Ter, Spring Hill, KS 66083 | `14065 W 202nd Ter`; `14065 W 202nd`; `14065 West 202nd Terrace`; `14065 202nd`; `014065`; `1F241509-3015` | Official 2026 Tax Hits $7,696.89 (+$338 vs Est.) at 117.659 Mills |
 
 ---
 
@@ -211,7 +188,7 @@ Thank you! Please forward any PDFs as you receive them so we can review everythi
 | #7 | `2651870` | 13978 W 148th St, Olathe, KS 66062 | `R37015` | $5,177.95 | Cleanest Physical Site in Batch 2: Zone X, PVC Sewer, Positive Drainage, Zero Overhanging Trees | 3 |
 | #8 | `2655364` | 10431 Bradshaw St, Overland Park, KS 66215 | `R113413` | $4,820.35 | 112.7 ft from FEMA Zone AE Regulatory Floodway + OPC2014-03146 Floodplain Inquiry | 3 |
 | #9 | `2654415` | 9028 Dice Ln, Lenexa, KS 66215 | `R61994` | $5,224.73 | 53.4 ft from FEMA Zone AE Floodway + -10.6 ft LiDAR Cliff + 'Frequently Flooded' Soil! | 3 |
-| #10 | `2602711` | 3812 SW Lido Dr, Lee's Summit, MO 64082 | `TCA 049 (MO PID used)` | $3,331.00 | 2010–2012 Roof (~15–16 Yrs Old) + Dec 22, 2026 Lee's Summit Hail Storm (11 Days Ago!) | 3 |
+| #10 | `2602711` | 3812 SW Lido Dr, Lee's Summit, MO 64082 | `TCA 049 (MO PID used)` | $3,331.00 | Permit B1000783 Proves Roof Is 16.5 Years Old (July 13, 2010) + Hit by Dec 22, 2026 Hail! | 2 |
 | #11 | `2645074` | 5904 Albervan St, Shawnee, KS 66216 | `R165678` | $5,677.92 | Unfenced Corner Lot Backs Directly to 4-Lane Johnson Dr (Tree Buffer Removed 2016–2018) | 3 |
 | #12 | `2643754` | 16522 W 81st St, Lenexa, KS 66219 | `R62943` | $6,052.10 | Newly Finished 520 SF Daylight LL & 5th Bed Not on County Record (Accela Login-Gated) | 3 |
 | #13 | `2647667` | 9904 W 121st Ter, Overland Park, KS 66213 | `R102362` | $5,454.13 | Evergy Steel Transmission Pole + Guy Wire Inside Yard & H-Frame at Dual Corridor Junction | 3 |
@@ -227,8 +204,8 @@ Thank you! Please forward any PDFs as you receive them so we can review everythi
 | #23 | `2625269` | 16015 Meadow Ln, Stilwell, KS 66085 | `R178647` | $4,315.67 | 5-Pt LiDAR Confirms Dec 28 Rear Swale: +10.7 ft East / -7.2 ft West (~18% Grade!) | 4 |
 | #24 | `2651748` | 2800 W 74th St, Prairie Village, KS 66208 | `R140789` | $5,613.99 | Official 2026 Tax Is $5,613.99/yr (+11.2% YoY; +$814/yr / +$68/mo Over Est.!) | 4 |
 | #25 | `2654158` | 15433 Floyd St, Overland Park, KS 66223 | `R130200` | $3,422.89 | CONFIRMED Attached Shared-Wall HALF DUPLEX Built 1988 (NOT 2001 Detached Patio Home!) | 4 |
-| #26 | `2650446` | 12023 McGee Ct, Kansas City, MO 64145 | `TCA 025 (verify on Jackson Co portal)` | $8,007.00 | KCMO 1% Earnings Tax Adds $1,650/yr on Top of $8,007 Property Tax | 3 |
+| #26 | `2650446` | 12023 McGee Ct, Kansas City, MO 64145 | `TCA 025 (verify on Jackson Co portal)` | $8,007.00 | KCMO 1% Earnings Tax Adds $1,650/yr on Top of $8,007 Property Tax | 2 |
 | #27 | `2655857` | 14065 W 202nd Ter, Spring Hill, KS 66083 | `R170497` | $7,696.89 | Official 2026 Tax Hits $7,696.89 (+$338 vs Est.) at 117.659 Mills | 3 |
 | #28 | `2646089` | 19455 Metcalf Ave, Stilwell, KS 66085 | `R171169` | $4,254.50 | JoCo 2026 Appraisal DROPPED -7.74% to $372,100 — Ask Is +$56.9K (+15.3%) Over! | 3 |
 | #29 | `2647719` | 9730 State Line Rd, Leawood, KS 66206 | `R49714` | $5,524.96 | 2026 Appraisal Exploded +41.8% to $467,900 — Tax Hit $5,524.96 (+$2,363 vs MLS Lie!) | 3 |
-| #30 | `2653007` | 2675 W 215th St, Bucyrus, KS 66013 | `Beacon Cloudflare-gated (prior APN below)` | $4,841.00 | Live MLS STILL Advertises Blue Valley — Realtor Points to Louisburg USD 416 (-$66K to -$110K!) | 2 |
+| #30 | `2653007` | 2675 W 215th St, Bucyrus, KS 66013 | `Beacon Cloudflare-gated (prior APN below)` | $4,841.00 | US Census & NCES EDGE Confirm Louisburg USD #416 (GEOID 2008970) — MLS 'Blue Valley' Claim Is False! | 2 |

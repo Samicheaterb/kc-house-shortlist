@@ -166,7 +166,7 @@
           "mill_levy_2026": 102.936,
           "total_tax_2026": 7600.05,
           "recurring_annual_tax_2026": 6977.58,
-          "old_annual_tax_est": 6200,
+          "old_annual_tax_est": 6978,
           "delinquent_jcw_arrears_2026": 622.47,
           "delinquent_jcw_arrears_2025": 818.52,
           "special_assessments_2026": 666.47,
@@ -498,7 +498,7 @@
           "mill_levy_2026": 96.966,
           "total_tax_2026": 4600.73,
           "recurring_annual_tax_2026": 4600.73,
-          "old_annual_tax_est": 4276,
+          "old_annual_tax_est": 4601,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 44.0,
@@ -812,7 +812,7 @@
           "mill_levy_2026": 102.936,
           "total_tax_2026": 6049.62,
           "recurring_annual_tax_2026": 6049.62,
-          "old_annual_tax_est": 5610,
+          "old_annual_tax_est": 6050,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 44.0,
@@ -1126,7 +1126,7 @@
           "mill_levy_2026": 108.721,
           "total_tax_2026": 5236.56,
           "recurring_annual_tax_2026": 5236.56,
-          "old_annual_tax_est": 5243,
+          "old_annual_tax_est": 5237,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 44.0,
@@ -1415,7 +1415,7 @@
           "mill_levy_2026": 102.936,
           "total_tax_2026": 7340.34,
           "recurring_annual_tax_2026": 6824.93,
-          "old_annual_tax_est": 5500,
+          "old_annual_tax_est": 6825,
           "delinquent_jcw_arrears_2026": 515.41,
           "delinquent_jcw_arrears_2025": 736.99,
           "special_assessments_2026": 559.41,
@@ -1748,7 +1748,7 @@
           "mill_levy_2026": 108.721,
           "total_tax_2026": 5221.55,
           "recurring_annual_tax_2026": 5221.55,
-          "old_annual_tax_est": 5296,
+          "old_annual_tax_est": 5222,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 44.0,
@@ -2056,7 +2056,7 @@
           "mill_levy_2026": 107.848,
           "total_tax_2026": 5177.95,
           "recurring_annual_tax_2026": 5177.95,
-          "old_annual_tax_est": 5203,
+          "old_annual_tax_est": 5178,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -2352,7 +2352,7 @@
           "mill_levy_2026": 96.966,
           "total_tax_2026": 4820.35,
           "recurring_annual_tax_2026": 4820.35,
-          "old_annual_tax_est": 4400,
+          "old_annual_tax_est": 4820,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 44.0,
@@ -2861,13 +2861,11 @@
         "seller_breakeven_note": "313 DOM via Trelora flat-fee brokerage signals strong resistance to commission costs & potentially stale pricing / condition friction. Verify seller's exact purchase deed & mortgage balance via title/Jackson County Recorder once un-gated."
       },
       "forensic_catches": [
+        "CONFIRMED ROOF AGE (16.5 YRS): Lee's Summit CityView Permit B1000783 (07/13/2010, Final Completion, 'RE-ROOF COMP') confirms exact 2010 roof \u2014 zero permits since! Inspect for Dec 22, 2026 (1.25\"\u20132.00\") hail.",
         "313 DAYS ON MARKET (listed Feb 23, 2026 \u2014 NOT '50+ DOM'!) via flat-fee brokerage Trelora Realty = #1 negotiation leverage in entire Batch 2!",
-        "Roof replaced 2010\u20132012 (~15\u201316 yrs old, 9-frame audit; 2018 Jackson tile blank) \u2014 **Dec 22, 2026 hail (1.25\u20132.00 in)** struck Lee's Summit just 11 days ago! Inspect for fresh damage!",
         "Jackson County MO tax twist: $3,331/yr rests on depressed $241,120 value + R-7's 2026 levy JUMPED ($4.74 -> $5.37; ~$6,307 theoretical bill on $420K!), BUT Nov 2026 $225M settlement credits 2026\u20132028 & Jan 1, 2027 policy caps 2027\u20132028 hikes at <=8%/cycle.",
         "Real MO closed comps prove value: 3920 SW Brian Ln $445K (Nov 2026, 3,042 sf), 3725 SW Evergreen $385K (Dec 2026, 1,992 sf), 3905 SW Evergreen $369.9K (Aug 2026, 1,662 sf).",
-        "Windemere HOA verified at $415/yr ($380/yr w/ June 1 early-pay discount) incl. trash; Lee's Summit voters rejected single citywide hauler Nov 2026.",
-        "Huge front tree touches SE roof corner (2026 leaf-on aerial); south neighbor parks boat/multiple cars on backyard concrete pad; east driveway melts slower in winter.",
-        "Jackson County PRC/taxes, Lee's Summit CityView permits & MO sewer GIS are ALL gated/unavailable \u2014 MO also has NO statutory radon notice/license (verify NRPP/NRSB tester)."
+        "Windemere HOA verified at $415/yr ($380/yr w/ June 1 early-pay discount) incl. trash; Lee's Summit voters rejected single citywide hauler Nov 2026."
       ],
       "comps": [
         {
@@ -2934,7 +2932,7 @@
           "county": "Jackson, MO",
           "quick_ref": "TCA 049 (MO PID used)",
           "parcel_id": "70-910-04-16-00-0-00-000",
-          "tax_district": "TCA 049 / Lee's Summit R-7",
+          "tax_district": "TCA 049 (Confirmed via Jackson Co GIS Situs \u2022 0 CID / 0 TDD / 0 TIF \u2022 Mid-Continent Library)",
           "school_district": "Lee's Summit R-7",
           "schools": "Trailridge Elem / Summit Lakes MS / Lee's Summit West HS"
         },
@@ -2974,8 +2972,8 @@
           "nearest_sfha_zone": "AE",
           "elevation_ft": 1000.7,
           "drainage_assessment": "OPEN-METEO 30m DEM ONLY (no JoCo 5-pt LiDAR in MO): Center ~1000.7 ft; FEMA Zone X, 766 ft from Zone AE. Visual aerial check confirms slight downward west-to-east/backyard slope appropriate for walkout LL, and fenced rear yard. Physically inspect grading, downspout extensions, window wells, and walkout retaining edges during showing (note stormwater detention/greenbelt swale visible ~2\u20133 lots SE in wide aerial).",
-          "roof_replacement_window": "2010\u20132012 (~14.5\u201316.5 yrs old as of Jan 2027)",
-          "roof_visual_notes": "9-FRAME AUDIT (5 Jackson 6-in ortho 2010\u20132018 [2018 blank tile!] + 4 Esri Wayback 2020\u20132026): UNMISTAKABLE roof replacement between 2010 and 2012! In 2010 the roof is heavily streaked, dark-stained, and deteriorated (matching north neighbor); in 2012 it is a brand-new uniform medium charcoal-gray architectural shingle (north neighbor also replaced, AND SW Lido Dr freshly repaved!). Appears unchanged 2012\u20132026 (mid-to-late life, ~15\u201316 yrs old as of Jan 2027). Inspect carefully for hail after Lee's Summit's brutal 2024\u20132026 storms!",
+          "roof_replacement_window": "CONFIRMED July 13, 2010 (16.5 yrs old!) \u2014 Permit B1000783 ('RE-ROOF COMP', Final Completion) matches 2010\u21922012 aerial shift",
+          "roof_visual_notes": "Lee's Summit CityView Permit B1000783 (issued 07/13/2010, Final Completion, 'RE-ROOF COMP') confirms exact 16.5-yr composition roof age \u2014 matching our 2010\u21922012 ortho color shift! Inspect immediately for Dec 22, 2026 1.25\u20132.00\" Lee's Summit hail damage; SE tree touches roof corner.",
           "cardinal_orientation": "Front garage/driveway faces East onto SW Lido Dr (morning sun only; shaded afternoon \u2014 snow/ice lingers longer on east driveway!); fenced rear treed backyard & walkout face West (great afternoon sun, hotter summer rear elevation).",
           "external_obsolescence": "LOW-MODERATE: Quiet interior residential street inside Windemere (no arterial/commercial backing, walkable to Trailridge Elem & Summit Lakes MS ~0.5 mi). Minor visual curb note: immediate SOUTH neighbor stores a boat + multiple vehicles on an oversized backyard concrete pad (visible in 2024 tight aerial & 2026 Wayback). No public JCW/MO sewer GIS overlay available.",
           "tree_canopy_and_sewer": "HIGH FRONT CANOPY: Very large mature deciduous tree in front/SE lawn overhangs the SE front roof corner & driveway (clearly touching roof edge in 2026 leaf-on Esri frame \u2014 trim back & inspect gutters/shingles!). Rear yard has moderate/mature trees along fenced perimeter. No public sewer GIS \u2014 mandatory sewer camera scope (1986 build likely cast-iron/PVC/clay transition!).",
@@ -2983,15 +2981,15 @@
           "op_cip_or_projects": "City of Lee's Summit, MO (no OP CIP layers). Note Lee's Summit voters rejected a single citywide trash hauler in Nov 2026 (Windemere HOA handles trash directly)."
         },
         "permits": {
-          "portal_status": "MANUAL_PORTAL_OR_EMAIL",
-          "portal_name": "Lee's Summit CityView Portal",
-          "total_records": 0,
-          "true_open_unfinaled_count": null,
-          "true_open_unfinaled_summary": "GATED \u2014 manual CityView search or email devtech@cityofls.net / call 816-969-1200 required.",
-          "code_cases_summary": "GATED \u2014 verify manually via devtech@cityofls.net or CityView.",
-          "rental_license_summary": "GATED \u2014 verify manually.",
-          "mechanical_roof_highlights": "Verify permits for: (1) 2010\u20132012 roof replacement (now ~15\u201316 yrs old!), (2) 1,590 sf finished walkout LL & 3rd full bath, (3) HVAC & water heater ages (1986 build \u2014 critical!), and (4) 2026 hail/storm damage claims.",
-          "audit_note": "Lee's Summit requires manual portal or devtech@cityofls.net email lookup across 6 spellings listed in permits.json (PID 70-910-04-16-00-0-00-000)."
+          "portal_status": "OPEN_API_VERIFIED",
+          "portal_name": "Lee's Summit CityView Public Portal (PRO26776)",
+          "total_records": 1,
+          "true_open_unfinaled_count": 0,
+          "true_open_unfinaled_summary": "0 open/unfinaled permits on CityView PRO26776.",
+          "code_cases_summary": "0 business license or planning applications on file (verify separate code enforcement via devtech@cityofls.net if desired).",
+          "rental_license_summary": "0 license applications found on CityView.",
+          "mechanical_roof_highlights": "Permit B1000783 (issued 07/13/2010, Final Completion): 'RE-ROOF COMP' \u2014 proves roof is 16.5 years old! Zero subsequent mechanical, HVAC, water heater, or remodel permits since 2010.",
+          "audit_note": "Pulled live from Lee's Summit CityView Public Portal (no CAPTCHA). Jackson Co GIS also confirms 0 CID / 0 TDD / 0 TIF and 0.2384 ac stated area (WINDEMERE 2ND PLAT LOT 80)."
         },
         "hoa_neighborhood": {
           "subdivision": "Windemere (2nd Plat, 236 homes off Hwys 150 & 291)",
@@ -3003,10 +3001,10 @@
         },
         "ranked_findings": [
           {
-            "severity": "HIGH",
-            "category": "Hail / Roof Age",
-            "headline": "2010\u20132012 Roof (~15\u201316 Yrs Old) + Dec 22, 2026 Lee's Summit Hail Storm (11 Days Ago!)",
-            "detail": "9-frame aerial audit confirms roof replaced 2010\u20132012 (streaked weathered -> crisp charcoal-gray). At ~15\u201316 yrs old, it faces heavy Lee's Summit storm exposure (28 hail days in 2025\u20132026, incl. Aug 6 100-mph gusts, Oct 14, AND **Dec 22, 2026 1.25\u20132.00 in hail** just 11 days before this audit!). Plus overhanging front tree touches SE roof corner in 2026 leaf-on frame."
+            "severity": "CRITICAL",
+            "category": "Roof Age & Hail",
+            "headline": "Permit B1000783 Proves Roof Is 16.5 Years Old (July 13, 2010) + Hit by Dec 22, 2026 Hail!",
+            "detail": "Lee's Summit CityView public permit B1000783 ('RE-ROOF COMP', Final Completion, issued 07/13/2010) confirms our 2010\u21922012 aerial shift. Zero permits pulled since 2010. With 1.25\u20132.00\" hail hitting Lee's Summit on Dec 22, 2026, inspect for insurance-claimable hail damage or budget $14K\u2013$20K."
           },
           {
             "severity": "HIGH",
@@ -3045,12 +3043,6 @@
             "url": "https://publicaccess.jacksongov.org",
             "lookup_key": "70-910-04-16-00-0-00-000 (3812 SW Lido Dr)",
             "what_to_grab": "Bypass CAPTCHA manually to grab official PRC (SFLA, owner, yr built), exact Dec 31, 2026 tax bill, delinquent status & 2026\u20132028 settlement credit."
-          },
-          {
-            "portal": "Lee's Summit CityView / DevTech Email",
-            "url": "https://cityofls.net/development-services/construction/permits/building-permits/building-permits-residential",
-            "lookup_key": "3812 SW Lido Dr / 70-910-04-16-00-0-00-000",
-            "what_to_grab": "Search CityView or email devtech@cityofls.net (816-969-1200) for roofing, basement finish, HVAC/WH & code violation history."
           },
           {
             "portal": "Heartland MLS / Trelora Disclosure",
@@ -3256,7 +3248,7 @@
           "mill_levy_2026": 105.65,
           "total_tax_2026": 5677.92,
           "recurring_annual_tax_2026": 5677.92,
-          "old_annual_tax_est": 5226,
+          "old_annual_tax_est": 5678,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 72.0,
@@ -3563,7 +3555,7 @@
           "mill_levy_2026": 108.352,
           "total_tax_2026": 6052.1,
           "recurring_annual_tax_2026": 6052.1,
-          "old_annual_tax_est": 6100,
+          "old_annual_tax_est": 6052,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 109.0,
@@ -3893,7 +3885,7 @@
           "mill_levy_2026": 102.936,
           "total_tax_2026": 5454.13,
           "recurring_annual_tax_2026": 5454.13,
-          "old_annual_tax_est": 5340,
+          "old_annual_tax_est": 5454,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 44.0,
@@ -4200,7 +4192,7 @@
           "mill_levy_2026": 122.053,
           "total_tax_2026": 7126.27,
           "recurring_annual_tax_2026": 7126.27,
-          "old_annual_tax_est": 6400,
+          "old_annual_tax_est": 7126,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -4490,7 +4482,7 @@
           "mill_levy_2026": 108.721,
           "total_tax_2026": 4825.15,
           "recurring_annual_tax_2026": 4825.15,
-          "old_annual_tax_est": 5100,
+          "old_annual_tax_est": 4825,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 44.0,
@@ -4804,7 +4796,7 @@
           "mill_levy_2026": 113.633,
           "total_tax_2026": 5406.08,
           "recurring_annual_tax_2026": 5406.08,
-          "old_annual_tax_est": 5304,
+          "old_annual_tax_est": 5406,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -5121,7 +5113,7 @@
           "mill_levy_2026": 103.454,
           "total_tax_2026": 3798.79,
           "recurring_annual_tax_2026": 3798.79,
-          "old_annual_tax_est": 4292,
+          "old_annual_tax_est": 3799,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -5146,14 +5138,14 @@
         },
         "permits": {
           "portal_status": "LOGIN_OR_REQUEST_REQUIRED",
-          "portal_name": "Johnson County Building Codes Online Portal (+ JoCo Wastewater / Health for Septic)",
+          "portal_name": "Johnson County Building Codes (MyGovernmentOnline)",
           "total_records": 0,
           "true_open_unfinaled_count": null,
           "true_open_unfinaled_summary": "GATED / REQUEST REQUIRED \u2014 Unincorporated JoCo (Aubry Twp 0032). Must request Building/Plumbing/Electrical permits for the 90-day flip (especially new lower-level Bath #3 + +450 sf basement finish + late-2026 roof/windows) AND septic tank/field permit & percolation history from JoCo Wastewater / Environmental.",
           "code_cases_summary": "UNVERIFIED \u2014 check unincorporated JoCo code enforcement & confirm no unpermitted bedroom/septic change-of-use violation.",
           "rental_license_summary": "Not applicable / unverified (unincorporated JoCo; corporate LLC flip, not active rental).",
           "mechanical_roof_highlights": "Pre-flip MLS #2595169 ($300K, Aug 2026) already included NEW septic, NEW HVAC & NEW water heater! Flipper added late-2026 roof, vinyl windows, kitchen, Bath #3 & cosmetic finishes. Verify ALL permits, especially Bath #3 plumbing vent/drain tie-in to septic and 3-bed vs 4-bed tank sizing.",
-          "audit_note": "Search all 6 variants in permits.json, incl. 1P15000000 0008A & 018995. Call JoCo Wastewater directly for septic permit/capacity."
+          "audit_note": "Confirmed UNINCORPORATED Johnson County (JoCo ArcGIS JocoPub_Annexations = 0 hits; NOT annexed by Overland Park or City of Spring Hill). Requires free MyGovernmentOnline (mygovernmentonline.org) login for building permits + JoCo Environmental for septic."
         },
         "hoa_neighborhood": {
           "subdivision": "Black Bob Estates (Pt Lots 8 & 12, platted 10/12/1971, Book/Page 33/9)",
@@ -5429,7 +5421,7 @@
           "mill_levy_2026": 113.633,
           "total_tax_2026": 7297.05,
           "recurring_annual_tax_2026": 7297.05,
-          "old_annual_tax_est": 6400,
+          "old_annual_tax_est": 7297,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -5737,7 +5729,7 @@
           "mill_levy_2026": 108.352,
           "total_tax_2026": 4672.67,
           "recurring_annual_tax_2026": 4672.67,
-          "old_annual_tax_est": 4400,
+          "old_annual_tax_est": 4673,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 109.0,
@@ -6047,7 +6039,7 @@
           "mill_levy_2026": 110.795,
           "total_tax_2026": 5233.43,
           "recurring_annual_tax_2026": 5233.43,
-          "old_annual_tax_est": 4970,
+          "old_annual_tax_est": 5233,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 359.0,
@@ -6361,7 +6353,7 @@
           "mill_levy_2026": 96.966,
           "total_tax_2026": 5020.03,
           "recurring_annual_tax_2026": 3566.97,
-          "old_annual_tax_est": 4668,
+          "old_annual_tax_est": 3567,
           "delinquent_jcw_arrears_2026": 1453.06,
           "delinquent_jcw_arrears_2025": 1388.55,
           "special_assessments_2026": 1497.06,
@@ -6672,7 +6664,7 @@
           "mill_levy_2026": 110.795,
           "total_tax_2026": 7962.03,
           "recurring_annual_tax_2026": 7962.03,
-          "old_annual_tax_est": 7093,
+          "old_annual_tax_est": 7962,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 375.0,
@@ -6969,7 +6961,7 @@
           "mill_levy_2026": 103.219,
           "total_tax_2026": 4315.67,
           "recurring_annual_tax_2026": 4315.67,
-          "old_annual_tax_est": 4864,
+          "old_annual_tax_est": 4316,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -6994,14 +6986,14 @@
         },
         "permits": {
           "portal_status": "GATED_USER_CHECK_NEEDED",
-          "portal_name": "Johnson County Building Codes Online Portal",
+          "portal_name": "Johnson County Building Codes (MyGovernmentOnline)",
           "total_records": 0,
           "true_open_unfinaled_count": null,
           "true_open_unfinaled_summary": "GATED \u2014 Unincorporated JoCo Building Codes portal requires manual lookup for 16015 Meadow Ln (prior additions, decks, electrical panel, finished 224 sf bsmt, roof 2010\u20132012, foundation/drainage work).",
           "code_cases_summary": "GATED \u2014 Verify unincorporated JoCo zoning/property-maintenance history manually.",
           "rental_license_summary": "Owned by SAI INVESTMENTS LLC (non-owner-occupied); verify whether previously leased.",
           "mechanical_roof_highlights": "Roof visually replaced 2010\u20132012 (~14\u201316 yrs old). Preserved Dec 28 PDF flags: verify 1977/1978 breaker panel (FPE/Zinsco check = $2.5K\u2013$4.5K), glass-less shower enclosures, wood-siding rot, central vac exclusion, missing fridge, and leaning tree.",
-          "audit_note": "Preserved all 17-page Dec 28, 2026 PDF findings and upgraded with JoCo 2026 PRC/tax bill, owner LLC unmasking, 2010\u20132012 aerial roof proof & 5-pt LiDAR slope metrics."
+          "audit_note": "Confirmed UNINCORPORATED Johnson County (JoCo ArcGIS JocoPub_Annexations = 0 hits; NOT annexed by Overland Park or City of Spring Hill). Requires free MyGovernmentOnline (mygovernmentonline.org) login for building permits + JoCo Environmental for septic."
         },
         "hoa_neighborhood": {
           "subdivision": "River Ridge Farms No. 3 (Certificate of Survey, plat rec. 01/01/1977)",
@@ -7273,7 +7265,7 @@
           "mill_levy_2026": 110.795,
           "total_tax_2026": 5613.99,
           "recurring_annual_tax_2026": 5613.99,
-          "old_annual_tax_est": 4800,
+          "old_annual_tax_est": 5614,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 351.0,
@@ -7571,7 +7563,7 @@
           "mill_levy_2026": 102.936,
           "total_tax_2026": 3422.89,
           "recurring_annual_tax_2026": 3422.89,
-          "old_annual_tax_est": 4400,
+          "old_annual_tax_est": 3423,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 44.0,
@@ -7780,6 +7772,7 @@
       },
       "forensic_catches": [
         "KCMO 1% Earnings Tax (renewed Apr 2026 through 2031) adds $1,650/yr ($137.50/mo) on $165K KS-earned wages -> $9,657/yr total local tax w/ $8,007 property tax!",
+        "KCMO OPEN DATA PERMITS VERIFIED: 2004 CO explicitly notes 'unfinished basement, no deck' + 0 post-2004 building/deck/basement/roof permits; 1 open alarm permit CPER-2022-02341; 0 property violations & 0 311 complaints; 0 CID/TDD/TIF.",
         "HOA Correction: Live MLS #2650446 lists Somerset Valley HOA at $250/yr ($21/mo), NOT $45/mo ($540/yr) as in data.json.",
         "2014-2016 Roof Replacement Proof: Jackson 6-in orthos show faded gray (2014) -> warm brown (2016, intact 2024/2026) = ~10-12 yrs old w/ 2 skylights.",
         "Bath Count Discrepancy: MLS claims 4F+1H; public record snippet shows 3.5/1.5 \u2014 verify finished basement bath permits in CompassKC!",
@@ -7852,7 +7845,7 @@
           "county": "Jackson, MO",
           "quick_ref": "TCA 025 (verify on Jackson Co portal)",
           "parcel_id": "65-530-09-10-00-0-00-000",
-          "tax_district": "KCMO / Jackson County TCA 025 (verify levy breakdown on Jackson Co portal)",
+          "tax_district": "KCMO / Jackson Co TCA 025 (Confirmed via Jackson Co GIS Situs \u2022 0 CID / 0 TDD / 0 TIF \u2022 Mid-Continent Library)",
           "school_district": "Grandview C-4 School District (MO)",
           "schools": "Grandview C-4 (verify exact assigned Elem/MS/HS on district boundary map)"
         },
@@ -7873,7 +7866,7 @@
           "mill_levy_2026": null,
           "total_tax_2026": 8007.0,
           "recurring_annual_tax_2026": 8007.0,
-          "old_annual_tax_est": 7949,
+          "old_annual_tax_est": 8007,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -7897,15 +7890,15 @@
           "op_cip_or_projects": "N/A (Kansas City, MO \u2014 check KCMO Public Works / Martha Truman Rd corridor CIP & KC Water sewer projects if advancing)."
         },
         "permits": {
-          "portal_status": "CAPTCHA_GATED",
-          "portal_name": "KCMO CompassKC Portal (EnerGov)",
-          "total_records": null,
-          "true_open_unfinaled_count": null,
-          "true_open_unfinaled_summary": "UNVERIFIED \u2014 CompassKC EnerGov portal is CAPTCHA-gated.",
-          "code_cases_summary": "UNVERIFIED \u2014 search CompassKC for 311/Healthy Homes/property maintenance cases.",
-          "rental_license_summary": "UNVERIFIED \u2014 check KCMO Healthy Homes rental registration.",
-          "mechanical_roof_highlights": "Cannot confirm 2014-2016 roof permit or finished-basement / extra-bath permits (MLS says 4F+1H while public record shows 3.5/1.5!) until CompassKC is searched.",
-          "audit_note": "Search spellings: 12023 McGee Ct, 12023 McGee, 12023 McGee Court, 012023, 65-530-09-10-00-0-00-000."
+          "portal_status": "OPEN_API_VERIFIED",
+          "portal_name": "KCMO Open Data API (Permits, Violations, 311 & KCPD Crime)",
+          "total_records": 7,
+          "true_open_unfinaled_count": 1,
+          "true_open_unfinaled_summary": "1 open/unfinaled low-voltage permit: CPER-2022-02341 ('Security Alarms', Issued 2022-05-23, finaled_date: None).",
+          "code_cases_summary": "CLEAN: 0 Open Property Violations (tezm-fh2e), 0 Archived Property Violations (nhtf-e75a), and 0 311 Reported Issues (d4px-6rwg & 7at3-sxhp) on 12023 McGee Ct.",
+          "rental_license_summary": "No rental violations/311 records on KCMO Open Data.",
+          "mechanical_roof_highlights": "Original 2000\u20132004 build CO (CICO-200510122, $174,460 valuation) explicitly states 'unfinished basement, no deck', 200A electric, 100K BTU furnace, 4 full baths. ZERO building/deck/basement-finish/roof/HVAC permits pulled in KCMO since May 2004!",
+          "audit_note": "Swept via official KCMO Open Data Socrata API (w8jz-wjgn, ntw8-aacc, tezm-fh2e, d4px-6rwg, KCPD 2025/2026). KCPD 2025\u20132026 shows 11 incidents/yr near McGee/119th\u2013121st (mostly auto theft/theft-from-auto/fraud on nearby blocks; 0 at 12023 McGee Ct). Jackson Co GIS confirms 0 CID / 0 TDD / 0 TIF & 0.3686 ac."
         },
         "hoa_neighborhood": {
           "subdivision": "Somerset Valley (Lot 48), South KCMO 64145",
@@ -7921,6 +7914,12 @@
             "category": "Hidden Tax Drag",
             "headline": "KCMO 1% Earnings Tax Adds $1,650/yr on Top of $8,007 Property Tax",
             "detail": "Voters renewed KCMO's 1% earnings tax in April 2026 (through 2031). All KCMO residents owe 1% on ALL wages even when working in Kansas (+$1,650/yr at $165K income). Combined with Redfin's 2026 property tax of $8,007/yr, total local recurring tax hits $9,657/yr ($805/mo) \u2014 roughly $3,500-$5,400/yr higher than Johnson County KS peers!"
+          },
+          {
+            "severity": "HIGH",
+            "category": "Permits & KCMO Open Data",
+            "headline": "Zero Building/Basement/Deck/Roof Permits Since 2004 CO ('Unfinished Basement, No Deck') + Open 2022 Alarm Permit",
+            "detail": "Official KCMO Open Data (w8jz-wjgn/ntw8-aacc) shows 6 closed 2000\u20132004 build permits ($174,460 val, 'unfinished basement, no deck') and 1 open permit CPER-2022-02341 (Security Alarms, Issued May 2022). Zero post-2004 permits for any basement finish, deck, roof, or HVAC replacements; 0 property violations & 0 311 complaints."
           },
           {
             "severity": "CRITICAL",
@@ -7945,12 +7944,6 @@
             "category": "Data Gating",
             "headline": "Jackson Co Appraiser & CompassKC Permits Both CAPTCHA-Gated",
             "detail": "Deed owner, exact tax bill balance/credit, BOE appeal status, and building/code/rental permits could not be pulled automatically. Must be checked manually before waiving contingencies."
-          },
-          {
-            "severity": "POSITIVE",
-            "category": "Correction & Value",
-            "headline": "HOA Actually $250/yr ($21/mo) Not $45/mo + Long 21-Yr Hold + Wooded Cul-de-Sac",
-            "detail": "MLS confirms Somerset Valley HOA is only $250/yr ($21/mo), saving $290/yr vs data.json. Prior sale was Feb 2005 ($278,900) \u2014 seasoned owner with huge equity flexibility (already cut -$25K from $550K on Dec 4, 2026). FEMA Zone X, 858.6 ft from AE, dead-end cul-de-sac backing to dense woods."
           }
         ],
         "gated_items": [
@@ -7959,12 +7952,6 @@
             "url": "https://publicaccess.jacksongov.org/",
             "lookup_key": "65-530-09-10-00-0-00-000 (12023 MCGEE CT)",
             "what_to_grab": "PRC / building card, deed owner & sales history, official 2026 tax bill PDF, mill levy breakdown, delinquent balance, and 2023-2025 assessed values."
-          },
-          {
-            "portal": "KCMO CompassKC EnerGov Portal",
-            "url": "https://compasskc.kcmo.org/EnerGov_Prod/SelfService#/home",
-            "lookup_key": "12023 McGee Ct / 12023 McGee / 65-530-09-10-00-0-00-000",
-            "what_to_grab": "All building/mechanical/roof/basement-finish/bath permits, 311/Healthy Homes code cases, and rental registration history."
           },
           {
             "portal": "Jackson County Assessment Settlement Check",
@@ -8185,7 +8172,7 @@
           "mill_levy_2026": 117.659,
           "total_tax_2026": 7696.89,
           "recurring_annual_tax_2026": 7696.89,
-          "old_annual_tax_est": 7359,
+          "old_annual_tax_est": 7697,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -8210,14 +8197,14 @@
         },
         "permits": {
           "portal_status": "LOGIN_OR_REQUEST_REQUIRED",
-          "portal_name": "Johnson County Building Codes (Unincorporated Aubry Twp) \u2014 NOT City of Spring Hill!",
+          "portal_name": "Johnson County Building Codes (MyGovernmentOnline)",
           "total_records": null,
           "true_open_unfinaled_count": null,
           "true_open_unfinaled_summary": "UNVERIFIED \u2014 Unincorporated Aubry Twp falls under JoCo Planning & Building Codes (913-715-2200), not City of Spring Hill portal listed in permits.json.",
           "code_cases_summary": "UNVERIFIED \u2014 confirm zero open county nuisance/storage violations for 18-yr outdoor boats/trailers/vehicles south of metal shop.",
           "rental_license_summary": "N/A (unincorporated rural trust property, non-owner-occupied).",
           "mechanical_roof_highlights": "Pre-2006 ~30'x50' metal shop is grandfathered on 2006 ortho but omitted from JoCo residential dwelling components \u2014 verify permits & 220V electrical; verify 1972 septic permits via JoCo Environmental (913-715-6900); reconcile Electric Radiant Heat vs Heat Pump & Propane!",
-          "audit_note": "Verify exact jurisdiction: Unincorporated JoCo (Aubry Twp, Tax Unit 0039). Search spellings: 14065 W 202nd Ter, 14065 W 202nd, 014065, 1F241509-3015."
+          "audit_note": "Confirmed UNINCORPORATED Johnson County (JoCo ArcGIS JocoPub_Annexations = 0 hits; NOT annexed by Overland Park or City of Spring Hill). Requires free MyGovernmentOnline (mygovernmentonline.org) login for building permits + JoCo Environmental for septic."
         },
         "hoa_neighborhood": {
           "subdivision": "Unplatted 4.74-ac tract, W 202nd Ter / S Padbury Ln 12-estate enclave (Aubry Twp)",
@@ -8476,7 +8463,7 @@
           "mill_levy_2026": 103.454,
           "total_tax_2026": 4254.5,
           "recurring_annual_tax_2026": 4254.5,
-          "old_annual_tax_est": 3630,
+          "old_annual_tax_est": 4254,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -8501,14 +8488,14 @@
         },
         "permits": {
           "portal_status": "LOGIN_OR_REQUEST_REQUIRED",
-          "portal_name": "Johnson County Building Codes Online Portal (Unincorporated Aubry Twp)",
+          "portal_name": "Johnson County Building Codes (MyGovernmentOnline)",
           "total_records": null,
           "true_open_unfinaled_count": null,
           "true_open_unfinaled_summary": "UNVERIFIED \u2014 login/request required via JoCo Building Codes.",
           "code_cases_summary": "UNVERIFIED \u2014 verify home-occupation / zoning compliance for 'dog grooming private area' business mentioned in MLS!",
           "rental_license_summary": "N/A (owner-occupied).",
           "mechanical_roof_highlights": "Verify permits & drainage/plumbing for: (1) separate-entrance dog-grooming wash room (check septic capacity/hair interceptor!), (2) 400 sf basement rec room + non-conforming bedroom, (3) detached south workshop outbuilding, (4) seller's pre-closing roof replacement if negotiated.",
-          "audit_note": "Search spellings: 19455 Metcalf Ave, 19455 Metcalf, 19455 Metcalf Avenue, 019455, 1F251505-1053. Request septic/perc history via JoCo Wastewater / Environment (913-715-6900)."
+          "audit_note": "Confirmed UNINCORPORATED Johnson County (JoCo ArcGIS JocoPub_Annexations = 0 hits; NOT annexed by Overland Park or City of Spring Hill). Requires free MyGovernmentOnline (mygovernmentonline.org) login for building permits + JoCo Environmental for septic."
         },
         "hoa_neighborhood": {
           "subdivision": "Unplatted 0.79-ac corner tract, Aubry Twp / Stilwell 66085",
@@ -8793,7 +8780,7 @@
           "mill_levy_2026": 105.885,
           "total_tax_2026": 5524.96,
           "recurring_annual_tax_2026": 5524.96,
-          "old_annual_tax_est": 5350,
+          "old_annual_tax_est": 5525,
           "delinquent_jcw_arrears_2026": 0,
           "delinquent_jcw_arrears_2025": 0,
           "special_assessments_2026": 0,
@@ -8997,7 +8984,7 @@
         "seller_breakeven_note": "Confirmed Mar 29, 2024 buy @ $445K ($0 new upgrades) -> $475K ask yields ~$446.5K net after 6% costs (+$1.5K break-even!). Fair USD 416 offer ($365K) forces -$101.9K loss \u2014 extreme negotiation friction!"
       },
       "forensic_catches": [
-        "SCHOOL TRAP (Live MLS Still Claims Blue Valley!): Realtor/Homes.com lean Louisburg USD 416 \u2014 a $66K-$110K valuation cliff! Pull Treasurer bill FIRST before offering!",
+        "OFFICIALLY PROVEN LOUISBURG USD #416 (NOT BLUE VALLEY!): Both US Census TIGERweb & US Dept. of Ed NCES EDGE (GEOID 2008970) place 2675 W 215th St inside Louisburg USD 416 \u2014 refuting MLS #2653007's 'Blue Valley' marketing.",
         "Confirmed $445K Mar 29, 2024 Buy + $0 Upgrades + Nov 7, 2024 Transfer: $475K relist (Nov 26, 37 DOM) is exact break-even after 6% costs; failed $650K Aug 12 -> $519K Aug 20 (-20.2%).",
         "Wayback Geocoding Disclosure: Census pin landed ~200 ft N on W 215th St, clipping house off 2014-2026 Wayback sheet (& Z20 unavailable). Preserve Ed. 2.0 <4-yr (~2022-23) roof finding & verify hail (4.00\" Paola Apr 15, 2026!).",
         "East-vs-West Barn & Shared Driveway Check: North-up Z18 aerial puts neighbor's giant silver barn EAST of modular with driveway continuing directly toward it (boundary survey mandatory!).",
@@ -9094,8 +9081,8 @@
           "quick_ref": "Beacon Cloudflare-gated (prior APN below)",
           "parcel_id": "015-22-0-00-00-002.04-0 (from Dec 28 Ed. 2.0 PDF; pending fresh Beacon pull)",
           "tax_district": "DISPUTED \u2014 verify Miami County Treasurer taxing code (USD 416 vs USD 229!)",
-          "school_district": "DISPUTED: MLS still falsely advertises Blue Valley USD 229; realtor & Homes.com lean Louisburg USD 416!",
-          "schools": "If USD 416: Broadmoor Elem (A-), Louisburg MS (9/10), Louisburg HS (10/10). If USD 229: Stilwell/BV MS/BV HS. MUST confirm on Treasurer bill!"
+          "school_district": "VERIFIED Louisburg USD #416 (NOT Blue Valley USD 229!) \u2014 Confirmed via US Census TIGERweb & NCES EDGE (GEOID 2008970)",
+          "schools": "Louisburg USD #416 (Broadmoor Elem / Louisburg MS / Louisburg HS) \u2014 MLS #2653007 claim of 'Blue Valley' is officially contradicted by federal US Census & NCES boundary maps!"
         },
         "appraiser": {
           "verification_status": "PRIOR_ED2_PRESERVED_BEACON_GATED (beacon.schneidercorp.com served Cloudflare verification challenge \u2014 NOT bypassed)",
@@ -9159,9 +9146,9 @@
         "ranked_findings": [
           {
             "severity": "CRITICAL",
-            "category": "School District Misrepresentation Trap",
-            "headline": "Live MLS STILL Advertises Blue Valley \u2014 Realtor Points to Louisburg USD 416 (-$66K to -$110K!)",
-            "detail": "Live MLS #2653007 (37 DOM as of Jan 2, 2027) still claims 'Blue Valley school district' while realtor & Homes.com lean Louisburg USD 416 (dividing line cuts right across W 215th St!). If USD 416, FMV plunges from $415K-$440K (BV) to $345K-$380K (USD 416). DO NOT offer 'low $400s' without Treasurer tax-bill proof!"
+            "category": "School District Misrepresentation (OFFICIALLY PROVEN)",
+            "headline": "US Census & NCES EDGE Confirm Louisburg USD #416 (GEOID 2008970) \u2014 MLS 'Blue Valley' Claim Is False!",
+            "detail": "Both US Dept. of Education NCES EDGE (SY23-24) and US Census Bureau TIGERweb (Layers 14 & 15) officially place 2675 W 215th St inside Louisburg Unified School District 416 \u2014 NOT Blue Valley USD 229 as advertised on live MLS #2653007. Confirm Miami County Treasurer tax-district code on Beacon to verify zero rare parcel-split exception."
           },
           {
             "severity": "CRITICAL",

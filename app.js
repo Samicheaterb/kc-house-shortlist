@@ -946,7 +946,7 @@
 
     const permitMain =
       pm.portal_status === "OPEN_API_VERIFIED"
-        ? `OP EnerGov: ${pm.total_records || 0} rec / ${openPermitCount} open`
+        ? `${pm.portal_name && !pm.portal_name.includes("Overland Park") ? fmtShort(pm.portal_name, 34) : "OP EnerGov"}: ${pm.total_records || 0} rec / ${openPermitCount} open`
         : `${pm.portal_name || "Portal Gated"} (${pm.portal_status || "Gated"})`;
 
     const findingsHtml = findings.length
