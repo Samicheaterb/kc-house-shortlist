@@ -288,10 +288,19 @@
 
   <!-- Full-Screen Presentation Mode (Virtual House Tour PowerPoint) -->
   <div class="pres-overlay hidden" id="presentation-overlay" role="dialog" aria-modal="true" aria-label="Virtual House Tour Presentation Mode">
-    <div class="pres-topbar">
-      <div class="pres-topbar-left">
+    <div class="pres-topbar" id="pres-topbar">
+      <div class="pres-topbar-primary">
         <span class="pres-brand">VIRTUAL HOUSE TOUR</span>
-        <span class="pres-slide-counter num" id="pres-slide-counter">House 1 of 30</span>
+        <button type="button" class="pres-slide-counter num" id="pres-slide-counter" title="Scroll back to top photos">House 1 of 30</button>
+        <select id="pres-jump-select" class="pres-select pres-jump-select" aria-label="Jump to house slide"></select>
+        <div class="pres-mobile-actions">
+          <button type="button" class="pres-tool-btn pres-options-toggle" id="pres-options-toggle" aria-expanded="false" aria-controls="pres-topbar-options" title="Tour deck & photo options">
+            &#9881; Options
+          </button>
+          <button type="button" class="pres-exit-btn pres-exit-mobile" id="pres-exit-btn-mobile" title="Exit Presentation Mode">&times; Exit</button>
+        </div>
+      </div>
+      <div class="pres-topbar-options" id="pres-topbar-options">
         <select id="pres-deck-select" class="pres-select" aria-label="Select presentation deck">
           <option value="current">Current Filtered View</option>
           <option value="active">Active (Non-Eliminated)</option>
@@ -299,17 +308,14 @@
           <option value="maybe">Maybe / Tour</option>
           <option value="all">All 30 Homes</option>
         </select>
-        <select id="pres-jump-select" class="pres-select pres-jump-select" aria-label="Jump to house slide"></select>
-      </div>
-      <div class="pres-topbar-right">
         <button type="button" class="pres-tool-btn" id="pres-autoplay-btn" title="Auto-advance photos every 4 seconds">
           <span id="pres-autoplay-label">Auto Photos: Off</span>
         </button>
         <button type="button" class="pres-tool-btn" id="pres-fit-btn" title="Toggle photo fit vs. fill crop">
           <span id="pres-fit-label">Fit: Full Photo</span>
         </button>
-        <button type="button" class="pres-tool-btn" id="pres-fullscreen-btn" title="Toggle browser fullscreen">Fullscreen</button>
-        <button type="button" class="pres-exit-btn" id="pres-exit-btn" title="Exit Presentation Mode (Esc)">&times; Exit Tour</button>
+        <button type="button" class="pres-tool-btn pres-fullscreen-desktop" id="pres-fullscreen-btn" title="Toggle browser fullscreen">Fullscreen</button>
+        <button type="button" class="pres-exit-btn pres-exit-desktop" id="pres-exit-btn" title="Exit Presentation Mode (Esc)">&times; Exit Tour</button>
       </div>
     </div>
 
@@ -318,7 +324,7 @@
     </div>
 
     <div class="pres-stage" id="pres-stage">
-      <!-- Left: Photo Carousel -->
+      <!-- Top (Mobile) / Left (Desktop): Photo Carousel -->
       <div class="pres-media-pane">
         <div class="pres-photo-viewport" id="pres-photo-viewport">
           <img id="pres-main-img" src="" alt="" />
@@ -332,7 +338,7 @@
         <div class="pres-thumbs-bar" id="pres-thumbs-bar" role="listbox" aria-label="Listing photo thumbnails"></div>
       </div>
 
-      <!-- Right: PowerPoint Executive Briefing Panel -->
+      <!-- Bottom (Mobile) / Right (Desktop): PowerPoint Executive Briefing Panel -->
       <aside class="pres-info-pane" id="pres-info-pane"></aside>
     </div>
 
@@ -348,6 +354,7 @@
         <span><kbd>X</kbd> Eliminate</span>
         <span><kbd>Esc</kbd> Exit</span>
       </div>
+      <button type="button" class="pres-scroll-top-btn hidden" id="pres-scroll-top-btn" aria-label="Scroll back up to photos">&uarr; Photos</button>
       <button type="button" class="pres-nav-house-btn pres-next-house" id="pres-next-house-btn">
         <span class="pres-nav-dir">Next House &rarr;</span>
         <span class="pres-nav-preview" id="pres-next-preview"></span>

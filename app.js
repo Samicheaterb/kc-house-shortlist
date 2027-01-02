@@ -1208,12 +1208,16 @@
 
     document.getElementById("presentation-overlay").classList.remove("hidden");
     document.body.classList.add("no-scroll");
-    renderPresentationSlide();
+    renderPresentationSlide({ resetScroll: true });
   }
 
   function closePresentation() {
     pres.open = false;
     stopPresAutoplay();
+    const topbar = document.getElementById("pres-topbar");
+    const optBtn = document.getElementById("pres-options-toggle");
+    if (topbar) topbar.classList.remove("options-open");
+    if (optBtn) optBtn.setAttribute("aria-expanded", "false");
     if (document.fullscreenElement) {
       document.exitFullscreen().catch(() => {});
     }
@@ -1296,12 +1300,14 @@
     if (counter) {
       counter.textContent = `Photo ${pres.photoIdx + 1} / ${photos.length}`;
     }
+    const thumbsBarEl = document.getElementById("pres-thumbs-bar");
     document.querySelectorAll("#pres-thumbs-bar .pres-thumb-btn").forEach((btn, i) => {
       const isAct = i === pres.photoIdx;
       btn.classList.toggle("active", isAct);
       btn.setAttribute("aria-selected", isAct ? "true" : "false");
-      if (isAct) {
-        btn.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+      if (isAct && thumbsBarEl) {
+        const targetLeft = Math.max(0, btn.offsetLeft - thumbsBarEl.clientWidth / 2 + btn.clientWidth / 2);
+        thumbsBarEl.scrollTo({ left: targetLeft, behavior: "smooth" });
       }
     });
     preloadNearbyPhotos(photos, pres.photoIdx);
@@ -1312,13 +1318,18 @@
     if (nextIdx < 0 || nextIdx >= pres.deckMls.length) return;
     pres.houseIdx = nextIdx;
     pres.photoIdx = 0;
-    renderPresentationSlide();
+    renderPresentationSlide({ resetScroll: true });
   }
 
-  function renderPresentationSlide() {
+  function renderPresentationSlide({ resetScroll = false } = {}) {
     if (!pres.open || !pres.deckMls.length) return;
     if (pres.houseIdx >= pres.deckMls.length) pres.houseIdx = pres.deckMls.length - 1;
     if (pres.houseIdx < 0) pres.houseIdx = 0;
+
+    const stageEl = document.getElementById("pres-stage");
+    const infoPaneEl = document.getElementById("pres-info-pane");
+    const savedStageScroll = stageEl ? stageEl.scrollTop : 0;
+    const savedInfoScroll = infoPaneEl ? infoPaneEl.scrollTop : 0;
 
     const mls = pres.deckMls[pres.houseIdx];
     const h = allHouses.find((x) => x.mls === mls);
@@ -1484,8 +1495,16 @@
       </div>
     `;
 
-    // Scroll briefing pane back to top when switching house
-    infoPane.scrollTop = 0;
+    // Reset scroll back to top photos when moving to a new house; preserve scroll when toggling fav/notes
+    if (resetScroll) {
+      if (stageEl) stageEl.scrollTo({ top: 0, behavior: "instant" });
+      infoPane.scrollTop = 0;
+      const scrollTopBtn = document.getElementById("pres-scroll-top-btn");
+      if (scrollTopBtn) scrollTopBtn.classList.add("hidden");
+    } else {
+      if (stageEl) stageEl.scrollTo({ top: savedStageScroll, behavior: "instant" });
+      infoPane.scrollTop = savedInfoScroll;
+    }
 
     // Bind live slide controls
     infoPane.querySelectorAll("[data-pres-status]").forEach((btn) => {
@@ -2251,6 +2270,71 @@
 
     // Presentation Mode Controls
     document.getElementById("pres-exit-btn").addEventListener("click", closePresentation);
+    const mobileExitBtn = document.getElementById("pres-exit-btn-mobile");
+    if (mobileExitBtn) mobileExitBtn.addEventListener("click", closePresentation);
+
+    const optionsToggle = document.getElementById("pres-options-toggle");
+    const presTopbar = document.getElementById("pres-topbar");
+    if (optionsToggle && presTopbar) {
+      optionsToggle.addEventListener("click", () => {
+        const isOpen = presTopbar.classList.toggle("options-open");
+        optionsToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        optionsToggle.classList.toggle("active", isOpen);
+      });
+    }
+
+    const scrollPresToTop = () => {
+      const stageEl = document.getElementById("pres-stage");
+      const infoEl = document.getElementById("pres-info-pane");
+      if (stageEl) stageEl.scrollTo({ top: 0, behavior: "smooth" });
+      if (infoEl) infoEl.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    const slideCounterBtn = document.getElementById("pres-slide-counter");
+    if (slideCounterBtn) slideCounterBtn.addEventListener("click", scrollPresToTop);
+
+    const scrollTopBtn = document.getElementById("pres-scroll-top-btn");
+    if (scrollTopBtn) scrollTopBtn.addEventListener("click", scrollPresToTop);
+
+    const presStageEl = document.getElementById("pres-stage");
+    if (presStageEl && scrollTopBtn) {
+      presStageEl.addEventListener(
+        "scroll",
+        () => {
+          scrollTopBtn.classList.toggle("hidden", presStageEl.scrollTop < 180);
+        },
+        { passive: true }
+      );
+    }
+
+    // Horizontal touch swipe on Presentation photo carousel (leaves vertical scroll native)
+    const photoViewport = document.getElementById("pres-photo-viewport");
+    if (photoViewport) {
+      let touchStartX = 0;
+      let touchStartY = 0;
+      photoViewport.addEventListener(
+        "touchstart",
+        (e) => {
+          if (e.touches.length !== 1) return;
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        },
+        { passive: true }
+      );
+      photoViewport.addEventListener(
+        "touchend",
+        (e) => {
+          if (!e.changedTouches.length) return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) >= 44 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+            stepPresPhoto(dx < 0 ? 1 : -1);
+          }
+        },
+        { passive: true }
+      );
+    }
+
     document.getElementById("pres-photo-prev").addEventListener("click", () => stepPresPhoto(-1));
     document.getElementById("pres-photo-next").addEventListener("click", () => stepPresPhoto(1));
     document.getElementById("pres-prev-house-btn").addEventListener("click", () => stepPresHouse(-1));
@@ -2284,7 +2368,12 @@
       pres.deckMls = newDeck;
       pres.houseIdx = 0;
       pres.photoIdx = 0;
-      renderPresentationSlide();
+      if (presTopbar) presTopbar.classList.remove("options-open");
+      if (optionsToggle) {
+        optionsToggle.setAttribute("aria-expanded", "false");
+        optionsToggle.classList.remove("active");
+      }
+      renderPresentationSlide({ resetScroll: true });
     });
 
     document.getElementById("pres-jump-select").addEventListener("change", (e) => {
@@ -2292,7 +2381,7 @@
       if (Number.isFinite(idx) && idx >= 0 && idx < pres.deckMls.length) {
         pres.houseIdx = idx;
         pres.photoIdx = 0;
-        renderPresentationSlide();
+        renderPresentationSlide({ resetScroll: true });
       }
     });
 

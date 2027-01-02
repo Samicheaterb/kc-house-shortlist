@@ -2358,12 +2358,18 @@ textarea {
   flex-shrink: 0;
 }
 
-.pres-topbar-left,
-.pres-topbar-right {
+.pres-topbar-primary,
+.pres-topbar-options {
   display: flex;
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
+}
+
+.pres-mobile-actions {
+  display: none;
+  align-items: center;
+  gap: 6px;
 }
 
 .pres-brand {
@@ -2378,10 +2384,19 @@ textarea {
 }
 
 .pres-slide-counter {
+  border: none;
+  background: transparent;
+  padding: 0;
   font-family: var(--font-serif);
   font-size: 16px;
   font-weight: 700;
   color: #ffffff;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pres-slide-counter:hover {
+  color: #e8c074;
 }
 
 .pres-select {
@@ -3007,6 +3022,25 @@ textarea {
   margin-right: 2px;
 }
 
+.pres-scroll-top-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.09);
+  color: #f4f1ea;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.pres-scroll-top-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
 .empty-state {
   text-align: center;
   padding: 56px 24px;
@@ -3032,16 +3066,114 @@ textarea {
 /* ---------- Responsive Breakpoints ---------- */
 
 @media (max-width: 1060px) {
+  /* Compact single-row mobile topbar with expandable options drawer */
+  .pres-topbar {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .pres-topbar-primary {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .pres-brand,
+  .pres-exit-desktop,
+  .pres-fullscreen-desktop {
+    display: none;
+  }
+  .pres-mobile-actions {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+  .pres-slide-counter {
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+  .pres-jump-select {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: none;
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+  .pres-topbar-options {
+    display: none;
+    width: 100%;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    gap: 6px;
+  }
+  .pres-topbar.options-open .pres-topbar-options {
+    display: flex;
+  }
+  .pres-topbar-options .pres-select {
+    flex: 1 1 150px;
+  }
+
+  /* Single continuous vertical scroll container so info scrolls freely past images */
   .pres-stage {
-    grid-template-columns: 1fr;
-    grid-template-rows: minmax(260px, 46vh) 1fr;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+    scroll-behavior: smooth;
   }
   .pres-media-pane {
+    flex: 0 0 auto;
+    min-height: auto;
     border-right: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .pres-photo-viewport {
+    flex: none;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    max-height: 44dvh;
+    min-height: 210px;
+    touch-action: pan-y;
+  }
+  .pres-photo-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 26px;
+  }
+  .pres-photo-prev {
+    left: 10px;
+  }
+  .pres-photo-next {
+    right: 10px;
+  }
+  .pres-thumbs-bar {
+    padding: 8px 10px;
+    gap: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .pres-thumbs-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .pres-thumb-btn {
+    flex: 0 0 68px;
+    height: 46px;
+  }
+  .pres-info-pane {
+    flex: 0 0 auto;
+    overflow: visible;
+    padding: 16px 16px 28px;
+    gap: 13px;
   }
   .pres-shortcuts {
     display: none;
+  }
+  .pres-scroll-top-btn:not(.hidden) {
+    display: inline-flex;
+  }
+  .pres-footer {
+    padding: 9px 12px max(9px, env(safe-area-inset-bottom));
+    gap: 8px;
   }
 }
 
@@ -3061,11 +3193,38 @@ textarea {
   .sync-summary {
     grid-template-columns: repeat(2, 1fr);
   }
+  /* Prevent iOS Safari zoom on textarea focus */
+  .pres-note-input,
+  .tile-note-input,
+  .hm-note-textarea {
+    font-size: 16px;
+  }
+  .pres-triage-btn {
+    padding: 10px 6px;
+    font-size: 13px;
+  }
   .pres-nav-house-btn {
-    min-width: 130px;
-    padding: 7px 12px;
+    min-width: 0;
+    flex: 1 1 0;
+    max-width: none;
+    padding: 9px 12px;
   }
   .pres-nav-preview {
     display: none;
+  }
+  .pres-photo-top-badges {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+  }
+  .pres-photo-counter,
+  .pres-photo-link {
+    font-size: 11px;
+    padding: 4px 9px;
+  }
+  .pres-options-toggle,
+  .pres-exit-mobile {
+    padding: 5px 8px;
+    font-size: 11.5px;
   }
 }
