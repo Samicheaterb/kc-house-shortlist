@@ -3,10 +3,12 @@
 Interactive public webpage ranking **30 evaluated KC metro detached single-family homes** ($299K–$590K, ≤25 minutes of `7500 W 110th St, Overland Park, KS`), including the 26 active deals plus the 4 earlier-session deeply audited homes (`14065 W 202nd Ter`, `19455 Metcalf Ave`, `9730 State Line Rd`, and `2675 W 215th St`).
 
 ## Features
-- **30 Evaluated Homes in One Explorer** — memorable nicknames, clickable Zillow/Redfin links, lot size, sq ft, beds/baths, ask, target offer range, Value Score, fenced backyard status, HOA, pool badges, and full pros & cons.
-- **Clickable Deep-Dive Fact Sheet Modal** — click any house row or card to open its executive verdict, FMV/target/walk-away valuation, verified forensic catches, local comparables, copyable pre-tour realtor questions, and direct PDF/report links.
-- **Live Monthly Payment Calculator** — defaults to **5% down @ 6.85% + 0.55% PMI** + verified property taxes + KC insurance (0.48%/yr) + HOA; toggleable to 10% or 20% down and Ask vs. Target Offer midpoint.
-- **Quick Filters, Shortlist & CSV Export** — filter by *Has Full PDF (6)*, *Safest Bets*, *Fenced Yard*, *Blue Valley 229*, *Under $3,600/mo*, *≤ 10 Min Drive*, *Has Pool*, or *$0 HOA*; star up to 4 homes for side-by-side comparison or export to CSV.
+- **Multi-Photo Listing Tiles (711 Verified MLS Photos)** — every one of the 30 homes includes 20–24 verified MLS photos with an interactive carousel (`‹` / `›`), a 5-photo clickable thumbnail strip right inside each tile, Table View thumbnails, and a full photo gallery in the Deep-Dive Modal.
+- **Personal Notes, Favorites, Maybe & Eliminations** — add auto-saved notes directly on any tile, in the Deep-Dive modal, or during Presentation Mode; triage homes into *Favorites*, *Maybe / Tour*, or *Eliminated* (with 1-click Undo and instant filters); and export/import JSON backups via **Backup / Sync**.
+- **Custom Re-Ranking ("My Custom Rank")** — drag-and-drop tiles or table rows, use `▲`/`▼` rank buttons, or click any `#rank` badge to jump a house directly to a specific spot.
+- **Presentation Mode (Virtual House Tour PowerPoint)** — full-screen one-house-at-a-time tour deck featuring a large listing photo carousel, scrollable thumbnail filmstrip, optional auto-play, Fit/Fill toggle, executive financial & forensic briefing, live Favorite/Maybe/Eliminate & note-taking dock, and keyboard navigation (`←`/`→` photos, `N`/`P` houses, `F`/`M`/`X` triage, `Esc` exit).
+- **Clickable Deep-Dive Fact Sheet Modal & Live Payment Calculator** — click any house for its full photo gallery, FMV/target/walk-away valuation, verified forensic catches, local comparables, copyable pre-tour realtor questions, direct PDF downloads, and 5%/10%/20%-down monthly payment math.
+- **Side-by-Side Comparison & Curated CSV Export** — compare up to 4 homes (with photos, your statuses & notes) or export your filtered & custom-ranked list to CSV.
 
 ## Research Library (`docs/`)
 - **6 Full-Photo Forensic Appraisal PDFs (92 combined pages):**

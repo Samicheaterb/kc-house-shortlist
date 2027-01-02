@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KC Metro All-In-One House Shortlist — 30 Verified Deals &amp; Forensic PDF Library</title>
-  <meta name="description" content="Interactive ranked shortlist of 30 Kansas City metro single-family homes ($299K–$590K within 25 minutes of 7500 W 110th St) with clickable deep-dive fact sheets, 6 downloadable forensic appraisal PDFs, 4 market reports, live 5%-down payment calculator, and pros & cons." />
+  <title>KC Metro House Shortlist — Photo Gallery, Personal Rankings &amp; Virtual Tour</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2313221c'/%3E%3Cpath d='M12 31L32 14l20 17v21H38V39H26v13H12z' fill='%23d99b38'/%3E%3C/svg%3E" />
+  <meta name="description" content="Interactive ranked shortlist of 30 Kansas City metro single-family homes ($299K–$590K within 25 minutes of 7500 W 110th St) with multi-photo listing galleries, personal notes, favorites, eliminations, custom re-ranking, virtual house tour presentation mode, and 6 forensic appraisal PDFs." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -14,28 +15,44 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="header-title-block">
-        <p class="eyebrow">Kansas City Metro &bull; Updated Dec 30, 2026 &bull; Anchor: 7500 W 110th St, OP</p>
-        <h1>KC Metro All-In-One House Shortlist</h1>
+        <p class="eyebrow">Kansas City Metro &bull; 30 Verified Listings &bull; Anchor: 7500 W 110th St, OP</p>
+        <h1>KC Metro House Shortlist &amp; Tour Deck</h1>
         <p class="subtitle">
-          All 30 researched KC metro detached single-family homes ($299K–$590K, &le;25-min commute, 2+ beds, 2+ full baths, backyard/fenceable). Click <strong>any house</strong> for deep-dive catches, comps, realtor questions &amp; forensic PDF downloads.
+          Browse real MLS listing photos inside every tile, add your own notes, favorite or eliminate contenders, drag to re-rank your top picks, and launch <strong>Presentation Mode</strong> for a full-screen virtual house tour.
         </p>
       </div>
-      <div class="header-stats" aria-label="Shortlist summary metrics">
-        <div class="stat-chip">
-          <span class="stat-chip-label">Total Homes</span>
-          <span class="stat-chip-value num" id="stat-total">30</span>
+      <div class="header-right">
+        <div class="header-cta-row">
+          <button type="button" class="btn-present-hero" id="hero-present-btn" title="Launch full-screen Virtual House Tour PowerPoint">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span>Start Virtual Tour</span>
+          </button>
+          <button type="button" class="btn-header-ghost" id="open-sync-btn" title="Backup, share, or import your notes, favorites, eliminations & custom rankings">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Backup / Sync</span>
+          </button>
         </div>
-        <div class="stat-chip">
-          <span class="stat-chip-label">Fenced Confirmed</span>
-          <span class="stat-chip-value num" id="stat-fenced">&mdash;</span>
-        </div>
-        <div class="stat-chip">
-          <span class="stat-chip-label">Lowest 5%-Down</span>
-          <span class="stat-chip-value num" id="stat-lowest">&mdash;</span>
-        </div>
-        <div class="stat-chip stat-chip-link" id="stat-docs-jump" role="button" tabindex="0" title="Open Forensic PDFs & Research Library">
-          <span class="stat-chip-label">Research Library</span>
-          <span class="stat-chip-value num">6 PDFs + 4</span>
+        <div class="header-stats" aria-label="Shortlist summary metrics">
+          <div class="stat-chip stat-chip-link" id="stat-active-jump" role="button" tabindex="0" title="Show active (non-eliminated) homes">
+            <span class="stat-chip-label">Active</span>
+            <span class="stat-chip-value num" id="stat-active">30</span>
+          </div>
+          <div class="stat-chip stat-chip-link stat-chip-fav" id="stat-fav-jump" role="button" tabindex="0" title="Filter to Favorites">
+            <span class="stat-chip-label">Favorites</span>
+            <span class="stat-chip-value num" id="stat-favorites">0</span>
+          </div>
+          <div class="stat-chip stat-chip-link stat-chip-elim" id="stat-elim-jump" role="button" tabindex="0" title="View Eliminated homes">
+            <span class="stat-chip-label">Eliminated</span>
+            <span class="stat-chip-value num" id="stat-eliminated">0</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-chip-label">Lowest Est. Pmt</span>
+            <span class="stat-chip-value num" id="stat-lowest">&mdash;</span>
+          </div>
+          <div class="stat-chip stat-chip-link" id="stat-docs-jump" role="button" tabindex="0" title="Open Forensic PDFs & Research Library">
+            <span class="stat-chip-label">Research Library</span>
+            <span class="stat-chip-value num">6 PDFs + 4</span>
+          </div>
         </div>
       </div>
     </div>
@@ -43,12 +60,17 @@
 
   <nav class="section-tabs" aria-label="Main site sections">
     <div class="section-tabs-inner">
-      <button type="button" class="section-tab active" data-tab="shortlist" id="tab-shortlist">
-        Shortlist Explorer <span class="tab-count num">30</span>
-      </button>
-      <button type="button" class="section-tab" data-tab="docs" id="tab-docs">
-        PDFs, Reports &amp; Buyer Guides <span class="tab-count num">10 Docs</span>
-      </button>
+      <div class="section-tabs-left">
+        <button type="button" class="section-tab active" data-tab="shortlist" id="tab-shortlist">
+          Shortlist Explorer <span class="tab-count num" id="tab-shortlist-count">30</span>
+        </button>
+        <button type="button" class="section-tab" data-tab="docs" id="tab-docs">
+          PDFs, Reports &amp; Buyer Guides <span class="tab-count num">10 Docs</span>
+        </button>
+      </div>
+      <div class="section-tabs-right">
+        <span class="autosave-pill" id="autosave-indicator" aria-live="polite">Saved locally</span>
+      </div>
     </div>
   </nav>
 
@@ -64,8 +86,8 @@
             type="search"
             id="search-input"
             class="search-input"
-            placeholder="Search address, nickname, school, pool, Evergy, shop, HOA..."
-            aria-label="Search listings"
+            placeholder="Search address, nickname, school, pool, HOA, or your notes..."
+            aria-label="Search listings and personal notes"
           />
         </div>
 
@@ -79,16 +101,17 @@
         </div>
 
         <div class="control-group">
-          <label for="basis-select">Price Basis</label>
+          <label for="basis-select">Basis</label>
           <select id="basis-select" class="control-select" aria-label="Price basis">
             <option value="ask" selected>Ask Price</option>
-            <option value="target">Target Offer Mid</option>
+            <option value="target">Target Mid</option>
           </select>
         </div>
 
         <div class="control-group">
           <label for="sort-select">Sort</label>
           <select id="sort-select" class="control-select" aria-label="Sort listings">
+            <option value="my_rank">My Custom Rank (Drag / Reorder)</option>
             <option value="score_desc" selected>Value Score (High &rarr; Low)</option>
             <option value="pmt_asc">Monthly Payment (Low &rarr; High)</option>
             <option value="ask_asc">Ask Price (Low &rarr; High)</option>
@@ -100,27 +123,37 @@
         </div>
 
         <div class="segmented" role="group" aria-label="View mode">
-          <button type="button" id="view-table-btn" class="active">Table View</button>
-          <button type="button" id="view-cards-btn">Card View</button>
+          <button type="button" id="view-cards-btn" class="active">Gallery Tiles</button>
+          <button type="button" id="view-table-btn">Table</button>
         </div>
+
+        <button type="button" id="bar-present-btn" class="btn-present-bar" title="Present the currently filtered homes one-by-one">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          <span>Present <span id="present-count" class="num">(30)</span></span>
+        </button>
       </div>
 
       <div class="controls-row-filters">
         <div class="filter-pills" id="filter-pills" role="group" aria-label="Quick filters">
-          <button type="button" class="filter-pill active" data-filter="all">All 30</button>
-          <button type="button" class="filter-pill" data-filter="pdf">Has Full PDF (6)</button>
+          <button type="button" class="filter-pill active" data-filter="active">Active (<span id="count-active" class="num">30</span>)</button>
+          <button type="button" class="filter-pill" data-filter="favorite">&hearts; Favorites (<span id="count-favorite" class="num">0</span>)</button>
+          <button type="button" class="filter-pill" data-filter="maybe">&#9873; Maybe / Tour (<span id="count-maybe" class="num">0</span>)</button>
+          <button type="button" class="filter-pill" data-filter="eliminated">&times; Eliminated (<span id="count-eliminated" class="num">0</span>)</button>
+          <button type="button" class="filter-pill" data-filter="notes">&#9998; Has Notes (<span id="count-notes" class="num">0</span>)</button>
+          <button type="button" class="filter-pill" data-filter="all">All 30</button>
+          <button type="button" class="filter-pill" data-filter="pdf">Full PDF (6)</button>
           <button type="button" class="filter-pill" data-filter="safe">Safest Bets</button>
           <button type="button" class="filter-pill" data-filter="fenced">Fenced Yard</button>
           <button type="button" class="filter-pill" data-filter="bv">Blue Valley 229</button>
           <button type="button" class="filter-pill" data-filter="under3600">Under $3,600/mo</button>
-          <button type="button" class="filter-pill" data-filter="commute10">&le; 10 Min Drive</button>
-          <button type="button" class="filter-pill" data-filter="pool">Has Pool</button>
+          <button type="button" class="filter-pill" data-filter="commute10">&le; 10 Min</button>
+          <button type="button" class="filter-pill" data-filter="pool">Pool</button>
           <button type="button" class="filter-pill" data-filter="nohoa">$0 HOA</button>
-          <button type="button" class="filter-pill" data-filter="starred">Shortlisted (<span id="fav-count">0</span>)</button>
         </div>
 
         <div class="results-meta">
           <span id="results-count" class="num">Showing 30 of 30 homes</span>
+          <button type="button" id="reset-rank-btn" class="btn-outline hidden" title="Reset custom ranking back to default Value Score order">Reset Rank</button>
           <button type="button" id="export-csv-btn" class="btn-outline">Export CSV</button>
         </div>
       </div>
@@ -135,7 +168,8 @@
           <strong>Payment Formula:</strong> <span id="formula-text">5% down (95% LTV), 6.85% 30-yr fixed + 0.55% PMI + verified property tax + est. KC insurance (0.48%/yr) + HOA.</span>
         </div>
         <div class="assumptions-cta">
-          <button type="button" class="link-btn" id="jump-to-docs-btn">Download all 6 Forensic PDFs &amp; 4 Market Reports &rarr;</button>
+          <span class="rank-hint" id="rank-hint">Tip: Use <strong>&uarr;/&darr;</strong>, click any <strong>#rank</strong>, or drag cards to build your personal ranking.</span>
+          <button type="button" class="link-btn" id="jump-to-docs-btn">6 Forensic PDFs &amp; 4 Reports &rarr;</button>
         </div>
       </div>
 
@@ -150,7 +184,7 @@
           <h2>Forensic PDFs, Market Reports &amp; Buyer Playbook</h2>
           <p>Every property appraisal PDF (92 combined pages of annotated MLS photos, satellite imagery, comps &amp; offer playbooks), all 4 market research reports, and key Q&amp;A takeaways from this entire house-hunting session.</p>
         </div>
-        <button type="button" class="btn-outline" id="back-to-shortlist-btn">&larr; Back to All 30 Homes</button>
+        <button type="button" class="btn-outline" id="back-to-shortlist-btn">&larr; Back to Shortlist</button>
       </div>
 
       <div class="library-block">
@@ -180,10 +214,17 @@
   </main>
 
   <!-- Floating Compare Tray -->
-  <div class="compare-tray hidden" id="compare-tray" role="region" aria-label="Compare shortlisted homes">
-    <span id="compare-tray-label" class="num">0 homes starred</span>
+  <div class="compare-tray hidden" id="compare-tray" role="region" aria-label="Compare selected homes">
+    <span id="compare-tray-label" class="num">0 homes selected</span>
     <button type="button" id="open-compare-btn" class="btn-primary">Compare Side-by-Side</button>
-    <button type="button" id="clear-stars-btn" class="clear-btn">Clear</button>
+    <button type="button" id="present-compare-btn" class="btn-tray-secondary">Present Selected</button>
+    <button type="button" id="clear-compare-btn" class="clear-btn">Clear</button>
+  </div>
+
+  <!-- Undo / Feedback Toast -->
+  <div class="toast-banner hidden" id="toast-banner" role="status" aria-live="polite">
+    <span id="toast-message"></span>
+    <button type="button" id="toast-undo-btn" class="toast-undo-btn hidden">Undo</button>
   </div>
 
   <!-- Side-by-Side Compare Modal -->
@@ -202,15 +243,121 @@
     <div class="modal-dialog modal-dialog-wide">
       <div class="modal-header house-modal-header">
         <div class="house-modal-head-left" id="house-modal-head"></div>
-        <button type="button" id="close-house-btn" class="btn-outline">Close</button>
+        <div class="house-modal-head-actions">
+          <button type="button" id="modal-present-btn" class="btn-primary">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            Tour Slide
+          </button>
+          <button type="button" id="close-house-btn" class="btn-outline">Close</button>
+        </div>
       </div>
       <div class="modal-body" id="house-modal-body"></div>
     </div>
   </div>
 
+  <!-- Backup / Share / Import Notes Modal -->
+  <div class="modal-backdrop hidden" id="sync-modal" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="modal-dialog modal-dialog-compact">
+      <div class="modal-header">
+        <h2 id="sync-modal-title">Backup, Sync &amp; Share Your Shortlist</h2>
+        <button type="button" id="close-sync-btn" class="btn-outline">Close</button>
+      </div>
+      <div class="modal-body">
+        <p class="sync-intro">
+          Your <strong>favorites, eliminations, personal notes, and custom rankings</strong> are saved automatically in this browser. Use the tools below to share your curated shortlist with your partner or move it to another device.
+        </p>
+        <div class="sync-summary" id="sync-summary"></div>
+        <div class="sync-actions-grid">
+          <button type="button" class="btn-primary" id="download-state-btn">Download Backup (.json)</button>
+          <button type="button" class="btn-outline" id="copy-state-btn">Copy Sync Code</button>
+          <label class="btn-outline file-upload-btn" for="import-state-file">Import Backup (.json)</label>
+          <input type="file" id="import-state-file" accept=".json,application/json" class="hidden" />
+        </div>
+        <div class="sync-paste-block">
+          <label for="sync-paste-input">Or paste a Sync Code / JSON backup to restore:</label>
+          <textarea id="sync-paste-input" rows="4" placeholder='Paste exported JSON backup here and click "Restore Backup"...'></textarea>
+          <div class="sync-paste-footer">
+            <button type="button" class="btn-primary" id="restore-paste-btn">Restore Backup</button>
+            <button type="button" class="btn-danger-outline" id="reset-all-user-data-btn">Reset All My Notes &amp; Ranks</button>
+          </div>
+          <div id="sync-feedback" class="sync-feedback"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Presentation Mode (Virtual House Tour PowerPoint) -->
+  <div class="pres-overlay hidden" id="presentation-overlay" role="dialog" aria-modal="true" aria-label="Virtual House Tour Presentation Mode">
+    <div class="pres-topbar">
+      <div class="pres-topbar-left">
+        <span class="pres-brand">VIRTUAL HOUSE TOUR</span>
+        <span class="pres-slide-counter num" id="pres-slide-counter">House 1 of 30</span>
+        <select id="pres-deck-select" class="pres-select" aria-label="Select presentation deck">
+          <option value="current">Current Filtered View</option>
+          <option value="active">Active (Non-Eliminated)</option>
+          <option value="favorite">Favorites Only</option>
+          <option value="maybe">Maybe / Tour</option>
+          <option value="all">All 30 Homes</option>
+        </select>
+        <select id="pres-jump-select" class="pres-select pres-jump-select" aria-label="Jump to house slide"></select>
+      </div>
+      <div class="pres-topbar-right">
+        <button type="button" class="pres-tool-btn" id="pres-autoplay-btn" title="Auto-advance photos every 4 seconds">
+          <span id="pres-autoplay-label">Auto Photos: Off</span>
+        </button>
+        <button type="button" class="pres-tool-btn" id="pres-fit-btn" title="Toggle photo fit vs. fill crop">
+          <span id="pres-fit-label">Fit: Full Photo</span>
+        </button>
+        <button type="button" class="pres-tool-btn" id="pres-fullscreen-btn" title="Toggle browser fullscreen">Fullscreen</button>
+        <button type="button" class="pres-exit-btn" id="pres-exit-btn" title="Exit Presentation Mode (Esc)">&times; Exit Tour</button>
+      </div>
+    </div>
+
+    <div class="pres-progress-track" aria-hidden="true">
+      <div class="pres-progress-fill" id="pres-progress-fill"></div>
+    </div>
+
+    <div class="pres-stage" id="pres-stage">
+      <!-- Left: Photo Carousel -->
+      <div class="pres-media-pane">
+        <div class="pres-photo-viewport" id="pres-photo-viewport">
+          <img id="pres-main-img" src="" alt="" />
+          <div class="pres-photo-top-badges">
+            <span class="pres-photo-counter num" id="pres-photo-counter">Photo 1 / 1</span>
+            <a id="pres-live-link" class="pres-photo-link" href="#" target="_blank" rel="noopener noreferrer">Open Live Listing &#8599;</a>
+          </div>
+          <button type="button" class="pres-photo-nav pres-photo-prev" id="pres-photo-prev" aria-label="Previous listing photo">&#8249;</button>
+          <button type="button" class="pres-photo-nav pres-photo-next" id="pres-photo-next" aria-label="Next listing photo">&#8250;</button>
+        </div>
+        <div class="pres-thumbs-bar" id="pres-thumbs-bar" role="listbox" aria-label="Listing photo thumbnails"></div>
+      </div>
+
+      <!-- Right: PowerPoint Executive Briefing Panel -->
+      <aside class="pres-info-pane" id="pres-info-pane"></aside>
+    </div>
+
+    <div class="pres-footer">
+      <button type="button" class="pres-nav-house-btn pres-prev-house" id="pres-prev-house-btn">
+        <span class="pres-nav-dir">&larr; Previous House</span>
+        <span class="pres-nav-preview" id="pres-prev-preview"></span>
+      </button>
+      <div class="pres-shortcuts" aria-hidden="true">
+        <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> Photos</span>
+        <span><kbd>N</kbd> / <kbd>P</kbd> Houses</span>
+        <span><kbd>F</kbd> Favorite</span>
+        <span><kbd>X</kbd> Eliminate</span>
+        <span><kbd>Esc</kbd> Exit</span>
+      </div>
+      <button type="button" class="pres-nav-house-btn pres-next-house" id="pres-next-house-btn">
+        <span class="pres-nav-dir">Next House &rarr;</span>
+        <span class="pres-nav-preview" id="pres-next-preview"></span>
+      </button>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div>Data verified Dec 26–30, 2026 via Heartland MLS feeds, Zillow, Redfin, Esri aerials &amp; Johnson / Miami / Jackson County records. Always confirm live status, permits &amp; tax bills with your agent before offering.</div>
-    <div>Includes all 6 forensic PDFs (42.5 MB), 4 master reports &amp; 30 evaluated KC metro properties.</div>
+    <div>Includes MLS listing photo galleries, personal notes/rankings (auto-saved locally), 6 forensic PDFs (42.5 MB), 4 master reports &amp; 30 evaluated KC metro properties.</div>
   </footer>
 
   <script src="app.js"></script>
