@@ -69,6 +69,13 @@
   ],
   "reports": [
     {
+      "title": "Master User Manual-Lookup Checklist (30 Homes \u2014 Gated Records Only)",
+      "date": "Jan 2, 2027",
+      "html_url": "docs/USER_MANUAL_RECORDS_CHECKLIST.html",
+      "md_url": "docs/USER_MANUAL_RECORDS_CHECKLIST.md",
+      "summary": "Interactive batch checklist covering ONLY the CAPTCHA/login/non-disclosure-gated records across all 30 KC metro properties (with one-click copyable Quick Refs, Parcel IDs, multi-spelling permit strings, realtor/HOA email template, and per-house progress tracker). All 27/27 official 2026 JoCo Tax Statement PDFs, 30/30 FEMA/DEM/aerial roof audits, and 11/11 OP EnerGov sweeps are already done!"
+    },
+    {
       "title": "KC Metro All-In-One Master House Shortlist (26-Deal Snapshot)",
       "date": "Dec 30, 2026",
       "html_url": "docs/kc_all_in_one_master_shortlist.html",

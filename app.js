@@ -881,6 +881,174 @@
 
   /* ---------- House Deep-Dive Modal ---------- */
 
+  function renderForensicPublicRecords(h, fpr) {
+    if (!fpr || typeof fpr !== "object") return "";
+    const cids = fpr.county_ids || {};
+    const ap = fpr.appraiser || {};
+    const tx = fpr.tax_2026 || {};
+    const gv = fpr.gis_visual || {};
+    const pm = fpr.permits || {};
+    const hn = fpr.hoa_neighborhood || {};
+    const findings = Array.isArray(fpr.ranked_findings) ? fpr.ranked_findings.slice(0, 6) : [];
+    const gated = Array.isArray(fpr.gated_items) ? fpr.gated_items : [];
+
+    const fmtShort = (v, maxLen = 155) => {
+      const s = String(v == null ? "" : v).replace(/\s+/g, " ").trim();
+      if (!s) return "—";
+      return s.length > maxLen ? s.slice(0, maxLen - 1).trimEnd() + "\u2026" : s;
+    };
+    const fmtOwners = (v) => {
+      if (Array.isArray(v)) {
+        return v
+          .map((x) => (typeof x === "string" ? x : x && x.name ? x.name : ""))
+          .filter(Boolean)
+          .join(", ") || "See county portal";
+      }
+      if (v && typeof v === "object" && v.name) return String(v.name);
+      return String(v || "See county portal");
+    };
+    const fmtSa = (v) => {
+      if (Array.isArray(v)) {
+        return v
+          .map((x) => {
+            if (typeof x === "string") return x;
+            if (x && typeof x === "object" && x.name) {
+              return x.tax_2026 != null ? `${x.name} $${Number(x.tax_2026).toFixed(2)}` : x.name;
+            }
+            return "";
+          })
+          .filter(Boolean)
+          .join("; ");
+      }
+      return String(v || "");
+    };
+    const fmtSfla = (v) => (typeof v === "number" ? `${v.toLocaleString()} sf` : String(v || "See PRC"));
+    const fmtSchools = (v) => {
+      if (v && typeof v === "object") {
+        return [v.elementary, v.middle, v.high].filter(Boolean).join(" / ");
+      }
+      return String(v || "");
+    };
+    const fmtMoneyDec = (v) =>
+      typeof v === "number" && Number.isFinite(v)
+        ? "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+        : "—";
+
+    const idLabel = [cids.quick_ref, cids.parcel_id].filter(Boolean).join(" • ") || cids.county || "ID Pending";
+    const appraisedStr = typeof ap.appraised_2026 === "number" ? fmtMoney(ap.appraised_2026) : "Gated / Pending";
+    const arrears26 = Number(tx.delinquent_jcw_arrears_2026 || 0);
+    const arrears25 = Number(tx.delinquent_jcw_arrears_2025 || 0);
+    const sfhaFt = typeof gv.nearest_sfha_ft === "number" ? gv.nearest_sfha_ft : null;
+    const floodAlert = sfhaFt != null && sfhaFt <= 300;
+    const openPermitCount = Number(pm.true_open_unfinaled_count || 0);
+    const permitAlert = openPermitCount > 0;
+    const saText = fmtSa(tx.special_assessment_breakdown);
+
+    const permitMain =
+      pm.portal_status === "OPEN_API_VERIFIED"
+        ? `OP EnerGov: ${pm.total_records || 0} rec / ${openPermitCount} open`
+        : `${pm.portal_name || "Portal Gated"} (${pm.portal_status || "Gated"})`;
+
+    const findingsHtml = findings.length
+      ? `<div class="fpr-findings">
+          <div class="fpr-findings-title">Ranked Forensic Findings (${findings.length} shown)</div>
+          ${findings
+            .map((f) => {
+              const sev = ["CRITICAL", "HIGH", "MEDIUM", "POSITIVE"].includes(f.severity) ? f.severity : "MEDIUM";
+              return `<div class="fpr-finding-item">
+                <span class="fpr-sev fpr-sev-${sev}">${escapeHtml(sev)}</span>
+                <div>
+                  <strong>${escapeHtml(f.category || "Audit")}: ${escapeHtml(f.headline || "")}</strong>
+                  ${f.detail ? `<div style="color:var(--text-secondary);margin-top:2px;">${escapeHtml(fmtShort(f.detail, 260))}</div>` : ""}
+                </div>
+              </div>`;
+            })
+            .join("")}
+        </div>`
+      : "";
+
+    const checklistUrl = docHref(`docs/USER_MANUAL_RECORDS_CHECKLIST.html#${h.mls}`);
+
+    return `
+      <div class="fpr-wrap">
+        <div class="fpr-head">
+          <h3>Verified Public Records &amp; Forensic Audit (Phase 1)</h3>
+          <span class="fpr-meta num">${escapeHtml(fmtShort(idLabel, 64))} &bull; ${escapeHtml(fpr.audit_date || "2027-01-02")}</span>
+        </div>
+
+        <div class="fpr-grid">
+          <div class="fpr-card">
+            <span class="fpr-card-label">County Parcel &amp; Valuation</span>
+            <span class="fpr-card-main num">2026 Appraised: ${escapeHtml(appraisedStr)}</span>
+            <span class="fpr-card-detail">
+              ${ap.ask_vs_appraised ? `<strong>${escapeHtml(fmtShort(ap.ask_vs_appraised, 48))}</strong><br/>` : ""}
+              County SFLA: ${escapeHtml(fmtSfla(ap.county_sfla))} (MLS: ${escapeHtml(fmtSfla(ap.mls_sqft))})<br/>
+              Owner: ${escapeHtml(fmtShort(fmtOwners(ap.owners), 72))}
+            </span>
+          </div>
+
+          <div class="fpr-card ${arrears26 > 0 ? "fpr-card-alert" : ""}">
+            <span class="fpr-card-label">Official 2026 Tax Bill</span>
+            <span class="fpr-card-main num">Recurring: ${typeof tx.recurring_annual_tax_2026 === "number" ? fmtMoneyDec(tx.recurring_annual_tax_2026) : "Gated"}</span>
+            ${arrears26 > 0 ? `<span class="fpr-alert-chip num">Seller JCW Arrears: ${fmtMoneyDec(arrears26)} (2026)${arrears25 > 0 ? ` / ${fmtMoneyDec(arrears25)} (2025)` : ""} — Clear at Closing</span>` : ""}
+            <span class="fpr-card-detail">
+              Total Bill: ${fmtMoneyDec(tx.total_tax_2026)} &bull; Mill: ${tx.mill_levy_2026 != null ? escapeHtml(String(tx.mill_levy_2026)) : "—"}<br/>
+              Escrow: ${escapeHtml(fmtShort(tx.escrow_servicer || "None listed", 42))}
+              ${saText ? `<br/>Specials: ${escapeHtml(fmtShort(saText, 85))}` : ""}
+            </span>
+          </div>
+
+          <div class="fpr-card ${floodAlert ? "fpr-card-alert" : ""}">
+            <span class="fpr-card-label">FEMA Flood &amp; LiDAR Slope</span>
+            <span class="fpr-card-main">Zone ${escapeHtml(gv.fema_zone || "X")} &bull; ${sfhaFt != null ? `${sfhaFt.toFixed(1)} ft to ${escapeHtml(gv.nearest_sfha_zone || "SFHA")}` : "SFHA > 1,500 ft"}</span>
+            ${floodAlert ? `<span class="fpr-alert-chip">Near 100-Yr Floodplain (${sfhaFt.toFixed(1)} ft)</span>` : ""}
+            <span class="fpr-card-detail">
+              Elev: ${typeof gv.elevation_ft === "number" ? `${gv.elevation_ft.toFixed(1)} ft` : "—"} &bull; Panel: ${escapeHtml(gv.fema_panel || "—")}<br/>
+              ${escapeHtml(fmtShort(gv.drainage_assessment, 125))}
+            </span>
+          </div>
+
+          <div class="fpr-card">
+            <span class="fpr-card-label">Visual Roof-Age Audit (2010–24/26)</span>
+            <span class="fpr-card-main">${escapeHtml(fmtShort(gv.roof_replacement_window || "See aerial sheet", 68))}</span>
+            <span class="fpr-card-detail">
+              ${gv.cardinal_orientation ? `<strong>${escapeHtml(fmtShort(gv.cardinal_orientation, 68))}</strong><br/>` : ""}
+              ${escapeHtml(fmtShort(gv.roof_visual_notes || gv.external_obsolescence, 145))}
+            </span>
+          </div>
+
+          <div class="fpr-card ${permitAlert ? "fpr-card-alert" : ""}">
+            <span class="fpr-card-label">Permits &amp; Code Enforcement</span>
+            <span class="fpr-card-main">${escapeHtml(fmtShort(permitMain, 64))}</span>
+            ${permitAlert ? `<span class="fpr-alert-chip">${openPermitCount} Open / Unfinaled Item${openPermitCount > 1 ? "s" : ""}</span>` : ""}
+            <span class="fpr-card-detail">
+              ${escapeHtml(fmtShort(pm.code_cases_summary || pm.rental_license_summary || pm.audit_note || pm.true_open_unfinaled_summary, 155))}
+            </span>
+          </div>
+
+          <div class="fpr-card">
+            <span class="fpr-card-label">Verified Schools &amp; HOA</span>
+            <span class="fpr-card-main">${escapeHtml(fmtShort(cids.school_district || "Verify district", 56))}</span>
+            <span class="fpr-card-detail">
+              ${cids.schools ? `${escapeHtml(fmtShort(fmtSchools(cids.schools), 82))}<br/>` : ""}
+              ${escapeHtml(fmtShort(hn.hoa_name_and_dues || "HOA: Verify CC&Rs", 110))}
+            </span>
+          </div>
+        </div>
+
+        ${findingsHtml}
+
+        <div class="fpr-gated-strip">
+          <div>
+            <strong>Still Needed (${gated.length} gated lookup${gated.length === 1 ? "" : "s"}):</strong>
+            ${escapeHtml(gated.slice(0, 2).map((g) => g.portal).filter(Boolean).join(", ") || "See checklist for manual portal pulls")}${gated.length > 2 ? ` +${gated.length - 2} more` : ""}
+          </div>
+          <a class="btn-outline" href="${escapeHtml(checklistUrl)}" target="_blank" rel="noopener noreferrer">Open Lookup Checklist for #${h.rank} &rarr;</a>
+        </div>
+      </div>
+    `;
+  }
+
   function openHouseModal(mls, photoIdx = 0) {
     const h = allHouses.find((x) => x.mls === mls);
     if (!h) return;
@@ -1046,6 +1214,8 @@
         <div class="hm-verdict-title">Executive Verdict</div>
         ${escapeHtml(d.executive_verdict || "")}
       </div>
+
+      ${renderForensicPublicRecords(h, d.forensic_public_records)}
 
       <div class="hm-section">
         <h3>Key Forensic Catches &amp; Session Facts</h3>
